@@ -1,0 +1,2401 @@
+record_id,date,beauty_category,customer_segment,basket_value_inr,products_per_basket,repeat_purchase_90d,rating
+1,2025-01-01,Skincare,Luxe Buyer,5293.07,6.68,0,3.2
+2,2025-01-01,Hair Care,Luxe Buyer,2224.19,11.12,1,3.3
+3,2025-01-01,Hair Care,Luxe Buyer,6380.95,7.55,0,3.1
+4,2025-01-01,Fragrance,Repeat Buyer,9562.45,10.09,1,5.0
+5,2025-01-01,Skincare,Sale Hunter,6674.83,5.72,0,2.7
+6,2025-01-01,Fragrance,Sale Hunter,1616.34,0.66,0,3.6
+7,2025-01-01,Wellness,New Buyer,9104.3,6.07,1,4.4
+8,2025-01-01,Skincare,Luxe Buyer,3008.89,4.61,1,3.9
+9,2025-01-01,Skincare,Luxe Buyer,2629.82,4.93,0,4.5
+10,2025-01-01,Skincare,New Buyer,1715.15,4.52,0,4.4
+11,2025-01-02,Fragrance,Repeat Buyer,4311.75,9.65,1,4.8
+12,2025-01-02,Skincare,Repeat Buyer,2586.35,4.15,0,3.4
+13,2025-01-02,Bath and Body,Sale Hunter,6007.67,12.68,1,3.3
+14,2025-01-02,Skincare,Sale Hunter,2756.84,3.52,0,4.1
+15,2025-01-02,Bath and Body,Luxe Buyer,1436.48,4.84,0,4.5
+16,2025-01-02,Hair Care,New Buyer,1180.68,3.03,0,4.1
+17,2025-01-03,Makeup,Luxe Buyer,4779.27,3.68,0,4.8
+18,2025-01-03,Skincare,Luxe Buyer,4076.75,5.35,1,5.0
+19,2025-01-03,Bath and Body,Repeat Buyer,7788.94,10.17,0,4.2
+20,2025-01-03,Fragrance,Luxe Buyer,6614.01,6.56,0,4.6
+21,2025-01-04,Skincare,Sale Hunter,4346.63,7.53,0,4.2
+22,2025-01-04,Wellness,Sale Hunter,4730.38,3.96,1,5.0
+23,2025-01-04,Bath and Body,New Buyer,10215.74,10.64,1,4.2
+24,2025-01-04,Fragrance,New Buyer,7179.79,6.99,1,3.4
+25,2025-01-04,Skincare,Luxe Buyer,3452.28,7.26,1,5.0
+26,2025-01-04,Wellness,Luxe Buyer,3606.05,7.54,0,3.8
+27,2025-01-04,Makeup,Luxe Buyer,4504.97,0.69,1,4.1
+28,2025-01-04,Makeup,New Buyer,2610.88,3.6,0,5.0
+29,2025-01-04,Fragrance,Repeat Buyer,9529.12,4.92,0,4.8
+30,2025-01-05,Hair Care,Luxe Buyer,5107.41,5.93,0,3.6
+31,2025-01-05,Skincare,New Buyer,4055.36,2.74,0,4.6
+32,2025-01-05,Skincare,Repeat Buyer,3077.53,6.83,0,3.9
+33,2025-01-05,Wellness,Sale Hunter,8081.34,5.57,0,3.6
+34,2025-01-05,Hair Care,New Buyer,5136.43,7.35,0,3.4
+35,2025-01-05,Wellness,Luxe Buyer,11498.85,7.89,1,3.8
+36,2025-01-06,Skincare,Repeat Buyer,6413.98,6.25,0,3.3
+37,2025-01-06,Wellness,Repeat Buyer,9803.1,9.34,0,4.0
+38,2025-01-06,Hair Care,Luxe Buyer,4350.8,3.7,0,4.9
+39,2025-01-06,Fragrance,New Buyer,7233.33,6.51,0,2.1
+40,2025-01-06,Skincare,Luxe Buyer,4003.71,9.34,0,4.5
+41,2025-01-07,Makeup,New Buyer,3004.13,6.66,0,4.0
+42,2025-01-07,Wellness,Sale Hunter,2850.33,5.2,1,4.6
+43,2025-01-07,Bath and Body,Sale Hunter,10377.87,9.4,0,4.7
+44,2025-01-07,Skincare,Luxe Buyer,4452.06,3.11,0,4.0
+45,2025-01-07,Makeup,Repeat Buyer,612.83,5.37,1,2.8
+46,2025-01-07,Fragrance,New Buyer,3754.36,8.17,0,4.4
+47,2025-01-08,Fragrance,Luxe Buyer,5885.52,3.72,0,4.5
+48,2025-01-08,Wellness,Luxe Buyer,4920.11,4.82,1,3.6
+49,2025-01-09,Hair Care,New Buyer,6454.15,10.09,0,4.5
+50,2025-01-09,Fragrance,New Buyer,5958.41,8.78,1,5.0
+51,2025-01-09,Makeup,New Buyer,4273.52,2.97,0,3.0
+52,2025-01-09,Wellness,Luxe Buyer,8638.92,3.63,0,4.2
+53,2025-01-09,Hair Care,Luxe Buyer,5171.99,9.7,0,3.8
+54,2025-01-09,Skincare,New Buyer,3742.11,5.32,0,3.6
+55,2025-01-09,Hair Care,Luxe Buyer,7883.59,5.75,1,4.2
+56,2025-01-09,Bath and Body,Sale Hunter,10502.68,7.82,1,4.3
+57,2025-01-09,Bath and Body,Sale Hunter,5909.38,1.51,0,3.5
+58,2025-01-10,Skincare,New Buyer,1656.01,8.78,1,4.3
+59,2025-01-10,Skincare,New Buyer,4737.93,7.3,1,4.7
+60,2025-01-10,Skincare,New Buyer,3292.2,5.62,1,4.3
+61,2025-01-10,Bath and Body,Luxe Buyer,5881.08,10.59,1,5.0
+62,2025-01-10,Hair Care,Sale Hunter,3083.31,5.6,0,3.7
+63,2025-01-10,Fragrance,New Buyer,6078.59,8.71,1,3.8
+64,2025-01-10,Bath and Body,Luxe Buyer,8132.85,6.14,1,3.8
+65,2025-01-10,Skincare,Luxe Buyer,4004.34,8.49,1,3.8
+66,2025-01-11,Wellness,New Buyer,9526.67,4.46,1,4.5
+67,2025-01-11,Bath and Body,Luxe Buyer,9286.09,9.15,0,4.0
+68,2025-01-11,Skincare,Luxe Buyer,3378.97,2.45,0,3.3
+69,2025-01-11,Skincare,New Buyer,5788.82,5.03,0,3.8
+70,2025-01-11,Skincare,New Buyer,4083.44,7.33,0,3.9
+71,2025-01-11,Fragrance,Sale Hunter,4730.25,8.22,1,3.7
+72,2025-01-12,Bath and Body,Sale Hunter,5269.12,10.27,1,4.8
+73,2025-01-12,Skincare,Luxe Buyer,4315.31,6.0,1,2.6
+74,2025-01-12,Wellness,Sale Hunter,5653.65,3.91,0,3.2
+75,2025-01-12,Fragrance,Repeat Buyer,3449.74,3.08,0,4.9
+76,2025-01-12,Skincare,Luxe Buyer,2900.32,6.51,0,4.2
+77,2025-01-12,Makeup,Sale Hunter,2560.26,5.6,0,3.9
+78,2025-01-12,Hair Care,Sale Hunter,4206.95,3.78,0,2.9
+79,2025-01-12,Wellness,Luxe Buyer,7088.55,6.2,0,4.7
+80,2025-01-13,Skincare,Sale Hunter,2598.13,0.6,1,3.7
+81,2025-01-13,Fragrance,Repeat Buyer,6981.77,6.59,0,4.3
+82,2025-01-13,Bath and Body,Luxe Buyer,5237.54,7.41,0,4.0
+83,2025-01-14,Makeup,Repeat Buyer,6758.44,7.83,0,5.0
+84,2025-01-14,Skincare,Luxe Buyer,3807.28,9.22,0,4.8
+85,2025-01-14,Skincare,Sale Hunter,314.17,2.25,0,3.9
+86,2025-01-15,Hair Care,Sale Hunter,5700.99,4.95,0,3.9
+87,2025-01-15,Makeup,New Buyer,4213.93,7.37,0,3.3
+88,2025-01-15,Hair Care,Sale Hunter,7084.56,5.59,1,4.2
+89,2025-01-15,Hair Care,Luxe Buyer,6373.04,5.87,0,3.7
+90,2025-01-15,Skincare,Sale Hunter,7046.8,5.57,0,3.9
+91,2025-01-15,Skincare,Sale Hunter,2624.64,6.89,1,4.3
+92,2025-01-15,Skincare,Repeat Buyer,2797.91,1.38,0,4.8
+93,2025-01-15,Bath and Body,Repeat Buyer,7926.83,6.75,0,4.3
+94,2025-01-15,Bath and Body,Sale Hunter,7450.1,10.78,0,4.4
+95,2025-01-16,Skincare,New Buyer,4371.4,4.59,1,5.0
+96,2025-01-16,Hair Care,Luxe Buyer,6816.31,6.81,0,2.9
+97,2025-01-16,Bath and Body,Repeat Buyer,10625.79,13.17,0,4.4
+98,2025-01-16,Bath and Body,Sale Hunter,6164.46,8.89,0,4.8
+99,2025-01-16,Skincare,Sale Hunter,4716.4,5.55,0,3.8
+100,2025-01-16,Hair Care,Repeat Buyer,4305.8,2.69,0,3.3
+101,2025-01-16,Hair Care,Luxe Buyer,2821.54,5.45,0,2.2
+102,2025-01-16,Makeup,Sale Hunter,4676.97,3.52,1,4.2
+103,2025-01-17,Hair Care,Repeat Buyer,5126.77,4.17,0,3.5
+104,2025-01-17,Fragrance,Luxe Buyer,6288.93,7.93,0,2.5
+105,2025-01-17,Skincare,Repeat Buyer,4939.65,5.13,0,5.0
+106,2025-01-17,Bath and Body,Repeat Buyer,9235.95,9.9,0,3.5
+107,2025-01-18,Bath and Body,Repeat Buyer,11498.85,5.09,1,3.2
+108,2025-01-18,Bath and Body,Sale Hunter,5440.12,7.62,1,4.5
+109,2025-01-18,Skincare,New Buyer,4645.29,7.4,0,2.5
+110,2025-01-18,Skincare,Repeat Buyer,3618.51,9.89,1,3.9
+111,2025-01-18,Skincare,Sale Hunter,3339.79,4.65,0,4.2
+112,2025-01-18,Fragrance,Luxe Buyer,6493.84,10.56,0,3.3
+113,2025-01-18,Fragrance,New Buyer,7839.58,6.35,0,5.0
+114,2025-01-18,Hair Care,Repeat Buyer,6758.06,10.86,1,4.3
+115,2025-01-19,Fragrance,Sale Hunter,6989.06,7.81,1,4.7
+116,2025-01-19,Makeup,Repeat Buyer,7518.22,7.58,0,4.5
+117,2025-01-19,Bath and Body,Sale Hunter,3633.84,7.46,0,3.1
+118,2025-01-19,Wellness,Repeat Buyer,9554.43,6.76,1,3.2
+119,2025-01-19,Wellness,Repeat Buyer,5608.08,6.24,0,3.8
+120,2025-01-20,Skincare,Repeat Buyer,6343.72,7.09,0,3.3
+121,2025-01-20,Bath and Body,New Buyer,8173.37,8.09,0,2.9
+122,2025-01-20,Hair Care,Luxe Buyer,5835.8,10.66,0,4.4
+123,2025-01-20,Wellness,New Buyer,4539.49,4.41,0,3.2
+124,2025-01-20,Makeup,Repeat Buyer,3915.24,3.12,0,4.6
+125,2025-01-20,Wellness,Sale Hunter,7665.32,7.81,1,4.7
+126,2025-01-20,Makeup,Luxe Buyer,8963.82,8.92,0,4.0
+127,2025-01-21,Bath and Body,Luxe Buyer,9124.37,2.45,1,4.0
+128,2025-01-21,Bath and Body,Repeat Buyer,6623.65,11.11,1,3.7
+129,2025-01-21,Makeup,New Buyer,5694.15,2.69,0,3.5
+130,2025-01-21,Skincare,Luxe Buyer,2284.31,5.52,0,4.6
+131,2025-01-21,Fragrance,New Buyer,7762.97,6.91,1,4.9
+132,2025-01-21,Makeup,Luxe Buyer,5310.07,7.4,0,4.1
+133,2025-01-21,Wellness,Luxe Buyer,10825.25,10.11,1,4.0
+134,2025-01-22,Wellness,New Buyer,11498.85,10.98,0,3.9
+135,2025-01-22,Skincare,Repeat Buyer,2230.47,3.49,0,4.3
+136,2025-01-22,Fragrance,Sale Hunter,6395.45,10.92,0,3.0
+137,2025-01-23,Hair Care,Sale Hunter,5475.79,4.77,0,3.6
+138,2025-01-23,Skincare,Repeat Buyer,4433.51,9.19,0,3.4
+139,2025-01-24,Makeup,Sale Hunter,7611.91,6.78,1,4.8
+140,2025-01-24,Fragrance,Repeat Buyer,1881.85,1.77,1,4.0
+141,2025-01-24,Bath and Body,New Buyer,6003.05,9.11,0,3.1
+142,2025-01-24,Makeup,New Buyer,2434.52,6.53,0,3.4
+143,2025-01-24,Skincare,New Buyer,3020.47,8.14,0,5.0
+144,2025-01-24,Bath and Body,Sale Hunter,11140.93,9.68,1,3.0
+145,2025-01-24,Skincare,Sale Hunter,5867.16,3.39,0,3.6
+146,2025-01-25,Bath and Body,Luxe Buyer,7382.37,6.66,1,3.8
+147,2025-01-25,Hair Care,Luxe Buyer,7848.53,9.29,1,4.0
+148,2025-01-25,Hair Care,Repeat Buyer,3057.81,6.71,0,4.1
+149,2025-01-25,Makeup,Repeat Buyer,4589.7,7.89,0,3.9
+150,2025-01-26,Fragrance,Luxe Buyer,9097.49,9.3,1,2.5
+151,2025-01-26,Skincare,Luxe Buyer,1081.51,5.16,0,4.1
+152,2025-01-26,Makeup,Luxe Buyer,2501.8,6.56,0,3.5
+153,2025-01-26,Wellness,Sale Hunter,10123.27,5.93,1,3.7
+154,2025-01-26,Hair Care,Sale Hunter,8630.82,10.68,1,4.2
+155,2025-01-26,Skincare,Sale Hunter,5073.27,4.38,1,4.1
+156,2025-01-26,Bath and Body,New Buyer,2877.06,8.75,0,3.4
+157,2025-01-27,Hair Care,Repeat Buyer,4533.44,6.67,0,4.7
+158,2025-01-27,Wellness,New Buyer,6410.11,7.92,1,4.4
+159,2025-01-27,Hair Care,Sale Hunter,2756.4,7.35,0,3.8
+160,2025-01-27,Skincare,New Buyer,3754.08,0.6,0,4.7
+161,2025-01-28,Bath and Body,Sale Hunter,9835.33,11.8,0,3.7
+162,2025-01-28,Hair Care,New Buyer,8505.32,9.06,1,4.2
+163,2025-01-28,Wellness,Luxe Buyer,7005.83,9.25,0,3.9
+164,2025-01-28,Fragrance,Luxe Buyer,4285.75,8.05,1,4.1
+165,2025-01-29,Fragrance,Repeat Buyer,7122.6,5.53,0,4.0
+166,2025-01-29,Hair Care,Luxe Buyer,4287.23,4.66,0,4.3
+167,2025-01-29,Wellness,Sale Hunter,11498.85,9.17,0,5.0
+168,2025-01-29,Bath and Body,New Buyer,6117.25,3.25,1,3.1
+169,2025-01-29,Wellness,Sale Hunter,4827.81,3.77,0,3.6
+170,2025-01-29,Skincare,Repeat Buyer,2319.23,4.08,1,2.9
+171,2025-01-29,Wellness,Sale Hunter,11498.85,7.16,0,4.5
+172,2025-01-29,Makeup,Sale Hunter,2762.57,0.87,0,3.1
+173,2025-01-30,Hair Care,Sale Hunter,3285.47,6.42,0,4.4
+174,2025-01-30,Makeup,Luxe Buyer,1446.11,5.71,0,2.4
+175,2025-01-30,Makeup,Luxe Buyer,4303.63,4.45,1,4.4
+176,2025-01-31,Makeup,Repeat Buyer,3063.88,5.62,0,3.6
+177,2025-01-31,Wellness,Sale Hunter,9788.33,4.1,1,5.0
+178,2025-01-31,Hair Care,Luxe Buyer,9298.26,5.97,0,3.7
+179,2025-01-31,Wellness,Repeat Buyer,7674.21,7.25,0,3.9
+180,2025-01-31,Wellness,Repeat Buyer,9386.15,6.17,0,4.9
+181,2025-01-31,Fragrance,Sale Hunter,3801.63,2.87,0,3.5
+182,2025-02-01,Bath and Body,New Buyer,1771.98,2.87,0,4.9
+183,2025-02-01,Fragrance,Luxe Buyer,6241.56,3.4,1,5.0
+184,2025-02-01,Wellness,Repeat Buyer,9704.08,9.85,1,3.8
+185,2025-02-01,Skincare,Sale Hunter,4105.66,3.93,1,4.3
+186,2025-02-01,Fragrance,Luxe Buyer,3566.01,1.76,0,4.6
+187,2025-02-01,Bath and Body,Sale Hunter,9400.26,9.54,0,4.5
+188,2025-02-01,Wellness,Repeat Buyer,9936.55,9.3,1,3.9
+189,2025-02-01,Bath and Body,Repeat Buyer,5075.23,6.18,0,3.3
+190,2025-02-01,Makeup,Sale Hunter,4999.41,3.35,0,2.7
+191,2025-02-02,Skincare,Repeat Buyer,1649.19,5.99,0,4.2
+192,2025-02-02,Skincare,Sale Hunter,8306.47,10.43,1,4.2
+193,2025-02-02,Skincare,New Buyer,4595.63,7.25,1,4.7
+194,2025-02-02,Wellness,Luxe Buyer,9013.04,9.62,1,4.2
+195,2025-02-02,Hair Care,Luxe Buyer,5072.66,8.03,1,4.5
+196,2025-02-02,Skincare,Luxe Buyer,2938.19,6.64,0,3.7
+197,2025-02-02,Skincare,Sale Hunter,2272.28,3.21,1,4.4
+198,2025-02-02,Wellness,Luxe Buyer,3006.33,8.74,1,4.6
+199,2025-02-02,Skincare,Luxe Buyer,3736.57,7.9,1,3.9
+200,2025-02-02,Bath and Body,Sale Hunter,6379.54,5.43,0,3.1
+201,2025-02-02,Fragrance,New Buyer,5622.57,5.04,0,3.3
+202,2025-02-02,Wellness,Luxe Buyer,164.45,1.03,0,4.8
+203,2025-02-03,Wellness,Sale Hunter,3201.21,5.35,1,4.2
+204,2025-02-03,Skincare,Sale Hunter,2807.34,9.3,0,3.9
+205,2025-02-03,Makeup,Repeat Buyer,2367.14,5.44,0,3.1
+206,2025-02-03,Skincare,Sale Hunter,2635.67,4.74,0,4.2
+207,2025-02-04,Wellness,Repeat Buyer,11498.85,4.67,0,4.3
+208,2025-02-04,Hair Care,Luxe Buyer,4815.04,4.64,1,4.2
+209,2025-02-04,Fragrance,New Buyer,2158.14,6.06,1,3.9
+210,2025-02-04,Hair Care,Luxe Buyer,6717.9,2.61,1,4.6
+211,2025-02-04,Wellness,Sale Hunter,9886.01,7.36,1,5.0
+212,2025-02-04,Wellness,New Buyer,8814.65,7.65,1,5.0
+213,2025-02-04,Fragrance,Sale Hunter,4300.02,1.16,0,3.8
+214,2025-02-05,Hair Care,Luxe Buyer,8051.64,7.49,0,4.2
+215,2025-02-05,Bath and Body,New Buyer,5656.46,8.03,0,3.7
+216,2025-02-05,Wellness,Luxe Buyer,8108.97,7.21,0,3.6
+217,2025-02-05,Fragrance,Repeat Buyer,4903.23,7.63,0,3.8
+218,2025-02-05,Wellness,Luxe Buyer,11498.85,8.85,0,4.1
+219,2025-02-06,Fragrance,Sale Hunter,4555.39,8.01,1,5.0
+220,2025-02-06,Fragrance,Luxe Buyer,6209.42,1.9,1,3.6
+221,2025-02-06,Bath and Body,Repeat Buyer,7011.61,4.03,0,3.1
+222,2025-02-06,Fragrance,Repeat Buyer,10674.07,8.78,0,3.3
+223,2025-02-07,Makeup,Sale Hunter,2461.59,0.6,0,3.2
+224,2025-02-07,Skincare,Repeat Buyer,4342.93,0.6,0,3.0
+225,2025-02-07,Makeup,Luxe Buyer,3603.61,3.71,0,5.0
+226,2025-02-07,Makeup,Sale Hunter,4384.48,5.52,1,3.5
+227,2025-02-07,Bath and Body,Repeat Buyer,4255.37,2.9,0,3.9
+228,2025-02-07,Hair Care,Repeat Buyer,2519.0,7.0,1,4.4
+229,2025-02-07,Skincare,Luxe Buyer,164.45,0.6,1,4.3
+230,2025-02-07,Hair Care,Luxe Buyer,4524.24,6.49,1,4.3
+231,2025-02-07,Bath and Body,Repeat Buyer,9307.47,6.61,0,3.7
+232,2025-02-07,Bath and Body,New Buyer,7692.3,4.24,0,3.5
+233,2025-02-07,Fragrance,Luxe Buyer,5632.02,5.52,0,4.1
+234,2025-02-07,Hair Care,Repeat Buyer,7034.91,8.32,1,3.1
+235,2025-02-08,Skincare,Repeat Buyer,4493.74,9.42,0,4.0
+236,2025-02-08,Bath and Body,New Buyer,6442.05,7.41,1,4.2
+237,2025-02-08,Makeup,New Buyer,4152.4,8.29,1,5.0
+238,2025-02-09,Makeup,New Buyer,164.45,7.12,1,5.0
+239,2025-02-09,Makeup,Sale Hunter,5647.47,6.51,1,4.2
+240,2025-02-09,Makeup,Luxe Buyer,4778.52,5.71,0,4.3
+241,2025-02-09,Skincare,Repeat Buyer,5614.31,5.29,0,4.3
+242,2025-02-09,Makeup,Sale Hunter,3342.3,4.38,0,3.9
+243,2025-02-09,Hair Care,New Buyer,2892.76,5.24,1,5.0
+244,2025-02-09,Wellness,Luxe Buyer,6389.43,9.12,1,4.4
+245,2025-02-09,Hair Care,Luxe Buyer,6330.27,8.37,1,3.9
+246,2025-02-10,Bath and Body,Sale Hunter,9329.48,6.31,1,3.8
+247,2025-02-10,Skincare,Sale Hunter,1007.87,4.3,1,4.2
+248,2025-02-10,Bath and Body,Sale Hunter,5031.43,6.54,0,5.0
+249,2025-02-10,Skincare,New Buyer,5115.78,7.42,0,4.6
+250,2025-02-10,Makeup,Sale Hunter,5574.01,6.13,0,3.5
+251,2025-02-11,Fragrance,New Buyer,6667.05,7.15,0,4.0
+252,2025-02-11,Bath and Body,Repeat Buyer,2934.09,3.17,0,3.6
+253,2025-02-11,Bath and Body,Repeat Buyer,4915.29,6.95,0,5.0
+254,2025-02-11,Skincare,Sale Hunter,5138.55,6.25,1,4.0
+255,2025-02-11,Skincare,New Buyer,2757.39,7.46,1,3.8
+256,2025-02-11,Bath and Body,Luxe Buyer,10144.29,5.83,0,5.0
+257,2025-02-11,Fragrance,Repeat Buyer,4809.93,9.77,0,3.4
+258,2025-02-12,Skincare,Luxe Buyer,2121.86,0.89,0,4.3
+259,2025-02-13,Fragrance,Repeat Buyer,4811.6,10.52,0,3.9
+260,2025-02-13,Makeup,Luxe Buyer,3819.53,6.27,1,5.0
+261,2025-02-13,Wellness,Luxe Buyer,5662.96,6.84,0,4.0
+262,2025-02-13,Bath and Body,Luxe Buyer,8344.22,6.37,0,4.3
+263,2025-02-13,Bath and Body,Repeat Buyer,8489.35,8.95,0,3.9
+264,2025-02-14,Hair Care,Repeat Buyer,3550.42,5.08,1,5.0
+265,2025-02-14,Wellness,Repeat Buyer,8734.7,8.04,1,4.3
+266,2025-02-14,Wellness,Repeat Buyer,11327.1,5.56,1,4.7
+267,2025-02-14,Hair Care,Repeat Buyer,5781.92,5.09,0,3.7
+268,2025-02-14,Hair Care,New Buyer,2525.61,2.82,0,3.6
+269,2025-02-14,Bath and Body,Luxe Buyer,8628.87,4.11,0,4.3
+270,2025-02-15,Makeup,New Buyer,3077.66,8.32,0,3.3
+271,2025-02-15,Hair Care,New Buyer,9481.25,6.13,1,4.5
+272,2025-02-15,Makeup,Sale Hunter,5098.5,2.83,1,3.1
+273,2025-02-15,Wellness,Sale Hunter,8961.25,12.29,0,2.1
+274,2025-02-15,Hair Care,Luxe Buyer,5333.59,4.06,1,4.3
+275,2025-02-15,Makeup,New Buyer,6959.95,10.33,1,4.7
+276,2025-02-15,Skincare,New Buyer,2743.15,8.25,0,4.4
+277,2025-02-16,Fragrance,Repeat Buyer,3394.32,8.66,1,4.2
+278,2025-02-16,Bath and Body,New Buyer,6671.56,3.81,0,5.0
+279,2025-02-16,Bath and Body,Repeat Buyer,6253.66,7.14,0,3.2
+280,2025-02-16,Hair Care,Sale Hunter,7460.29,7.44,1,4.6
+281,2025-02-16,Bath and Body,Sale Hunter,5972.69,4.76,1,4.1
+282,2025-02-16,Bath and Body,Luxe Buyer,3668.71,10.32,1,5.0
+283,2025-02-17,Hair Care,Luxe Buyer,6890.61,5.66,0,3.8
+284,2025-02-17,Makeup,Repeat Buyer,3914.22,5.87,1,4.8
+285,2025-02-17,Makeup,Sale Hunter,5382.86,2.56,0,3.3
+286,2025-02-17,Skincare,New Buyer,3183.5,9.32,1,3.5
+287,2025-02-17,Bath and Body,Luxe Buyer,894.46,7.25,1,3.9
+288,2025-02-17,Hair Care,Luxe Buyer,7288.34,7.16,0,4.7
+289,2025-02-17,Skincare,Luxe Buyer,3468.34,3.28,1,3.4
+290,2025-02-17,Skincare,New Buyer,5399.51,7.87,1,2.5
+291,2025-02-18,Skincare,Repeat Buyer,3750.26,7.37,1,4.6
+292,2025-02-18,Bath and Body,Sale Hunter,8834.26,3.81,0,4.0
+293,2025-02-18,Wellness,New Buyer,10297.48,4.16,1,4.8
+294,2025-02-18,Bath and Body,New Buyer,5189.89,8.86,1,4.6
+295,2025-02-18,Skincare,Luxe Buyer,3113.17,4.92,0,4.0
+296,2025-02-19,Wellness,New Buyer,9868.97,6.87,1,3.5
+297,2025-02-19,Wellness,New Buyer,11498.85,5.18,0,5.0
+298,2025-02-19,Fragrance,Repeat Buyer,7901.57,4.71,0,3.2
+299,2025-02-19,Wellness,Luxe Buyer,6172.04,7.15,0,3.4
+300,2025-02-19,Skincare,New Buyer,5520.47,6.02,0,4.9
+301,2025-02-19,Bath and Body,Luxe Buyer,8222.39,7.63,1,4.1
+302,2025-02-20,Makeup,New Buyer,3732.75,8.2,1,3.4
+303,2025-02-20,Bath and Body,Sale Hunter,6775.46,6.95,0,5.0
+304,2025-02-20,Skincare,Sale Hunter,1524.43,1.32,1,4.3
+305,2025-02-20,Wellness,Luxe Buyer,10846.11,10.39,1,3.8
+306,2025-02-20,Fragrance,Repeat Buyer,5367.25,8.05,0,4.5
+307,2025-02-20,Wellness,Luxe Buyer,11498.85,11.94,1,3.9
+308,2025-02-20,Fragrance,Sale Hunter,1735.73,7.57,0,4.5
+309,2025-02-20,Skincare,New Buyer,1694.84,2.74,1,4.4
+310,2025-02-20,Fragrance,Luxe Buyer,9003.69,8.97,1,4.2
+311,2025-02-21,Hair Care,Sale Hunter,4796.36,4.56,1,3.8
+312,2025-02-21,Fragrance,Repeat Buyer,2714.46,5.27,0,4.0
+313,2025-02-21,Makeup,Repeat Buyer,4698.51,6.37,0,4.8
+314,2025-02-21,Wellness,New Buyer,10227.57,0.6,0,3.7
+315,2025-02-22,Fragrance,New Buyer,8451.52,7.96,1,4.9
+316,2025-02-22,Wellness,Repeat Buyer,9294.62,4.11,1,4.2
+317,2025-02-22,Bath and Body,Sale Hunter,7282.09,13.2,1,4.4
+318,2025-02-22,Hair Care,New Buyer,6505.87,10.16,0,3.5
+319,2025-02-23,Fragrance,Repeat Buyer,3344.09,6.04,1,4.2
+320,2025-02-23,Wellness,Sale Hunter,11498.85,10.09,1,3.4
+321,2025-02-23,Fragrance,Repeat Buyer,2146.5,8.58,1,4.9
+322,2025-02-23,Wellness,Luxe Buyer,5671.4,8.8,0,3.1
+323,2025-02-23,Bath and Body,Luxe Buyer,3242.91,5.91,1,4.7
+324,2025-02-23,Skincare,Luxe Buyer,5433.22,3.85,1,2.7
+325,2025-02-23,Fragrance,Repeat Buyer,4045.91,8.64,1,5.0
+326,2025-02-23,Skincare,Sale Hunter,2938.66,6.62,0,3.6
+327,2025-02-23,Fragrance,Repeat Buyer,4856.49,5.42,0,3.2
+328,2025-02-24,Hair Care,Luxe Buyer,6825.66,6.46,0,3.0
+329,2025-02-24,Hair Care,Sale Hunter,7079.33,7.18,1,2.5
+330,2025-02-24,Wellness,New Buyer,11123.29,7.07,1,4.7
+331,2025-02-24,Wellness,New Buyer,3883.83,6.06,0,4.3
+332,2025-02-25,Skincare,Sale Hunter,4543.03,3.02,0,4.2
+333,2025-02-25,Skincare,Sale Hunter,5027.41,5.91,0,4.1
+334,2025-02-25,Makeup,Sale Hunter,5468.35,8.42,0,3.1
+335,2025-02-25,Hair Care,Sale Hunter,6172.71,8.2,1,3.5
+336,2025-02-25,Fragrance,Sale Hunter,3934.81,3.31,0,3.5
+337,2025-02-25,Fragrance,Luxe Buyer,6386.55,6.27,0,4.1
+338,2025-02-25,Wellness,New Buyer,10342.52,9.52,1,4.0
+339,2025-02-26,Hair Care,New Buyer,1553.96,1.91,0,2.9
+340,2025-02-26,Skincare,New Buyer,2840.89,5.51,0,3.7
+341,2025-02-26,Fragrance,New Buyer,5924.0,6.31,1,5.0
+342,2025-02-26,Skincare,New Buyer,5405.22,5.25,1,4.8
+343,2025-02-26,Makeup,Repeat Buyer,4714.9,6.37,0,3.2
+344,2025-02-26,Skincare,Sale Hunter,4582.78,5.08,1,2.8
+345,2025-02-26,Wellness,Sale Hunter,8313.15,3.84,0,3.7
+346,2025-02-26,Skincare,New Buyer,3067.29,5.71,0,4.5
+347,2025-02-27,Skincare,Sale Hunter,2112.3,7.68,0,4.1
+348,2025-02-27,Hair Care,Luxe Buyer,3710.74,6.9,0,3.7
+349,2025-02-28,Bath and Body,Sale Hunter,3776.75,2.26,0,4.5
+350,2025-02-28,Makeup,Luxe Buyer,164.45,0.6,0,3.8
+351,2025-02-28,Hair Care,New Buyer,5499.01,7.0,1,4.4
+352,2025-02-28,Fragrance,Luxe Buyer,8653.86,7.97,0,5.0
+353,2025-02-28,Wellness,New Buyer,4861.08,4.93,0,3.3
+354,2025-02-28,Hair Care,Repeat Buyer,6402.06,3.72,0,3.1
+355,2025-02-28,Makeup,Sale Hunter,4635.84,5.19,0,4.1
+356,2025-02-28,Makeup,Repeat Buyer,4876.66,4.56,1,3.3
+357,2025-03-01,Wellness,Luxe Buyer,9249.82,7.01,0,2.9
+358,2025-03-01,Bath and Body,Repeat Buyer,9548.33,8.1,0,3.6
+359,2025-03-01,Hair Care,Repeat Buyer,7426.81,3.93,0,2.8
+360,2025-03-01,Makeup,New Buyer,6187.09,3.56,1,5.0
+361,2025-03-01,Skincare,Luxe Buyer,8693.61,8.95,0,3.3
+362,2025-03-01,Hair Care,Luxe Buyer,7394.41,6.03,1,3.3
+363,2025-03-01,Fragrance,Repeat Buyer,4033.71,10.84,0,2.7
+364,2025-03-01,Bath and Body,Luxe Buyer,8151.09,5.0,1,3.6
+365,2025-03-01,Bath and Body,New Buyer,7437.36,5.48,0,5.0
+366,2025-03-02,Bath and Body,Luxe Buyer,8553.19,8.8,1,3.1
+367,2025-03-02,Bath and Body,New Buyer,10587.93,7.88,1,3.6
+368,2025-03-02,Skincare,Sale Hunter,4007.11,3.7,1,4.2
+369,2025-03-02,Makeup,Sale Hunter,4762.8,4.6,1,5.0
+370,2025-03-02,Hair Care,Sale Hunter,8603.61,8.85,0,2.1
+371,2025-03-02,Fragrance,Luxe Buyer,8047.75,8.33,0,4.3
+372,2025-03-03,Skincare,Luxe Buyer,2909.69,2.71,0,4.9
+373,2025-03-03,Hair Care,Sale Hunter,8326.49,4.47,0,4.2
+374,2025-03-03,Hair Care,Repeat Buyer,5458.01,8.2,0,5.0
+375,2025-03-03,Skincare,Sale Hunter,2060.11,5.4,0,5.0
+376,2025-03-03,Bath and Body,Luxe Buyer,4594.49,4.11,0,4.6
+377,2025-03-03,Wellness,Luxe Buyer,1298.34,6.41,1,3.9
+378,2025-03-04,Bath and Body,New Buyer,5475.22,11.69,1,3.5
+379,2025-03-04,Wellness,Repeat Buyer,7284.9,9.06,0,3.3
+380,2025-03-04,Hair Care,Repeat Buyer,9648.78,9.32,0,4.1
+381,2025-03-04,Makeup,Luxe Buyer,2957.4,7.15,1,3.6
+382,2025-03-04,Skincare,New Buyer,4291.85,7.24,0,3.4
+383,2025-03-05,Fragrance,Luxe Buyer,5123.04,9.14,1,4.6
+384,2025-03-05,Hair Care,Repeat Buyer,4646.21,5.33,1,4.1
+385,2025-03-05,Hair Care,Luxe Buyer,4994.63,8.27,1,4.4
+386,2025-03-06,Bath and Body,Sale Hunter,11498.85,8.19,0,4.1
+387,2025-03-06,Makeup,Sale Hunter,2979.94,7.81,0,4.6
+388,2025-03-06,Skincare,New Buyer,4964.83,4.78,1,4.7
+389,2025-03-06,Bath and Body,Luxe Buyer,4845.82,8.79,0,4.1
+390,2025-03-06,Wellness,Sale Hunter,1947.79,6.11,1,2.8
+391,2025-03-07,Fragrance,Sale Hunter,7022.39,9.28,1,4.4
+392,2025-03-07,Skincare,New Buyer,3039.53,11.99,1,3.4
+393,2025-03-07,Hair Care,Sale Hunter,5145.61,3.89,0,2.7
+394,2025-03-07,Makeup,Sale Hunter,4999.47,2.18,0,4.1
+395,2025-03-08,Bath and Body,Repeat Buyer,8020.63,11.55,0,2.8
+396,2025-03-08,Wellness,New Buyer,4168.64,4.55,0,4.0
+397,2025-03-08,Skincare,Sale Hunter,4898.07,1.03,0,2.8
+398,2025-03-08,Wellness,New Buyer,4899.48,6.83,0,2.9
+399,2025-03-08,Hair Care,Luxe Buyer,9323.85,9.62,1,5.0
+400,2025-03-08,Skincare,Repeat Buyer,5054.06,5.42,1,3.8
+401,2025-03-08,Wellness,Sale Hunter,7971.43,4.09,1,3.9
+402,2025-03-09,Wellness,Repeat Buyer,6429.99,8.86,1,4.5
+403,2025-03-09,Fragrance,New Buyer,5412.07,4.95,0,2.9
+404,2025-03-09,Fragrance,New Buyer,6272.45,8.76,1,3.4
+405,2025-03-09,Skincare,Repeat Buyer,3422.46,7.08,1,3.6
+406,2025-03-09,Makeup,New Buyer,5808.46,6.13,0,3.9
+407,2025-03-09,Fragrance,Luxe Buyer,1700.47,2.0,0,3.7
+408,2025-03-10,Makeup,Repeat Buyer,4869.06,6.35,0,5.0
+409,2025-03-10,Makeup,Repeat Buyer,2542.04,6.14,0,4.4
+410,2025-03-10,Fragrance,Sale Hunter,4306.43,6.55,0,4.1
+411,2025-03-10,Hair Care,Luxe Buyer,938.66,3.78,0,5.0
+412,2025-03-10,Hair Care,New Buyer,4993.38,7.97,1,3.4
+413,2025-03-10,Skincare,Sale Hunter,1861.14,3.21,0,2.4
+414,2025-03-11,Makeup,Sale Hunter,6363.39,10.97,1,4.8
+415,2025-03-11,Skincare,Sale Hunter,3130.68,7.67,0,3.4
+416,2025-03-11,Skincare,Luxe Buyer,4111.26,8.48,0,3.8
+417,2025-03-11,Skincare,Luxe Buyer,4745.71,11.46,1,4.7
+418,2025-03-11,Wellness,Luxe Buyer,10799.96,6.3,1,4.4
+419,2025-03-11,Bath and Body,New Buyer,10368.7,8.18,1,4.0
+420,2025-03-11,Wellness,Sale Hunter,10966.91,10.51,1,4.0
+421,2025-03-11,Skincare,New Buyer,317.09,2.15,0,4.4
+422,2025-03-11,Hair Care,Luxe Buyer,6305.32,3.14,0,4.0
+423,2025-03-12,Bath and Body,Luxe Buyer,6896.53,9.46,0,4.7
+424,2025-03-12,Skincare,Luxe Buyer,5037.2,5.48,1,3.4
+425,2025-03-12,Fragrance,New Buyer,4524.68,7.32,1,3.5
+426,2025-03-12,Skincare,Luxe Buyer,2863.13,3.85,0,4.0
+427,2025-03-12,Hair Care,Repeat Buyer,4758.75,7.57,1,2.6
+428,2025-03-12,Bath and Body,Luxe Buyer,7820.6,9.9,0,3.3
+429,2025-03-12,Skincare,Repeat Buyer,3481.96,6.33,1,4.6
+430,2025-03-12,Bath and Body,New Buyer,6795.26,4.92,0,4.0
+431,2025-03-13,Hair Care,Repeat Buyer,6093.84,5.18,0,5.0
+432,2025-03-13,Bath and Body,Luxe Buyer,8417.95,4.97,1,3.6
+433,2025-03-13,Hair Care,Luxe Buyer,5630.73,6.75,0,4.5
+434,2025-03-13,Bath and Body,New Buyer,11498.85,5.76,0,4.1
+435,2025-03-13,Bath and Body,Sale Hunter,9374.85,7.07,0,2.9
+436,2025-03-13,Fragrance,New Buyer,6615.85,6.14,0,2.1
+437,2025-03-14,Wellness,New Buyer,8692.31,8.37,1,4.4
+438,2025-03-14,Wellness,Repeat Buyer,6258.06,6.51,0,4.6
+439,2025-03-14,Skincare,Sale Hunter,6212.75,8.37,1,5.0
+440,2025-03-14,Bath and Body,Sale Hunter,7856.73,7.57,0,4.4
+441,2025-03-14,Bath and Body,New Buyer,5763.73,2.52,0,3.7
+442,2025-03-14,Bath and Body,Sale Hunter,8684.87,9.2,1,3.9
+443,2025-03-14,Makeup,Repeat Buyer,3510.52,8.27,1,3.8
+444,2025-03-14,Makeup,Luxe Buyer,4114.4,7.17,0,3.3
+445,2025-03-14,Skincare,Luxe Buyer,5713.61,7.32,1,4.0
+446,2025-03-14,Fragrance,New Buyer,4614.51,5.46,1,4.1
+447,2025-03-15,Fragrance,Sale Hunter,5141.42,4.97,0,3.8
+448,2025-03-15,Wellness,Repeat Buyer,8727.41,7.38,1,4.5
+449,2025-03-15,Hair Care,Repeat Buyer,9038.04,8.58,0,3.7
+450,2025-03-15,Hair Care,New Buyer,4099.77,6.23,1,3.0
+451,2025-03-15,Wellness,Sale Hunter,9006.46,4.05,0,3.6
+452,2025-03-15,Fragrance,Repeat Buyer,7325.98,4.17,0,3.9
+453,2025-03-16,Hair Care,Sale Hunter,5718.25,8.49,1,4.0
+454,2025-03-16,Fragrance,Sale Hunter,2402.06,7.46,0,2.9
+455,2025-03-16,Makeup,New Buyer,6124.46,7.85,0,2.8
+456,2025-03-16,Skincare,New Buyer,6258.68,4.34,0,3.1
+457,2025-03-16,Wellness,Luxe Buyer,11046.78,7.91,0,3.5
+458,2025-03-16,Skincare,Luxe Buyer,3322.81,5.02,0,3.1
+459,2025-03-16,Wellness,New Buyer,8065.0,10.79,0,3.7
+460,2025-03-16,Wellness,Repeat Buyer,6555.58,8.75,0,3.9
+461,2025-03-16,Makeup,Sale Hunter,6534.12,7.82,1,3.6
+462,2025-03-17,Hair Care,Sale Hunter,7862.55,7.66,1,4.7
+463,2025-03-17,Skincare,New Buyer,5964.54,10.74,0,4.1
+464,2025-03-17,Skincare,Repeat Buyer,4436.82,5.45,1,4.8
+465,2025-03-17,Bath and Body,Sale Hunter,2725.79,8.04,1,4.2
+466,2025-03-17,Makeup,Repeat Buyer,1586.83,4.33,1,4.8
+467,2025-03-17,Fragrance,Sale Hunter,3158.8,4.67,0,3.8
+468,2025-03-18,Skincare,Repeat Buyer,2181.65,1.17,0,3.3
+469,2025-03-18,Bath and Body,Sale Hunter,9400.74,10.94,0,4.0
+470,2025-03-18,Makeup,Luxe Buyer,3321.62,10.65,0,3.6
+471,2025-03-18,Hair Care,Luxe Buyer,5907.57,6.41,0,3.8
+472,2025-03-18,Bath and Body,Sale Hunter,7332.45,5.72,0,4.5
+473,2025-03-18,Fragrance,Sale Hunter,4598.96,2.79,1,3.4
+474,2025-03-18,Fragrance,Sale Hunter,6911.23,5.33,0,4.8
+475,2025-03-18,Wellness,Luxe Buyer,8000.32,7.54,1,3.7
+476,2025-03-18,Makeup,Sale Hunter,6279.54,6.69,0,4.0
+477,2025-03-19,Skincare,New Buyer,2608.58,8.2,0,3.0
+478,2025-03-19,Bath and Body,Luxe Buyer,2221.24,8.23,1,4.1
+479,2025-03-19,Fragrance,Luxe Buyer,9446.89,8.9,0,3.9
+480,2025-03-19,Fragrance,Sale Hunter,6597.41,6.44,1,2.5
+481,2025-03-20,Skincare,Repeat Buyer,1634.21,5.39,0,5.0
+482,2025-03-20,Bath and Body,Sale Hunter,4437.74,0.9,1,5.0
+483,2025-03-20,Bath and Body,Repeat Buyer,2780.48,4.32,1,3.4
+484,2025-03-20,Bath and Body,New Buyer,8352.46,9.84,1,3.3
+485,2025-03-20,Skincare,Repeat Buyer,2155.85,6.78,1,4.8
+486,2025-03-20,Hair Care,New Buyer,3783.76,3.57,0,4.5
+487,2025-03-20,Makeup,New Buyer,5542.51,9.06,1,4.3
+488,2025-03-20,Fragrance,Sale Hunter,7805.69,5.37,0,3.1
+489,2025-03-20,Fragrance,Luxe Buyer,399.85,11.4,1,4.3
+490,2025-03-21,Wellness,Luxe Buyer,9674.29,9.5,1,3.7
+491,2025-03-21,Fragrance,Repeat Buyer,5207.16,0.6,0,3.9
+492,2025-03-21,Bath and Body,Repeat Buyer,8623.5,9.37,1,5.0
+493,2025-03-21,Hair Care,Repeat Buyer,2975.62,10.83,0,4.5
+494,2025-03-21,Skincare,Repeat Buyer,4580.75,7.37,1,4.3
+495,2025-03-21,Skincare,Sale Hunter,4267.42,3.59,0,3.7
+496,2025-03-22,Wellness,Repeat Buyer,11498.85,7.77,0,3.3
+497,2025-03-22,Fragrance,Sale Hunter,9905.12,9.49,0,4.5
+498,2025-03-22,Hair Care,Sale Hunter,7145.82,5.38,1,3.2
+499,2025-03-22,Fragrance,Repeat Buyer,8157.76,8.38,1,5.0
+500,2025-03-22,Fragrance,Repeat Buyer,8055.94,6.11,0,3.8
+501,2025-03-22,Hair Care,Repeat Buyer,5200.3,11.87,1,4.9
+502,2025-03-22,Bath and Body,Repeat Buyer,9336.67,12.31,1,4.2
+503,2025-03-23,Bath and Body,Luxe Buyer,7269.82,3.12,0,3.6
+504,2025-03-23,Makeup,Luxe Buyer,1829.21,5.38,0,4.7
+505,2025-03-23,Skincare,Luxe Buyer,4332.64,6.09,1,4.9
+506,2025-03-23,Wellness,Sale Hunter,6709.04,3.26,0,3.7
+507,2025-03-23,Hair Care,New Buyer,3514.21,6.46,0,3.1
+508,2025-03-24,Skincare,Repeat Buyer,2039.94,6.61,0,3.3
+509,2025-03-24,Fragrance,Sale Hunter,6559.86,10.53,1,3.1
+510,2025-03-24,Hair Care,Sale Hunter,4274.8,5.18,0,4.6
+511,2025-03-24,Skincare,Repeat Buyer,3672.02,7.31,0,4.9
+512,2025-03-24,Skincare,Luxe Buyer,5303.43,8.82,0,5.0
+513,2025-03-24,Wellness,Luxe Buyer,2331.14,7.25,1,3.2
+514,2025-03-25,Wellness,Sale Hunter,11498.85,12.22,0,3.3
+515,2025-03-25,Skincare,Sale Hunter,5945.37,8.46,0,2.8
+516,2025-03-25,Bath and Body,New Buyer,7983.0,4.22,0,3.6
+517,2025-03-25,Bath and Body,Sale Hunter,7679.74,6.0,0,3.5
+518,2025-03-25,Skincare,New Buyer,5403.2,5.5,0,4.3
+519,2025-03-25,Skincare,Sale Hunter,5970.15,5.94,1,4.7
+520,2025-03-25,Skincare,Repeat Buyer,2378.1,1.31,1,4.2
+521,2025-03-25,Wellness,Sale Hunter,9899.73,6.06,1,3.6
+522,2025-03-25,Fragrance,Repeat Buyer,9081.57,6.36,1,5.0
+523,2025-03-25,Bath and Body,New Buyer,9750.9,4.58,1,4.3
+524,2025-03-26,Wellness,New Buyer,6065.63,5.62,0,4.0
+525,2025-03-26,Fragrance,Repeat Buyer,8503.15,10.22,1,4.4
+526,2025-03-26,Bath and Body,Luxe Buyer,11498.85,7.68,1,4.7
+527,2025-03-26,Wellness,Sale Hunter,11498.85,13.2,1,5.0
+528,2025-03-26,Makeup,Luxe Buyer,5311.35,3.76,1,4.2
+529,2025-03-26,Hair Care,Repeat Buyer,5946.33,12.2,1,5.0
+530,2025-03-26,Hair Care,Sale Hunter,6808.59,8.88,1,3.5
+531,2025-03-27,Hair Care,New Buyer,8259.31,8.58,1,4.3
+532,2025-03-27,Hair Care,Luxe Buyer,4105.76,4.99,0,4.4
+533,2025-03-27,Wellness,Repeat Buyer,10290.57,10.38,1,3.9
+534,2025-03-27,Bath and Body,Luxe Buyer,6615.28,0.79,0,4.4
+535,2025-03-27,Makeup,New Buyer,5306.31,8.26,1,4.4
+536,2025-03-27,Wellness,Luxe Buyer,6551.62,6.76,0,5.0
+537,2025-03-27,Bath and Body,Repeat Buyer,10723.48,9.1,1,4.4
+538,2025-03-28,Skincare,Sale Hunter,3933.36,5.37,0,4.4
+539,2025-03-28,Fragrance,New Buyer,7431.8,5.21,0,4.5
+540,2025-03-28,Hair Care,New Buyer,5143.62,7.59,0,3.2
+541,2025-03-28,Skincare,Repeat Buyer,2317.17,4.69,0,3.6
+542,2025-03-28,Makeup,Repeat Buyer,7049.4,4.67,0,2.8
+543,2025-03-28,Bath and Body,Repeat Buyer,4395.7,6.83,1,3.0
+544,2025-03-28,Fragrance,Luxe Buyer,6981.37,7.33,0,4.2
+545,2025-03-29,Wellness,Sale Hunter,11498.85,13.2,1,4.5
+546,2025-03-29,Wellness,Luxe Buyer,9285.33,5.46,0,3.6
+547,2025-03-29,Skincare,Sale Hunter,2188.83,3.29,1,4.0
+548,2025-03-29,Wellness,Repeat Buyer,8402.8,7.4,0,4.2
+549,2025-03-29,Fragrance,Luxe Buyer,4493.73,9.11,0,4.0
+550,2025-03-29,Bath and Body,Luxe Buyer,9581.55,10.51,0,5.0
+551,2025-03-29,Fragrance,Luxe Buyer,5230.51,3.42,0,4.9
+552,2025-03-29,Fragrance,New Buyer,8047.82,7.14,1,4.1
+553,2025-03-29,Wellness,Repeat Buyer,8609.38,8.72,1,4.1
+554,2025-03-30,Skincare,Luxe Buyer,5263.18,10.11,1,4.5
+555,2025-03-30,Hair Care,Sale Hunter,6581.52,5.93,0,5.0
+556,2025-03-30,Skincare,Repeat Buyer,4170.14,3.86,0,4.5
+557,2025-03-30,Wellness,New Buyer,8136.3,9.15,0,3.6
+558,2025-03-30,Wellness,Sale Hunter,9823.89,9.27,1,4.1
+559,2025-03-31,Wellness,Sale Hunter,8504.49,2.06,0,3.7
+560,2025-03-31,Hair Care,New Buyer,5622.63,6.33,0,4.4
+561,2025-03-31,Skincare,Sale Hunter,4080.17,9.08,0,4.0
+562,2025-03-31,Skincare,Luxe Buyer,5353.88,5.67,1,3.7
+563,2025-03-31,Hair Care,Repeat Buyer,7927.58,10.06,0,4.2
+564,2025-03-31,Fragrance,Sale Hunter,6929.87,7.78,1,3.8
+565,2025-03-31,Bath and Body,Repeat Buyer,10623.07,6.1,0,2.9
+566,2025-03-31,Fragrance,New Buyer,7642.34,11.46,1,5.0
+567,2025-03-31,Wellness,Sale Hunter,9733.27,4.56,1,4.3
+568,2025-04-01,Fragrance,New Buyer,5925.89,7.06,0,3.4
+569,2025-04-01,Hair Care,Luxe Buyer,4949.13,8.85,1,4.6
+570,2025-04-01,Skincare,Luxe Buyer,1220.99,6.58,1,3.8
+571,2025-04-01,Skincare,Luxe Buyer,2930.19,4.28,0,3.3
+572,2025-04-01,Wellness,New Buyer,3847.96,7.62,1,3.3
+573,2025-04-01,Fragrance,Luxe Buyer,6823.71,7.28,0,3.3
+574,2025-04-01,Wellness,Repeat Buyer,8132.86,5.76,1,3.9
+575,2025-04-01,Hair Care,Luxe Buyer,7588.18,6.25,0,2.6
+576,2025-04-01,Skincare,Repeat Buyer,3942.45,5.86,1,4.3
+577,2025-04-01,Hair Care,New Buyer,639.93,0.6,0,4.0
+578,2025-04-01,Hair Care,New Buyer,6787.73,10.41,1,4.8
+579,2025-04-02,Skincare,New Buyer,3627.29,6.1,0,4.7
+580,2025-04-02,Skincare,Sale Hunter,2374.3,5.33,1,3.9
+581,2025-04-03,Bath and Body,Luxe Buyer,7127.97,4.31,0,4.1
+582,2025-04-03,Makeup,Luxe Buyer,2161.93,0.6,1,4.6
+583,2025-04-03,Bath and Body,Repeat Buyer,4444.74,10.16,1,4.0
+584,2025-04-03,Bath and Body,Luxe Buyer,7313.62,8.89,0,4.4
+585,2025-04-03,Fragrance,New Buyer,5722.65,8.77,0,4.7
+586,2025-04-03,Makeup,Repeat Buyer,7586.25,8.8,0,4.7
+587,2025-04-03,Hair Care,Repeat Buyer,6834.12,4.5,0,3.2
+588,2025-04-04,Makeup,Repeat Buyer,4858.53,8.79,1,4.4
+589,2025-04-04,Fragrance,Luxe Buyer,5682.39,7.82,1,3.3
+590,2025-04-04,Makeup,Sale Hunter,6095.63,2.11,0,4.8
+591,2025-04-04,Hair Care,New Buyer,4617.55,10.32,1,4.9
+592,2025-04-04,Bath and Body,New Buyer,10088.97,7.62,1,4.5
+593,2025-04-04,Skincare,Luxe Buyer,5006.04,7.26,0,4.2
+594,2025-04-04,Bath and Body,New Buyer,8082.63,8.1,1,5.0
+595,2025-04-04,Wellness,Repeat Buyer,11498.85,9.36,1,5.0
+596,2025-04-04,Makeup,Repeat Buyer,5679.24,3.99,0,3.5
+597,2025-04-05,Skincare,Repeat Buyer,8105.7,4.61,0,4.4
+598,2025-04-05,Fragrance,Sale Hunter,7367.6,8.37,0,3.0
+599,2025-04-05,Bath and Body,Sale Hunter,7925.2,7.56,0,3.6
+600,2025-04-05,Skincare,New Buyer,4693.03,4.83,0,3.7
+601,2025-04-05,Makeup,Sale Hunter,4682.74,9.03,0,3.4
+602,2025-04-05,Bath and Body,New Buyer,8975.79,7.8,0,4.6
+603,2025-04-05,Skincare,Sale Hunter,3111.19,3.28,1,4.0
+604,2025-04-05,Hair Care,New Buyer,5990.2,4.81,0,4.4
+605,2025-04-05,Hair Care,Repeat Buyer,3035.16,3.15,0,3.6
+606,2025-04-05,Hair Care,Luxe Buyer,5299.62,9.38,0,3.1
+607,2025-04-06,Hair Care,Repeat Buyer,7043.42,10.51,0,4.8
+608,2025-04-06,Makeup,Luxe Buyer,6010.65,6.8,0,3.6
+609,2025-04-06,Skincare,New Buyer,4315.17,2.75,0,4.7
+610,2025-04-06,Fragrance,Repeat Buyer,7982.05,9.27,1,4.4
+611,2025-04-06,Hair Care,Repeat Buyer,5524.49,5.96,1,3.7
+612,2025-04-06,Makeup,Luxe Buyer,3540.91,0.6,0,3.5
+613,2025-04-06,Skincare,Repeat Buyer,3176.19,4.56,0,4.3
+614,2025-04-06,Makeup,Sale Hunter,3256.22,9.17,0,3.6
+615,2025-04-07,Fragrance,New Buyer,5301.5,9.06,0,3.9
+616,2025-04-07,Fragrance,Repeat Buyer,5857.51,10.04,1,4.3
+617,2025-04-07,Hair Care,New Buyer,7365.55,10.54,1,3.8
+618,2025-04-07,Wellness,Luxe Buyer,7323.82,9.58,1,3.9
+619,2025-04-07,Skincare,New Buyer,3993.21,11.52,0,3.3
+620,2025-04-07,Bath and Body,Repeat Buyer,10901.73,9.04,0,3.9
+621,2025-04-08,Hair Care,Sale Hunter,1498.78,5.55,0,2.4
+622,2025-04-08,Skincare,New Buyer,4512.94,5.84,1,4.4
+623,2025-04-08,Skincare,Sale Hunter,763.86,5.09,0,3.7
+624,2025-04-08,Fragrance,New Buyer,5894.16,4.91,0,4.2
+625,2025-04-08,Bath and Body,New Buyer,11297.46,9.1,1,4.0
+626,2025-04-08,Hair Care,Luxe Buyer,4230.1,6.17,1,4.1
+627,2025-04-08,Hair Care,Sale Hunter,10712.47,5.35,0,3.9
+628,2025-04-08,Wellness,Repeat Buyer,8027.59,10.39,0,3.5
+629,2025-04-08,Skincare,New Buyer,5633.95,6.45,1,3.7
+630,2025-04-09,Makeup,Sale Hunter,5114.97,8.79,0,4.3
+631,2025-04-09,Skincare,Luxe Buyer,5747.7,5.44,0,3.3
+632,2025-04-09,Makeup,Repeat Buyer,2278.1,7.02,0,4.1
+633,2025-04-09,Fragrance,Luxe Buyer,6242.81,5.77,0,3.2
+634,2025-04-09,Makeup,Luxe Buyer,7073.75,2.41,0,3.1
+635,2025-04-09,Hair Care,Luxe Buyer,3137.81,5.8,0,3.5
+636,2025-04-10,Hair Care,Luxe Buyer,3545.64,8.12,1,4.0
+637,2025-04-10,Skincare,New Buyer,541.61,1.68,0,3.4
+638,2025-04-10,Wellness,Luxe Buyer,8540.7,4.82,1,4.0
+639,2025-04-11,Wellness,New Buyer,6472.43,5.33,1,4.9
+640,2025-04-11,Skincare,New Buyer,3180.37,1.96,0,3.3
+641,2025-04-12,Skincare,Luxe Buyer,5905.65,4.32,0,3.4
+642,2025-04-12,Hair Care,Repeat Buyer,7177.63,4.1,0,3.8
+643,2025-04-12,Skincare,Repeat Buyer,3022.73,7.84,0,3.8
+644,2025-04-12,Hair Care,Sale Hunter,7784.5,2.62,0,4.2
+645,2025-04-12,Fragrance,Sale Hunter,6720.98,5.99,0,2.6
+646,2025-04-12,Fragrance,Repeat Buyer,5855.44,5.72,0,3.2
+647,2025-04-12,Hair Care,Luxe Buyer,7998.08,5.59,0,4.5
+648,2025-04-12,Wellness,Luxe Buyer,6939.71,7.65,0,4.1
+649,2025-04-12,Fragrance,Luxe Buyer,5919.58,9.76,0,4.5
+650,2025-04-13,Wellness,Repeat Buyer,11498.85,11.26,1,4.6
+651,2025-04-13,Wellness,Repeat Buyer,4595.61,7.73,0,2.9
+652,2025-04-13,Bath and Body,New Buyer,6447.41,9.87,0,3.4
+653,2025-04-14,Makeup,Luxe Buyer,6709.44,5.15,1,3.8
+654,2025-04-14,Wellness,New Buyer,9069.29,6.07,0,4.5
+655,2025-04-14,Skincare,New Buyer,6845.23,6.63,0,5.0
+656,2025-04-14,Wellness,Luxe Buyer,8174.22,6.63,1,3.5
+657,2025-04-14,Hair Care,New Buyer,5430.8,7.7,0,3.8
+658,2025-04-14,Bath and Body,New Buyer,5433.72,7.28,1,4.6
+659,2025-04-15,Hair Care,New Buyer,2793.07,5.26,1,4.0
+660,2025-04-15,Skincare,Luxe Buyer,4294.09,7.28,0,4.9
+661,2025-04-15,Bath and Body,Repeat Buyer,4236.81,10.2,1,4.1
+662,2025-04-15,Hair Care,New Buyer,6390.89,7.98,1,2.9
+663,2025-04-15,Bath and Body,Luxe Buyer,6624.64,6.11,1,4.3
+664,2025-04-15,Fragrance,New Buyer,8167.58,4.07,0,3.3
+665,2025-04-15,Makeup,Sale Hunter,8812.09,4.36,1,4.3
+666,2025-04-15,Skincare,Sale Hunter,1846.8,9.02,0,4.3
+667,2025-04-15,Makeup,Repeat Buyer,3016.22,7.52,1,4.5
+668,2025-04-16,Wellness,New Buyer,5958.2,10.32,0,3.8
+669,2025-04-16,Makeup,Sale Hunter,6490.26,4.65,0,4.6
+670,2025-04-16,Wellness,Sale Hunter,2810.3,4.61,1,3.4
+671,2025-04-16,Bath and Body,Luxe Buyer,6142.08,8.03,0,3.6
+672,2025-04-16,Makeup,New Buyer,1696.86,7.75,0,3.0
+673,2025-04-16,Hair Care,Repeat Buyer,5508.9,4.99,0,4.1
+674,2025-04-16,Makeup,Repeat Buyer,3129.34,5.9,0,4.2
+675,2025-04-17,Hair Care,Sale Hunter,4919.05,4.76,1,3.4
+676,2025-04-17,Skincare,Luxe Buyer,5405.39,9.4,1,3.6
+677,2025-04-17,Hair Care,Luxe Buyer,4488.55,6.69,0,4.1
+678,2025-04-17,Skincare,Repeat Buyer,3983.39,8.03,0,2.9
+679,2025-04-17,Skincare,Repeat Buyer,2589.04,4.5,0,3.1
+680,2025-04-17,Skincare,Repeat Buyer,5848.01,7.78,1,4.3
+681,2025-04-17,Hair Care,Luxe Buyer,5465.38,5.5,0,4.5
+682,2025-04-18,Hair Care,Luxe Buyer,4056.87,5.43,0,4.0
+683,2025-04-18,Hair Care,New Buyer,4856.66,4.85,0,3.5
+684,2025-04-18,Bath and Body,New Buyer,7491.31,12.6,1,5.0
+685,2025-04-18,Fragrance,New Buyer,4566.33,2.53,0,4.3
+686,2025-04-18,Skincare,Luxe Buyer,5471.94,6.21,1,4.0
+687,2025-04-18,Makeup,Repeat Buyer,6976.58,4.65,0,3.8
+688,2025-04-18,Fragrance,Sale Hunter,8102.82,5.44,0,3.1
+689,2025-04-18,Skincare,New Buyer,2433.52,7.17,0,4.5
+690,2025-04-18,Makeup,Repeat Buyer,3117.4,7.97,0,4.4
+691,2025-04-18,Hair Care,New Buyer,6616.54,3.16,1,3.8
+692,2025-04-19,Hair Care,Luxe Buyer,5052.17,7.23,0,3.8
+693,2025-04-19,Fragrance,Sale Hunter,9902.64,6.89,1,4.0
+694,2025-04-19,Bath and Body,New Buyer,6842.02,5.16,0,5.0
+695,2025-04-19,Makeup,Luxe Buyer,831.48,5.34,0,3.4
+696,2025-04-19,Skincare,Luxe Buyer,3059.36,0.6,1,5.0
+697,2025-04-20,Fragrance,Luxe Buyer,8832.61,6.49,0,4.7
+698,2025-04-20,Wellness,New Buyer,8077.07,5.59,0,4.4
+699,2025-04-20,Fragrance,New Buyer,7989.09,7.89,1,3.4
+700,2025-04-20,Fragrance,New Buyer,4115.0,5.51,1,3.4
+701,2025-04-20,Hair Care,Luxe Buyer,6198.39,2.27,0,2.5
+702,2025-04-20,Skincare,Sale Hunter,6912.6,7.55,1,3.5
+703,2025-04-21,Wellness,Repeat Buyer,6603.53,8.85,0,4.8
+704,2025-04-21,Bath and Body,New Buyer,6169.95,5.29,1,4.9
+705,2025-04-21,Makeup,Repeat Buyer,2775.03,5.81,1,4.8
+706,2025-04-21,Skincare,Luxe Buyer,5222.23,7.09,0,4.1
+707,2025-04-21,Wellness,Luxe Buyer,8413.66,7.51,1,4.3
+708,2025-04-21,Skincare,Repeat Buyer,4971.65,5.6,0,4.4
+709,2025-04-22,Bath and Body,Repeat Buyer,7045.99,6.05,1,3.9
+710,2025-04-22,Makeup,Luxe Buyer,6009.26,6.03,0,4.0
+711,2025-04-22,Skincare,Luxe Buyer,2793.03,8.46,1,4.4
+712,2025-04-23,Skincare,Repeat Buyer,4147.89,5.18,0,3.8
+713,2025-04-23,Skincare,Luxe Buyer,5035.0,8.63,0,3.6
+714,2025-04-23,Bath and Body,Sale Hunter,11175.68,13.07,1,3.9
+715,2025-04-23,Fragrance,New Buyer,7011.04,11.29,1,3.3
+716,2025-04-24,Skincare,Repeat Buyer,2231.97,4.23,0,3.9
+717,2025-04-24,Skincare,Repeat Buyer,4335.62,5.21,0,3.5
+718,2025-04-24,Fragrance,Sale Hunter,2802.33,2.58,0,4.7
+719,2025-04-24,Bath and Body,Repeat Buyer,8436.5,3.55,0,4.0
+720,2025-04-24,Makeup,Repeat Buyer,6062.96,9.43,1,4.5
+721,2025-04-24,Skincare,Sale Hunter,3901.72,7.52,0,3.4
+722,2025-04-24,Skincare,Repeat Buyer,5124.54,6.44,0,4.2
+723,2025-04-24,Bath and Body,New Buyer,2862.89,5.57,0,3.7
+724,2025-04-24,Makeup,Sale Hunter,4864.91,6.1,0,3.7
+725,2025-04-24,Makeup,Luxe Buyer,4372.27,4.17,0,3.6
+726,2025-04-24,Skincare,Sale Hunter,851.16,5.95,0,3.3
+727,2025-04-24,Wellness,Luxe Buyer,6161.0,7.11,1,3.6
+728,2025-04-24,Skincare,Luxe Buyer,3039.5,3.73,1,4.1
+729,2025-04-25,Fragrance,Luxe Buyer,8212.21,7.51,0,3.0
+730,2025-04-25,Skincare,Repeat Buyer,2740.04,7.02,0,4.1
+731,2025-04-26,Makeup,New Buyer,5502.37,9.59,1,4.0
+732,2025-04-26,Fragrance,New Buyer,7334.66,6.43,1,3.7
+733,2025-04-26,Makeup,New Buyer,5378.55,7.79,1,3.5
+734,2025-04-26,Wellness,Repeat Buyer,7540.13,7.1,0,4.7
+735,2025-04-26,Skincare,Sale Hunter,3366.01,4.55,0,5.0
+736,2025-04-26,Makeup,Repeat Buyer,4715.25,9.34,0,3.6
+737,2025-04-26,Hair Care,New Buyer,3804.69,2.55,0,2.9
+738,2025-04-27,Hair Care,Sale Hunter,3040.07,2.71,0,4.0
+739,2025-04-27,Hair Care,Repeat Buyer,3604.88,6.7,1,4.8
+740,2025-04-27,Bath and Body,Sale Hunter,9192.19,8.41,1,4.6
+741,2025-04-27,Hair Care,Repeat Buyer,5571.41,6.21,0,3.8
+742,2025-04-27,Bath and Body,Luxe Buyer,7026.16,9.72,1,3.8
+743,2025-04-27,Skincare,Luxe Buyer,2556.71,6.75,0,4.1
+744,2025-04-27,Makeup,Repeat Buyer,5596.11,5.77,1,4.3
+745,2025-04-27,Bath and Body,Sale Hunter,7824.66,8.06,0,4.3
+746,2025-04-27,Hair Care,New Buyer,5779.69,5.32,1,3.5
+747,2025-04-28,Skincare,Repeat Buyer,5288.82,8.95,0,2.7
+748,2025-04-28,Fragrance,Repeat Buyer,3949.28,6.53,1,4.5
+749,2025-04-28,Fragrance,New Buyer,8570.32,4.4,1,4.7
+750,2025-04-28,Skincare,Sale Hunter,3737.57,7.6,0,3.0
+751,2025-04-28,Hair Care,Repeat Buyer,4924.19,6.9,0,3.1
+752,2025-04-28,Skincare,Luxe Buyer,4630.87,6.08,1,3.7
+753,2025-04-29,Fragrance,Sale Hunter,6449.03,2.29,1,3.4
+754,2025-04-29,Skincare,New Buyer,4628.51,2.33,1,3.9
+755,2025-04-29,Skincare,New Buyer,1570.53,3.26,1,3.8
+756,2025-04-29,Bath and Body,Sale Hunter,1267.16,7.41,1,4.3
+757,2025-04-29,Wellness,Repeat Buyer,6363.36,6.55,0,3.7
+758,2025-04-29,Fragrance,Luxe Buyer,6028.47,7.65,0,2.5
+759,2025-04-29,Wellness,Repeat Buyer,7321.75,2.46,1,3.6
+760,2025-04-29,Wellness,Luxe Buyer,9855.26,5.79,0,4.5
+761,2025-04-29,Skincare,Luxe Buyer,5075.99,2.35,1,4.9
+762,2025-04-29,Fragrance,Luxe Buyer,5178.63,1.84,1,4.6
+763,2025-04-30,Hair Care,Sale Hunter,7237.24,9.02,0,4.0
+764,2025-04-30,Hair Care,New Buyer,5329.35,5.7,1,3.2
+765,2025-04-30,Wellness,New Buyer,3624.05,4.23,1,4.2
+766,2025-04-30,Fragrance,Sale Hunter,7902.63,7.08,1,3.5
+767,2025-04-30,Fragrance,Repeat Buyer,7421.89,9.38,0,4.5
+768,2025-04-30,Wellness,Luxe Buyer,5052.4,4.42,0,3.6
+769,2025-04-30,Skincare,Repeat Buyer,1160.05,6.24,1,4.0
+770,2025-05-01,Fragrance,Sale Hunter,5260.04,8.69,1,3.2
+771,2025-05-01,Wellness,Sale Hunter,7477.01,5.38,1,5.0
+772,2025-05-01,Makeup,New Buyer,2077.34,3.99,0,4.0
+773,2025-05-01,Makeup,Luxe Buyer,5251.57,6.39,0,3.7
+774,2025-05-01,Hair Care,Sale Hunter,4021.99,8.26,0,4.2
+775,2025-05-01,Makeup,Sale Hunter,6595.21,1.37,1,3.9
+776,2025-05-01,Skincare,Sale Hunter,4365.68,8.25,1,4.6
+777,2025-05-01,Skincare,Sale Hunter,4827.63,3.38,0,3.7
+778,2025-05-02,Fragrance,Sale Hunter,4297.8,3.04,0,2.6
+779,2025-05-02,Makeup,New Buyer,3715.48,7.44,1,3.2
+780,2025-05-02,Bath and Body,New Buyer,5172.28,0.85,0,3.3
+781,2025-05-02,Hair Care,Sale Hunter,9836.28,2.76,0,4.0
+782,2025-05-02,Makeup,Sale Hunter,6233.88,7.0,0,5.0
+783,2025-05-02,Bath and Body,New Buyer,8312.86,8.9,1,5.0
+784,2025-05-02,Makeup,Luxe Buyer,3245.64,9.35,0,3.9
+785,2025-05-03,Wellness,Luxe Buyer,8233.61,6.49,0,4.1
+786,2025-05-03,Bath and Body,Luxe Buyer,5674.59,6.33,1,3.5
+787,2025-05-03,Wellness,Repeat Buyer,8258.42,8.94,1,3.2
+788,2025-05-03,Wellness,Sale Hunter,2026.42,5.5,0,3.9
+789,2025-05-03,Skincare,New Buyer,1966.92,4.58,0,3.3
+790,2025-05-03,Wellness,Sale Hunter,7258.9,5.01,0,3.6
+791,2025-05-04,Fragrance,New Buyer,4665.13,6.69,1,3.8
+792,2025-05-04,Makeup,Luxe Buyer,1405.86,3.1,0,4.3
+793,2025-05-04,Skincare,New Buyer,3622.87,5.96,0,3.8
+794,2025-05-04,Fragrance,Luxe Buyer,2678.02,0.6,0,4.4
+795,2025-05-04,Makeup,Sale Hunter,4862.87,2.71,1,4.5
+796,2025-05-04,Wellness,Repeat Buyer,11498.85,4.25,0,3.5
+797,2025-05-04,Skincare,Sale Hunter,5820.34,8.81,1,4.4
+798,2025-05-04,Bath and Body,Luxe Buyer,9410.05,8.96,0,4.1
+799,2025-05-04,Hair Care,Sale Hunter,4849.32,8.79,0,4.5
+800,2025-05-04,Makeup,New Buyer,3831.76,6.55,1,4.0
+801,2025-05-05,Skincare,Sale Hunter,3719.99,6.48,0,2.8
+802,2025-05-05,Bath and Body,Repeat Buyer,10181.46,12.29,1,4.2
+803,2025-05-05,Fragrance,Sale Hunter,9314.21,8.87,1,3.5
+804,2025-05-05,Wellness,Sale Hunter,7153.41,4.72,0,3.4
+805,2025-05-06,Fragrance,Luxe Buyer,5269.67,2.78,1,3.9
+806,2025-05-06,Skincare,Sale Hunter,1850.2,3.91,0,3.1
+807,2025-05-06,Makeup,Repeat Buyer,5375.93,3.04,1,4.9
+808,2025-05-06,Fragrance,New Buyer,8040.57,9.97,1,4.0
+809,2025-05-07,Skincare,New Buyer,3027.75,2.94,0,3.8
+810,2025-05-07,Hair Care,Repeat Buyer,3243.52,4.32,1,4.4
+811,2025-05-07,Hair Care,Luxe Buyer,7209.76,8.39,0,3.5
+812,2025-05-07,Bath and Body,Repeat Buyer,9628.17,8.38,0,3.9
+813,2025-05-07,Makeup,New Buyer,7142.33,4.28,0,4.2
+814,2025-05-07,Wellness,New Buyer,5637.93,7.91,1,2.8
+815,2025-05-07,Fragrance,Repeat Buyer,6234.66,6.17,0,3.8
+816,2025-05-07,Bath and Body,Repeat Buyer,8592.03,6.98,1,2.9
+817,2025-05-07,Makeup,Luxe Buyer,7375.1,9.59,0,4.2
+818,2025-05-07,Makeup,New Buyer,6739.56,9.89,0,3.1
+819,2025-05-07,Makeup,Repeat Buyer,5844.33,9.71,0,3.9
+820,2025-05-07,Wellness,Repeat Buyer,11498.85,6.49,1,4.2
+821,2025-05-07,Wellness,Luxe Buyer,11498.85,11.36,1,3.3
+822,2025-05-08,Wellness,Repeat Buyer,10130.08,10.28,1,5.0
+823,2025-05-08,Makeup,New Buyer,5100.77,7.53,0,4.4
+824,2025-05-08,Makeup,New Buyer,3610.29,8.32,1,4.5
+825,2025-05-08,Makeup,New Buyer,1196.08,0.6,0,2.8
+826,2025-05-08,Wellness,Luxe Buyer,4234.59,4.02,1,3.7
+827,2025-05-08,Fragrance,Repeat Buyer,8011.96,3.33,0,3.6
+828,2025-05-08,Bath and Body,Repeat Buyer,6209.11,5.81,0,4.4
+829,2025-05-09,Wellness,Sale Hunter,6059.76,2.83,1,4.2
+830,2025-05-09,Makeup,Sale Hunter,2486.61,5.04,1,4.2
+831,2025-05-09,Fragrance,New Buyer,5353.52,5.83,0,2.9
+832,2025-05-09,Makeup,Sale Hunter,5893.27,9.22,1,3.6
+833,2025-05-09,Bath and Body,Sale Hunter,6663.48,7.84,0,3.0
+834,2025-05-09,Bath and Body,New Buyer,9173.84,8.43,1,3.3
+835,2025-05-09,Skincare,Repeat Buyer,4106.78,12.23,0,4.6
+836,2025-05-09,Wellness,Luxe Buyer,6026.86,5.04,0,3.3
+837,2025-05-09,Skincare,Repeat Buyer,5749.48,5.01,0,3.8
+838,2025-05-10,Skincare,Luxe Buyer,6847.56,7.66,1,3.8
+839,2025-05-10,Fragrance,Sale Hunter,8249.56,8.7,1,3.8
+840,2025-05-10,Skincare,Sale Hunter,4820.11,10.39,1,3.5
+841,2025-05-10,Makeup,Sale Hunter,3760.47,8.79,0,4.9
+842,2025-05-10,Skincare,Sale Hunter,3921.25,7.53,0,4.1
+843,2025-05-10,Wellness,Luxe Buyer,11498.85,9.59,0,3.5
+844,2025-05-10,Skincare,New Buyer,302.79,2.04,1,3.8
+845,2025-05-10,Fragrance,Luxe Buyer,2797.33,6.65,0,4.1
+846,2025-05-10,Skincare,Sale Hunter,6079.04,7.5,0,3.9
+847,2025-05-11,Makeup,Repeat Buyer,3227.29,4.76,0,3.9
+848,2025-05-11,Skincare,Luxe Buyer,4705.54,8.23,1,4.5
+849,2025-05-11,Bath and Body,New Buyer,7288.4,5.42,0,4.6
+850,2025-05-11,Skincare,Repeat Buyer,3081.55,7.26,1,3.9
+851,2025-05-11,Bath and Body,New Buyer,2948.92,9.23,0,3.3
+852,2025-05-11,Wellness,Sale Hunter,8503.19,1.76,1,4.5
+853,2025-05-11,Hair Care,Sale Hunter,8294.78,9.11,1,3.0
+854,2025-05-11,Bath and Body,Sale Hunter,164.45,7.46,0,4.2
+855,2025-05-12,Skincare,New Buyer,3734.76,10.08,0,3.9
+856,2025-05-12,Wellness,New Buyer,11498.85,8.38,1,5.0
+857,2025-05-12,Bath and Body,Sale Hunter,7309.0,10.78,0,3.9
+858,2025-05-12,Bath and Body,Repeat Buyer,5523.03,6.57,1,3.7
+859,2025-05-12,Bath and Body,Repeat Buyer,5748.39,6.01,1,4.3
+860,2025-05-13,Wellness,Luxe Buyer,10890.63,12.56,0,2.9
+861,2025-05-13,Hair Care,Sale Hunter,7386.69,6.19,1,4.9
+862,2025-05-13,Makeup,New Buyer,7667.97,4.18,1,4.7
+863,2025-05-13,Bath and Body,Luxe Buyer,2368.08,3.4,0,3.4
+864,2025-05-13,Fragrance,Sale Hunter,3182.28,0.6,0,4.0
+865,2025-05-13,Fragrance,Luxe Buyer,11100.43,10.22,0,4.2
+866,2025-05-13,Fragrance,New Buyer,11333.26,9.42,1,4.8
+867,2025-05-13,Skincare,New Buyer,6532.27,10.02,0,4.2
+868,2025-05-14,Wellness,Sale Hunter,7505.27,4.78,1,4.6
+869,2025-05-14,Skincare,Repeat Buyer,5804.69,10.53,1,5.0
+870,2025-05-15,Skincare,Luxe Buyer,5278.73,7.08,1,4.9
+871,2025-05-15,Wellness,Repeat Buyer,7969.15,0.6,0,3.9
+872,2025-05-15,Fragrance,New Buyer,5142.51,6.74,0,4.2
+873,2025-05-15,Bath and Body,New Buyer,8846.7,5.21,1,4.6
+874,2025-05-15,Makeup,Sale Hunter,4951.25,3.12,0,3.5
+875,2025-05-15,Wellness,Luxe Buyer,11498.85,10.12,0,4.1
+876,2025-05-15,Fragrance,Repeat Buyer,5258.07,5.1,1,4.4
+877,2025-05-15,Wellness,Luxe Buyer,10405.21,6.74,0,5.0
+878,2025-05-16,Makeup,Sale Hunter,5015.15,8.17,1,3.4
+879,2025-05-16,Wellness,New Buyer,9982.99,7.86,0,4.8
+880,2025-05-16,Skincare,Repeat Buyer,3317.92,9.57,1,5.0
+881,2025-05-16,Fragrance,Repeat Buyer,4222.68,7.03,0,4.6
+882,2025-05-16,Hair Care,Repeat Buyer,5529.89,6.03,0,3.7
+883,2025-05-16,Hair Care,Repeat Buyer,4599.03,3.13,0,3.2
+884,2025-05-16,Wellness,Repeat Buyer,3329.18,7.0,0,4.4
+885,2025-05-16,Fragrance,Luxe Buyer,8098.81,6.58,1,2.8
+886,2025-05-17,Bath and Body,New Buyer,5205.62,7.14,1,4.2
+887,2025-05-17,Bath and Body,Sale Hunter,10528.2,9.56,0,3.8
+888,2025-05-17,Hair Care,Repeat Buyer,6788.78,3.1,0,3.3
+889,2025-05-17,Wellness,Luxe Buyer,8340.24,7.07,0,3.8
+890,2025-05-17,Hair Care,New Buyer,8282.31,6.73,0,4.6
+891,2025-05-17,Fragrance,Sale Hunter,3084.05,8.97,0,4.9
+892,2025-05-17,Makeup,New Buyer,5396.84,5.62,0,4.1
+893,2025-05-17,Wellness,New Buyer,10259.85,8.35,0,3.8
+894,2025-05-17,Bath and Body,Sale Hunter,7448.75,7.53,0,3.2
+895,2025-05-17,Bath and Body,New Buyer,8279.59,4.2,0,3.4
+896,2025-05-17,Bath and Body,Luxe Buyer,8236.21,8.98,0,4.0
+897,2025-05-17,Bath and Body,Luxe Buyer,5423.27,5.08,0,3.5
+898,2025-05-18,Wellness,New Buyer,8903.84,10.47,1,3.1
+899,2025-05-18,Hair Care,Repeat Buyer,4852.27,5.99,0,2.7
+900,2025-05-18,Bath and Body,New Buyer,3748.57,6.55,0,4.6
+901,2025-05-18,Hair Care,Luxe Buyer,5264.02,9.29,0,4.2
+902,2025-05-18,Wellness,Sale Hunter,8028.74,5.35,0,4.7
+903,2025-05-19,Makeup,Repeat Buyer,3281.76,1.44,0,3.1
+904,2025-05-19,Skincare,Sale Hunter,5066.85,6.35,0,3.3
+905,2025-05-19,Makeup,Sale Hunter,5647.52,5.49,0,3.7
+906,2025-05-19,Wellness,New Buyer,11498.85,5.35,1,3.3
+907,2025-05-19,Fragrance,Repeat Buyer,8574.47,6.3,0,3.3
+908,2025-05-19,Bath and Body,Sale Hunter,7431.49,7.84,0,4.5
+909,2025-05-19,Skincare,Luxe Buyer,995.22,6.0,1,4.3
+910,2025-05-19,Fragrance,Luxe Buyer,8374.37,8.46,0,4.6
+911,2025-05-19,Fragrance,Sale Hunter,8429.18,5.86,1,5.0
+912,2025-05-20,Bath and Body,Repeat Buyer,8920.01,10.02,1,3.3
+913,2025-05-20,Bath and Body,Repeat Buyer,6571.65,6.06,1,3.6
+914,2025-05-20,Bath and Body,Repeat Buyer,7211.05,7.58,0,2.8
+915,2025-05-20,Fragrance,Sale Hunter,6956.68,7.74,1,4.4
+916,2025-05-20,Bath and Body,New Buyer,7827.09,10.97,0,4.0
+917,2025-05-20,Wellness,Repeat Buyer,9797.04,6.13,0,3.8
+918,2025-05-20,Bath and Body,New Buyer,7965.57,10.44,0,4.0
+919,2025-05-20,Bath and Body,Luxe Buyer,5459.42,8.0,1,4.8
+920,2025-05-21,Hair Care,Sale Hunter,2431.45,2.8,1,4.6
+921,2025-05-21,Skincare,Sale Hunter,3952.97,3.61,0,3.9
+922,2025-05-21,Wellness,Sale Hunter,5886.28,6.34,1,4.6
+923,2025-05-21,Fragrance,Sale Hunter,6340.91,10.1,1,4.1
+924,2025-05-21,Skincare,Repeat Buyer,2479.55,6.3,1,4.5
+925,2025-05-21,Fragrance,Repeat Buyer,4814.19,3.92,0,3.1
+926,2025-05-21,Wellness,Sale Hunter,6326.62,4.74,1,4.3
+927,2025-05-22,Hair Care,New Buyer,3452.11,3.07,1,4.3
+928,2025-05-22,Fragrance,New Buyer,4689.9,3.43,0,4.6
+929,2025-05-22,Skincare,Sale Hunter,5389.54,7.55,0,4.1
+930,2025-05-22,Wellness,New Buyer,7073.12,10.55,1,4.3
+931,2025-05-22,Bath and Body,Luxe Buyer,3580.06,6.1,0,2.6
+932,2025-05-22,Fragrance,Sale Hunter,4953.35,9.66,1,4.7
+933,2025-05-22,Hair Care,New Buyer,5442.38,8.17,0,4.4
+934,2025-05-23,Hair Care,Sale Hunter,5498.36,13.13,1,5.0
+935,2025-05-23,Makeup,Luxe Buyer,3311.69,10.3,0,3.7
+936,2025-05-23,Wellness,New Buyer,9846.16,7.48,1,4.0
+937,2025-05-23,Skincare,Luxe Buyer,4912.71,5.49,0,4.8
+938,2025-05-23,Fragrance,New Buyer,6883.41,9.74,0,3.7
+939,2025-05-23,Fragrance,New Buyer,6993.23,8.45,0,5.0
+940,2025-05-23,Makeup,Sale Hunter,3705.08,6.31,1,4.8
+941,2025-05-24,Wellness,Luxe Buyer,11498.85,7.87,1,3.8
+942,2025-05-24,Hair Care,Repeat Buyer,4989.59,11.47,0,4.3
+943,2025-05-24,Makeup,Repeat Buyer,5235.71,6.47,0,3.0
+944,2025-05-24,Makeup,New Buyer,6664.62,5.22,0,3.9
+945,2025-05-24,Wellness,Repeat Buyer,5310.93,8.17,1,4.4
+946,2025-05-24,Wellness,Luxe Buyer,7805.36,10.62,1,5.0
+947,2025-05-25,Skincare,New Buyer,5041.06,6.46,0,4.6
+948,2025-05-25,Hair Care,New Buyer,6024.55,10.18,1,3.8
+949,2025-05-25,Bath and Body,Repeat Buyer,8076.09,7.94,0,3.3
+950,2025-05-25,Fragrance,New Buyer,9977.27,6.23,0,3.7
+951,2025-05-25,Skincare,Sale Hunter,1440.47,2.47,0,4.0
+952,2025-05-25,Skincare,Luxe Buyer,2798.6,0.6,0,3.8
+953,2025-05-26,Hair Care,New Buyer,5346.99,5.87,0,4.2
+954,2025-05-26,Bath and Body,Luxe Buyer,8851.87,7.15,1,3.3
+955,2025-05-26,Fragrance,Luxe Buyer,6278.24,9.2,1,4.1
+956,2025-05-26,Makeup,Sale Hunter,6040.88,8.54,1,4.5
+957,2025-05-27,Skincare,New Buyer,4400.44,5.91,1,3.8
+958,2025-05-27,Hair Care,Repeat Buyer,5283.85,5.89,0,2.7
+959,2025-05-27,Bath and Body,Repeat Buyer,7038.36,8.12,1,3.6
+960,2025-05-27,Wellness,New Buyer,8554.58,5.64,0,3.9
+961,2025-05-27,Hair Care,Luxe Buyer,4773.24,8.02,1,3.6
+962,2025-05-27,Fragrance,Sale Hunter,7686.81,5.68,0,2.8
+963,2025-05-27,Wellness,New Buyer,10841.57,9.41,0,4.0
+964,2025-05-27,Bath and Body,Repeat Buyer,9178.72,8.23,1,4.6
+965,2025-05-28,Makeup,Repeat Buyer,6283.81,0.7,0,3.8
+966,2025-05-28,Makeup,Repeat Buyer,2760.53,6.6,0,3.5
+967,2025-05-28,Makeup,New Buyer,6703.33,7.83,1,4.2
+968,2025-05-28,Hair Care,Sale Hunter,2560.25,5.84,0,4.1
+969,2025-05-28,Bath and Body,Luxe Buyer,8315.55,4.65,0,4.1
+970,2025-05-28,Makeup,Sale Hunter,2150.25,6.32,1,5.0
+971,2025-05-28,Bath and Body,Repeat Buyer,6934.81,7.79,0,4.3
+972,2025-05-28,Bath and Body,Repeat Buyer,4030.01,5.33,1,4.0
+973,2025-05-28,Fragrance,Repeat Buyer,11050.33,5.05,1,4.3
+974,2025-05-29,Wellness,Sale Hunter,1444.88,7.21,0,2.3
+975,2025-05-29,Fragrance,Sale Hunter,6845.72,6.42,0,3.6
+976,2025-05-29,Hair Care,Luxe Buyer,5053.73,6.37,0,3.5
+977,2025-05-29,Fragrance,Sale Hunter,9120.01,8.5,1,4.8
+978,2025-05-30,Hair Care,Sale Hunter,4091.46,5.23,0,2.3
+979,2025-05-30,Skincare,Repeat Buyer,4654.43,7.05,0,2.5
+980,2025-05-30,Wellness,Repeat Buyer,9719.67,5.58,1,2.9
+981,2025-05-30,Hair Care,Luxe Buyer,4682.0,6.67,0,2.7
+982,2025-05-30,Fragrance,Luxe Buyer,9102.7,8.07,1,3.8
+983,2025-05-30,Skincare,Sale Hunter,3175.77,6.17,0,3.4
+984,2025-05-30,Makeup,Sale Hunter,5528.26,6.6,1,4.5
+985,2025-05-31,Hair Care,New Buyer,4709.75,0.74,0,4.9
+986,2025-05-31,Skincare,New Buyer,5730.98,6.59,0,4.1
+987,2025-05-31,Wellness,Sale Hunter,8136.87,7.8,1,4.7
+988,2025-05-31,Bath and Body,Sale Hunter,9031.18,7.76,0,4.6
+989,2025-05-31,Hair Care,Luxe Buyer,5140.98,3.82,1,4.8
+990,2025-06-01,Skincare,Repeat Buyer,4135.05,7.99,1,3.7
+991,2025-06-01,Fragrance,Repeat Buyer,9719.34,7.23,0,4.8
+992,2025-06-01,Skincare,Luxe Buyer,2320.45,4.68,0,4.5
+993,2025-06-01,Fragrance,Repeat Buyer,5379.96,5.27,1,4.6
+994,2025-06-01,Bath and Body,Luxe Buyer,5914.19,5.85,0,3.5
+995,2025-06-01,Wellness,New Buyer,7573.56,3.68,0,3.6
+996,2025-06-02,Wellness,New Buyer,8267.78,7.96,1,4.8
+997,2025-06-02,Bath and Body,Luxe Buyer,9336.01,6.45,1,3.9
+998,2025-06-02,Skincare,Luxe Buyer,1698.88,5.64,0,4.7
+999,2025-06-02,Wellness,Luxe Buyer,9119.75,3.83,1,3.8
+1000,2025-06-02,Hair Care,Repeat Buyer,5314.99,5.71,0,4.3
+1001,2025-06-02,Hair Care,Luxe Buyer,5430.93,7.46,1,3.1
+1002,2025-06-02,Skincare,New Buyer,4949.66,6.22,1,4.7
+1003,2025-06-02,Fragrance,Sale Hunter,4162.27,6.86,1,3.7
+1004,2025-06-02,Bath and Body,New Buyer,1998.84,1.44,0,3.7
+1005,2025-06-02,Bath and Body,Repeat Buyer,7829.26,9.85,1,4.4
+1006,2025-06-02,Makeup,Sale Hunter,4503.3,0.6,1,4.4
+1007,2025-06-02,Hair Care,New Buyer,3925.46,5.26,0,4.0
+1008,2025-06-03,Fragrance,New Buyer,6442.88,5.67,1,4.2
+1009,2025-06-03,Wellness,Luxe Buyer,10873.0,8.17,0,4.2
+1010,2025-06-03,Hair Care,Luxe Buyer,6708.82,5.43,0,4.2
+1011,2025-06-03,Makeup,New Buyer,6314.31,4.48,1,4.8
+1012,2025-06-03,Makeup,Luxe Buyer,3774.5,10.5,0,4.2
+1013,2025-06-03,Skincare,Repeat Buyer,4954.95,6.03,1,3.8
+1014,2025-06-03,Bath and Body,Sale Hunter,7751.13,9.69,0,3.9
+1015,2025-06-03,Fragrance,Repeat Buyer,7337.47,6.0,1,3.6
+1016,2025-06-04,Fragrance,New Buyer,6315.36,7.8,0,3.7
+1017,2025-06-04,Wellness,New Buyer,9609.63,10.1,0,4.1
+1018,2025-06-04,Skincare,Luxe Buyer,4227.9,1.27,1,4.2
+1019,2025-06-04,Wellness,Luxe Buyer,9270.71,6.92,1,3.2
+1020,2025-06-05,Wellness,New Buyer,8449.28,5.69,0,3.5
+1021,2025-06-05,Fragrance,Sale Hunter,7875.03,8.89,0,4.7
+1022,2025-06-05,Wellness,Repeat Buyer,11498.85,13.2,1,4.4
+1023,2025-06-05,Wellness,Repeat Buyer,8432.41,8.49,0,4.0
+1024,2025-06-05,Wellness,New Buyer,7785.09,5.65,0,3.1
+1025,2025-06-05,Fragrance,New Buyer,11498.85,5.99,0,4.6
+1026,2025-06-05,Hair Care,New Buyer,3018.29,7.11,1,4.2
+1027,2025-06-05,Hair Care,New Buyer,5616.49,1.1,1,3.7
+1028,2025-06-05,Fragrance,Luxe Buyer,7341.69,7.42,0,4.6
+1029,2025-06-05,Fragrance,Sale Hunter,1372.53,8.8,1,5.0
+1030,2025-06-06,Wellness,Luxe Buyer,8525.29,6.92,1,4.4
+1031,2025-06-06,Wellness,New Buyer,9196.88,9.02,1,3.4
+1032,2025-06-06,Bath and Body,Sale Hunter,8923.67,9.83,1,4.9
+1033,2025-06-06,Skincare,Sale Hunter,2028.49,7.99,0,3.9
+1034,2025-06-06,Wellness,Luxe Buyer,7522.05,4.26,0,4.3
+1035,2025-06-06,Makeup,Repeat Buyer,5076.9,7.96,1,4.1
+1036,2025-06-07,Skincare,Luxe Buyer,4964.85,13.2,0,4.7
+1037,2025-06-07,Skincare,Repeat Buyer,2983.12,4.75,1,4.5
+1038,2025-06-07,Makeup,Sale Hunter,3788.67,6.11,1,3.4
+1039,2025-06-07,Bath and Body,Repeat Buyer,4307.6,2.12,1,3.4
+1040,2025-06-07,Skincare,Repeat Buyer,3717.13,7.6,0,3.4
+1041,2025-06-08,Makeup,Luxe Buyer,2459.42,6.73,0,3.3
+1042,2025-06-08,Bath and Body,New Buyer,5226.85,9.15,0,3.6
+1043,2025-06-09,Hair Care,Repeat Buyer,4553.46,8.78,1,3.4
+1044,2025-06-09,Bath and Body,New Buyer,9346.86,1.95,1,3.7
+1045,2025-06-09,Fragrance,Sale Hunter,8859.76,8.75,0,4.1
+1046,2025-06-09,Wellness,Sale Hunter,8620.81,6.28,0,3.3
+1047,2025-06-09,Skincare,New Buyer,5106.02,9.55,1,3.8
+1048,2025-06-09,Fragrance,Repeat Buyer,6547.69,6.25,1,3.8
+1049,2025-06-10,Bath and Body,Repeat Buyer,11082.22,9.05,0,4.2
+1050,2025-06-10,Fragrance,New Buyer,7539.97,9.76,1,5.0
+1051,2025-06-10,Makeup,New Buyer,3352.0,7.0,1,4.2
+1052,2025-06-10,Fragrance,Luxe Buyer,6747.81,7.18,1,2.5
+1053,2025-06-10,Skincare,Repeat Buyer,3147.67,4.28,0,4.5
+1054,2025-06-10,Wellness,New Buyer,7984.56,8.99,0,3.2
+1055,2025-06-11,Bath and Body,Sale Hunter,7555.22,8.37,0,3.2
+1056,2025-06-11,Makeup,Luxe Buyer,7298.45,3.59,1,3.4
+1057,2025-06-11,Hair Care,Luxe Buyer,3936.81,2.71,0,4.2
+1058,2025-06-11,Skincare,Luxe Buyer,5439.69,6.83,1,4.5
+1059,2025-06-11,Fragrance,Luxe Buyer,6422.95,8.93,0,4.4
+1060,2025-06-11,Bath and Body,New Buyer,3687.51,3.46,0,4.5
+1061,2025-06-11,Makeup,Sale Hunter,3059.98,5.54,0,4.5
+1062,2025-06-11,Makeup,Repeat Buyer,6774.55,2.68,0,4.2
+1063,2025-06-11,Bath and Body,New Buyer,11498.85,5.8,0,3.2
+1064,2025-06-11,Wellness,Sale Hunter,5786.98,6.9,1,4.6
+1065,2025-06-11,Fragrance,Repeat Buyer,10453.39,6.63,0,4.1
+1066,2025-06-12,Skincare,Luxe Buyer,4258.09,3.73,1,4.7
+1067,2025-06-12,Skincare,Luxe Buyer,3806.42,4.95,0,3.9
+1068,2025-06-12,Skincare,Luxe Buyer,4842.99,6.47,1,4.1
+1069,2025-06-12,Wellness,Luxe Buyer,6715.38,4.42,0,2.9
+1070,2025-06-12,Skincare,New Buyer,3171.78,4.79,1,4.2
+1071,2025-06-12,Makeup,New Buyer,5789.27,9.36,0,3.9
+1072,2025-06-12,Skincare,New Buyer,1788.21,5.25,1,3.4
+1073,2025-06-12,Skincare,Repeat Buyer,3985.87,7.15,1,4.5
+1074,2025-06-12,Fragrance,New Buyer,4142.28,4.21,1,4.2
+1075,2025-06-13,Skincare,Sale Hunter,3042.0,2.05,0,4.1
+1076,2025-06-13,Fragrance,Repeat Buyer,5967.35,12.4,0,4.5
+1077,2025-06-13,Makeup,New Buyer,1778.54,4.82,0,3.8
+1078,2025-06-13,Skincare,Sale Hunter,2693.9,1.22,0,4.0
+1079,2025-06-13,Bath and Body,Repeat Buyer,215.36,0.6,0,3.7
+1080,2025-06-13,Wellness,Sale Hunter,11498.85,6.87,1,4.0
+1081,2025-06-14,Skincare,Sale Hunter,4142.19,4.27,0,3.7
+1082,2025-06-14,Bath and Body,New Buyer,6347.14,10.52,0,3.7
+1083,2025-06-14,Skincare,Repeat Buyer,2445.89,2.04,0,4.0
+1084,2025-06-14,Makeup,Luxe Buyer,7168.42,6.16,0,4.1
+1085,2025-06-14,Skincare,New Buyer,2875.71,0.6,0,4.3
+1086,2025-06-15,Skincare,New Buyer,4420.26,2.57,1,3.8
+1087,2025-06-15,Wellness,Sale Hunter,10204.4,9.4,1,4.4
+1088,2025-06-15,Hair Care,New Buyer,6354.23,6.47,0,4.3
+1089,2025-06-15,Fragrance,Luxe Buyer,4709.6,7.76,0,2.9
+1090,2025-06-15,Hair Care,New Buyer,4996.71,6.66,1,4.4
+1091,2025-06-16,Skincare,Sale Hunter,3101.25,4.93,0,3.8
+1092,2025-06-17,Skincare,New Buyer,3303.06,6.67,0,3.2
+1093,2025-06-17,Bath and Body,Sale Hunter,6901.38,7.56,0,4.2
+1094,2025-06-17,Fragrance,Sale Hunter,9812.3,5.59,0,4.4
+1095,2025-06-17,Skincare,New Buyer,4661.81,5.96,1,3.8
+1096,2025-06-17,Makeup,Repeat Buyer,4167.73,4.01,0,3.7
+1097,2025-06-17,Hair Care,Luxe Buyer,5866.9,5.68,0,4.0
+1098,2025-06-17,Bath and Body,New Buyer,3832.44,4.6,1,4.5
+1099,2025-06-17,Wellness,Repeat Buyer,10785.36,11.76,1,4.7
+1100,2025-06-17,Bath and Body,Sale Hunter,5987.64,5.12,1,4.4
+1101,2025-06-18,Fragrance,New Buyer,5139.3,7.79,1,3.7
+1102,2025-06-18,Skincare,Repeat Buyer,3034.6,4.93,1,4.4
+1103,2025-06-18,Makeup,Luxe Buyer,3827.77,7.74,1,4.5
+1104,2025-06-18,Hair Care,Luxe Buyer,1851.57,5.11,1,4.3
+1105,2025-06-18,Makeup,Sale Hunter,8016.88,9.84,1,2.7
+1106,2025-06-18,Bath and Body,Luxe Buyer,10636.57,7.16,1,3.2
+1107,2025-06-18,Bath and Body,Sale Hunter,5985.77,4.67,1,5.0
+1108,2025-06-18,Fragrance,New Buyer,8553.1,6.71,1,5.0
+1109,2025-06-19,Fragrance,Luxe Buyer,5864.81,8.89,1,4.6
+1110,2025-06-19,Skincare,Sale Hunter,4596.3,6.24,1,3.2
+1111,2025-06-19,Hair Care,Repeat Buyer,4459.62,5.7,0,2.3
+1112,2025-06-19,Wellness,Repeat Buyer,10508.87,7.84,0,4.2
+1113,2025-06-19,Hair Care,New Buyer,3066.96,5.75,1,4.1
+1114,2025-06-19,Bath and Body,New Buyer,8055.91,9.18,0,4.2
+1115,2025-06-19,Makeup,Luxe Buyer,4015.58,4.11,0,4.7
+1116,2025-06-20,Fragrance,Sale Hunter,7206.65,5.52,0,3.9
+1117,2025-06-20,Fragrance,Luxe Buyer,4377.77,3.98,1,4.2
+1118,2025-06-20,Skincare,New Buyer,3040.21,9.1,1,4.6
+1119,2025-06-20,Hair Care,Sale Hunter,5510.71,3.73,0,4.3
+1120,2025-06-20,Skincare,Repeat Buyer,4820.71,5.36,0,3.3
+1121,2025-06-20,Wellness,Repeat Buyer,3605.62,4.4,1,4.3
+1122,2025-06-20,Makeup,Luxe Buyer,5924.11,3.74,0,3.6
+1123,2025-06-20,Makeup,New Buyer,5509.82,9.05,0,3.7
+1124,2025-06-21,Skincare,New Buyer,3700.07,4.21,0,4.4
+1125,2025-06-21,Bath and Body,Repeat Buyer,9865.57,7.03,1,4.9
+1126,2025-06-21,Bath and Body,Luxe Buyer,10404.57,4.73,1,3.6
+1127,2025-06-21,Hair Care,New Buyer,5411.26,7.86,0,5.0
+1128,2025-06-21,Hair Care,Luxe Buyer,5447.23,5.84,0,3.6
+1129,2025-06-21,Makeup,Repeat Buyer,5112.6,12.73,0,4.3
+1130,2025-06-22,Skincare,Luxe Buyer,4055.11,4.42,0,4.2
+1131,2025-06-22,Hair Care,Sale Hunter,10452.18,8.82,1,3.3
+1132,2025-06-22,Wellness,New Buyer,5167.01,7.48,1,4.1
+1133,2025-06-23,Skincare,Repeat Buyer,5446.57,9.04,0,4.1
+1134,2025-06-23,Makeup,Sale Hunter,3647.68,5.3,0,4.0
+1135,2025-06-23,Skincare,Repeat Buyer,4556.63,8.09,1,4.0
+1136,2025-06-23,Makeup,Sale Hunter,6253.26,6.71,0,3.9
+1137,2025-06-23,Fragrance,Luxe Buyer,3827.84,6.14,0,4.8
+1138,2025-06-24,Wellness,Repeat Buyer,11321.61,10.4,0,4.1
+1139,2025-06-24,Fragrance,Repeat Buyer,8496.7,8.67,1,3.5
+1140,2025-06-24,Bath and Body,Luxe Buyer,6351.95,5.96,1,4.3
+1141,2025-06-24,Fragrance,Repeat Buyer,9091.86,8.37,1,4.4
+1142,2025-06-24,Hair Care,New Buyer,4934.51,5.21,0,3.1
+1143,2025-06-24,Makeup,Luxe Buyer,3844.18,9.38,0,3.7
+1144,2025-06-24,Bath and Body,Sale Hunter,4311.7,6.4,0,4.6
+1145,2025-06-24,Bath and Body,New Buyer,6520.03,8.9,0,2.6
+1146,2025-06-24,Bath and Body,Repeat Buyer,11344.5,8.31,0,3.5
+1147,2025-06-25,Wellness,Sale Hunter,5788.54,6.26,1,3.4
+1148,2025-06-25,Bath and Body,Repeat Buyer,10732.33,4.32,1,3.1
+1149,2025-06-25,Makeup,Sale Hunter,5610.33,7.75,0,3.3
+1150,2025-06-25,Bath and Body,Repeat Buyer,4735.83,9.07,0,3.9
+1151,2025-06-25,Hair Care,Repeat Buyer,5395.35,8.11,1,5.0
+1152,2025-06-25,Bath and Body,New Buyer,6716.49,6.59,0,3.6
+1153,2025-06-25,Hair Care,New Buyer,1201.63,1.0,1,3.4
+1154,2025-06-26,Wellness,Luxe Buyer,11173.76,7.41,0,3.8
+1155,2025-06-26,Hair Care,Luxe Buyer,8270.64,8.43,0,4.4
+1156,2025-06-26,Skincare,Luxe Buyer,4132.47,11.1,1,3.8
+1157,2025-06-27,Wellness,Luxe Buyer,4728.11,8.32,1,3.9
+1158,2025-06-27,Skincare,New Buyer,4088.8,7.49,0,3.9
+1159,2025-06-27,Skincare,Sale Hunter,4206.42,4.5,0,3.8
+1160,2025-06-27,Wellness,Luxe Buyer,7829.02,6.37,0,4.1
+1161,2025-06-27,Makeup,Luxe Buyer,2369.97,3.86,0,4.1
+1162,2025-06-27,Skincare,New Buyer,6263.09,7.87,0,3.5
+1163,2025-06-27,Makeup,Sale Hunter,3563.63,8.49,1,4.3
+1164,2025-06-27,Bath and Body,Sale Hunter,7352.83,8.68,1,3.7
+1165,2025-06-27,Fragrance,Luxe Buyer,8649.33,8.09,1,4.2
+1166,2025-06-27,Bath and Body,Luxe Buyer,7286.59,6.8,0,3.2
+1167,2025-06-27,Skincare,New Buyer,2944.22,3.57,1,4.9
+1168,2025-06-28,Makeup,Luxe Buyer,4273.74,7.84,0,4.4
+1169,2025-06-28,Bath and Body,New Buyer,5829.7,6.03,0,5.0
+1170,2025-06-28,Hair Care,New Buyer,7393.22,7.2,1,5.0
+1171,2025-06-28,Makeup,Repeat Buyer,4841.83,6.76,1,3.6
+1172,2025-06-29,Fragrance,Luxe Buyer,8443.79,7.7,1,4.0
+1173,2025-06-29,Makeup,Sale Hunter,6737.82,9.33,0,5.0
+1174,2025-06-29,Makeup,Luxe Buyer,4140.52,4.48,0,3.6
+1175,2025-06-29,Bath and Body,Luxe Buyer,7714.75,11.46,0,3.7
+1176,2025-06-29,Bath and Body,Sale Hunter,3658.83,10.59,0,3.0
+1177,2025-06-29,Hair Care,Repeat Buyer,8903.59,8.47,1,4.5
+1178,2025-06-29,Hair Care,Repeat Buyer,5592.3,3.19,0,4.4
+1179,2025-06-29,Skincare,Luxe Buyer,2268.7,6.26,0,3.4
+1180,2025-06-29,Hair Care,Repeat Buyer,3051.37,8.1,1,4.7
+1181,2025-06-30,Wellness,Luxe Buyer,6533.6,9.51,1,4.1
+1182,2025-06-30,Skincare,Luxe Buyer,3166.61,7.32,0,3.3
+1183,2025-07-01,Fragrance,Luxe Buyer,4441.02,0.6,1,4.5
+1184,2025-07-01,Makeup,New Buyer,5136.6,4.22,1,4.5
+1185,2025-07-01,Wellness,Sale Hunter,11498.85,11.02,0,3.9
+1186,2025-07-02,Skincare,Repeat Buyer,3673.66,8.55,1,4.7
+1187,2025-07-02,Wellness,New Buyer,9834.07,8.34,1,4.0
+1188,2025-07-03,Skincare,Sale Hunter,3680.62,1.22,0,3.1
+1189,2025-07-03,Makeup,New Buyer,6275.74,5.72,0,3.9
+1190,2025-07-03,Fragrance,Sale Hunter,2086.3,6.58,0,2.9
+1191,2025-07-04,Skincare,New Buyer,4742.58,8.07,1,4.6
+1192,2025-07-04,Bath and Body,New Buyer,10715.9,12.72,1,4.4
+1193,2025-07-04,Fragrance,Repeat Buyer,3748.94,3.31,0,3.8
+1194,2025-07-04,Fragrance,New Buyer,7052.73,5.33,1,3.5
+1195,2025-07-04,Skincare,Sale Hunter,2782.68,8.82,1,3.4
+1196,2025-07-04,Hair Care,Luxe Buyer,6707.82,8.34,1,4.2
+1197,2025-07-04,Fragrance,Sale Hunter,687.9,5.1,1,4.7
+1198,2025-07-04,Skincare,Repeat Buyer,3268.58,7.71,0,5.0
+1199,2025-07-05,Fragrance,Luxe Buyer,6148.63,6.75,1,4.0
+1200,2025-07-05,Skincare,New Buyer,2944.11,4.65,0,3.4
+1201,2025-07-05,Fragrance,Repeat Buyer,1451.17,0.86,1,4.7
+1202,2025-07-05,Fragrance,Repeat Buyer,10039.96,8.12,0,3.9
+1203,2025-07-05,Bath and Body,Repeat Buyer,9612.24,4.55,0,4.2
+1204,2025-07-05,Fragrance,Luxe Buyer,9505.15,3.75,0,2.8
+1205,2025-07-05,Wellness,Luxe Buyer,3850.17,7.47,0,3.5
+1206,2025-07-05,Hair Care,Luxe Buyer,6952.59,4.4,0,4.1
+1207,2025-07-05,Bath and Body,Repeat Buyer,9627.91,7.19,0,3.5
+1208,2025-07-05,Skincare,New Buyer,3323.28,4.08,1,4.6
+1209,2025-07-05,Hair Care,New Buyer,5417.88,6.97,1,3.5
+1210,2025-07-05,Wellness,New Buyer,11498.85,10.39,0,4.3
+1211,2025-07-06,Skincare,Sale Hunter,3032.94,8.31,1,4.4
+1212,2025-07-06,Makeup,Luxe Buyer,6237.18,7.8,1,4.7
+1213,2025-07-06,Makeup,Luxe Buyer,4607.69,3.31,0,4.4
+1214,2025-07-06,Fragrance,Sale Hunter,6683.47,4.86,1,3.9
+1215,2025-07-06,Bath and Body,New Buyer,7313.09,8.07,0,3.1
+1216,2025-07-06,Fragrance,Luxe Buyer,7957.65,6.3,0,4.4
+1217,2025-07-06,Bath and Body,New Buyer,10192.99,5.37,1,4.8
+1218,2025-07-06,Hair Care,Luxe Buyer,10275.23,6.75,0,3.9
+1219,2025-07-06,Fragrance,Luxe Buyer,8421.46,5.87,0,3.4
+1220,2025-07-06,Bath and Body,Sale Hunter,6865.91,3.2,1,3.0
+1221,2025-07-06,Hair Care,New Buyer,8499.37,7.61,0,4.1
+1222,2025-07-07,Makeup,Sale Hunter,5420.23,6.96,0,4.4
+1223,2025-07-07,Skincare,New Buyer,3485.37,6.09,0,3.1
+1224,2025-07-07,Bath and Body,New Buyer,7970.24,9.88,0,4.7
+1225,2025-07-07,Fragrance,New Buyer,6158.54,6.87,1,3.9
+1226,2025-07-07,Skincare,Luxe Buyer,3515.46,4.98,0,4.7
+1227,2025-07-07,Skincare,Luxe Buyer,5992.04,12.49,0,3.5
+1228,2025-07-07,Skincare,Sale Hunter,4425.17,4.31,0,5.0
+1229,2025-07-07,Makeup,Luxe Buyer,164.45,6.67,1,3.3
+1230,2025-07-07,Wellness,New Buyer,9853.84,7.5,1,3.6
+1231,2025-07-07,Wellness,Sale Hunter,6219.59,4.67,1,4.3
+1232,2025-07-07,Bath and Body,New Buyer,9903.62,10.38,0,4.6
+1233,2025-07-07,Wellness,New Buyer,4755.48,5.24,1,2.6
+1234,2025-07-08,Bath and Body,Luxe Buyer,9466.12,8.87,1,5.0
+1235,2025-07-08,Wellness,Sale Hunter,7903.54,6.75,1,4.3
+1236,2025-07-08,Bath and Body,Sale Hunter,11275.96,12.55,1,4.6
+1237,2025-07-08,Bath and Body,Sale Hunter,7666.38,7.74,0,2.6
+1238,2025-07-08,Skincare,Repeat Buyer,5066.67,9.56,1,4.1
+1239,2025-07-08,Bath and Body,Sale Hunter,10365.59,9.96,0,4.1
+1240,2025-07-08,Wellness,New Buyer,9179.25,10.92,0,4.2
+1241,2025-07-09,Hair Care,Repeat Buyer,1995.82,6.2,1,4.7
+1242,2025-07-09,Skincare,Sale Hunter,2591.18,3.04,0,5.0
+1243,2025-07-09,Fragrance,Luxe Buyer,10757.37,8.56,1,4.2
+1244,2025-07-09,Makeup,Luxe Buyer,5800.94,2.32,0,3.5
+1245,2025-07-09,Makeup,Luxe Buyer,3596.22,2.86,0,4.6
+1246,2025-07-09,Hair Care,Repeat Buyer,8386.09,4.98,0,3.0
+1247,2025-07-09,Wellness,Luxe Buyer,9818.75,7.09,0,3.1
+1248,2025-07-09,Wellness,Luxe Buyer,7842.37,6.77,0,2.5
+1249,2025-07-09,Fragrance,New Buyer,7925.26,6.28,0,3.2
+1250,2025-07-10,Wellness,New Buyer,4552.62,2.59,1,3.1
+1251,2025-07-10,Skincare,Luxe Buyer,5846.51,5.25,0,3.9
+1252,2025-07-10,Skincare,Luxe Buyer,6754.62,4.36,1,4.0
+1253,2025-07-10,Makeup,New Buyer,3239.06,3.3,1,4.0
+1254,2025-07-11,Bath and Body,Repeat Buyer,5718.4,5.19,0,3.8
+1255,2025-07-11,Bath and Body,Luxe Buyer,4770.25,3.9,0,4.5
+1256,2025-07-11,Hair Care,Luxe Buyer,7556.57,4.83,0,4.0
+1257,2025-07-11,Bath and Body,Sale Hunter,6595.6,7.19,0,4.1
+1258,2025-07-11,Hair Care,New Buyer,7679.88,4.84,0,4.9
+1259,2025-07-11,Skincare,Luxe Buyer,4179.55,8.0,1,3.0
+1260,2025-07-11,Bath and Body,Luxe Buyer,1869.67,4.68,0,3.4
+1261,2025-07-12,Makeup,Repeat Buyer,4280.56,5.64,1,4.3
+1262,2025-07-12,Hair Care,New Buyer,2426.24,2.97,1,3.6
+1263,2025-07-12,Skincare,New Buyer,5681.27,9.59,0,2.6
+1264,2025-07-13,Bath and Body,Luxe Buyer,8592.96,5.03,0,2.7
+1265,2025-07-13,Makeup,Luxe Buyer,3600.86,2.76,1,4.2
+1266,2025-07-13,Bath and Body,Luxe Buyer,5301.42,8.88,1,5.0
+1267,2025-07-13,Bath and Body,Repeat Buyer,10155.33,7.66,0,3.4
+1268,2025-07-13,Hair Care,Repeat Buyer,6333.56,5.62,0,4.6
+1269,2025-07-13,Makeup,Luxe Buyer,4559.16,7.28,0,4.8
+1270,2025-07-13,Bath and Body,New Buyer,7065.57,3.48,0,2.7
+1271,2025-07-13,Makeup,Luxe Buyer,5199.85,5.62,0,4.6
+1272,2025-07-14,Skincare,Sale Hunter,4650.07,5.83,1,3.8
+1273,2025-07-14,Fragrance,Sale Hunter,2438.86,3.91,0,4.4
+1274,2025-07-14,Skincare,Luxe Buyer,4251.06,10.62,0,4.5
+1275,2025-07-14,Bath and Body,New Buyer,9770.31,9.95,1,5.0
+1276,2025-07-14,Skincare,New Buyer,2203.95,7.21,1,3.1
+1277,2025-07-15,Hair Care,New Buyer,6394.34,8.67,0,3.3
+1278,2025-07-15,Wellness,Luxe Buyer,4692.98,4.94,0,4.1
+1279,2025-07-15,Skincare,Sale Hunter,7165.37,8.02,1,3.1
+1280,2025-07-15,Skincare,Sale Hunter,3376.53,5.31,1,4.3
+1281,2025-07-15,Hair Care,Luxe Buyer,3646.03,4.81,0,3.8
+1282,2025-07-15,Makeup,Sale Hunter,2846.79,6.01,0,2.6
+1283,2025-07-15,Fragrance,Repeat Buyer,6562.11,9.6,0,3.1
+1284,2025-07-15,Hair Care,Luxe Buyer,5813.11,8.54,1,4.2
+1285,2025-07-15,Makeup,New Buyer,4137.56,2.54,0,4.0
+1286,2025-07-15,Bath and Body,New Buyer,8264.91,7.5,1,4.1
+1287,2025-07-15,Bath and Body,Luxe Buyer,5587.69,6.28,0,4.1
+1288,2025-07-15,Hair Care,Sale Hunter,5729.73,9.57,1,3.2
+1289,2025-07-16,Hair Care,Luxe Buyer,5882.09,6.24,1,4.5
+1290,2025-07-16,Wellness,Luxe Buyer,4183.93,4.2,1,4.1
+1291,2025-07-16,Hair Care,New Buyer,3298.08,8.76,1,4.4
+1292,2025-07-16,Hair Care,Sale Hunter,3992.78,4.61,0,3.0
+1293,2025-07-16,Wellness,Repeat Buyer,3593.14,4.61,0,3.3
+1294,2025-07-16,Bath and Body,Repeat Buyer,7521.87,7.95,0,4.1
+1295,2025-07-16,Wellness,Repeat Buyer,11058.83,6.08,0,4.6
+1296,2025-07-16,Hair Care,Repeat Buyer,3818.53,3.88,0,4.7
+1297,2025-07-16,Wellness,New Buyer,6559.42,8.02,0,4.7
+1298,2025-07-16,Fragrance,New Buyer,7894.78,6.74,0,5.0
+1299,2025-07-16,Makeup,Repeat Buyer,3050.24,4.05,0,3.8
+1300,2025-07-16,Fragrance,Repeat Buyer,10535.39,8.89,0,3.2
+1301,2025-07-16,Hair Care,Repeat Buyer,6174.02,9.63,0,3.3
+1302,2025-07-16,Hair Care,Repeat Buyer,4902.04,6.0,0,3.8
+1303,2025-07-17,Fragrance,Sale Hunter,7598.62,9.9,1,3.5
+1304,2025-07-17,Hair Care,Luxe Buyer,7561.74,4.66,0,3.6
+1305,2025-07-17,Wellness,Sale Hunter,3263.47,3.64,0,3.8
+1306,2025-07-17,Fragrance,Luxe Buyer,4156.05,6.38,1,3.8
+1307,2025-07-17,Bath and Body,Sale Hunter,9402.03,10.16,1,4.1
+1308,2025-07-17,Skincare,Sale Hunter,4421.49,6.36,1,3.2
+1309,2025-07-17,Skincare,Sale Hunter,2717.65,8.48,0,3.5
+1310,2025-07-17,Bath and Body,New Buyer,7750.92,9.25,0,3.1
+1311,2025-07-18,Makeup,Luxe Buyer,5118.12,5.86,0,4.5
+1312,2025-07-18,Fragrance,Sale Hunter,5200.38,5.44,1,4.6
+1313,2025-07-18,Skincare,Repeat Buyer,3407.28,8.07,1,4.2
+1314,2025-07-18,Skincare,Luxe Buyer,4030.05,3.47,0,3.9
+1315,2025-07-18,Wellness,Sale Hunter,10343.71,7.82,1,3.5
+1316,2025-07-18,Skincare,Repeat Buyer,2668.26,5.12,0,4.2
+1317,2025-07-19,Makeup,Luxe Buyer,4551.8,6.01,0,3.9
+1318,2025-07-19,Hair Care,New Buyer,9354.86,7.26,1,4.2
+1319,2025-07-19,Makeup,Repeat Buyer,1886.24,5.16,0,4.1
+1320,2025-07-19,Bath and Body,Repeat Buyer,3425.27,5.78,1,4.6
+1321,2025-07-19,Fragrance,Luxe Buyer,7619.83,7.97,0,4.4
+1322,2025-07-19,Wellness,Luxe Buyer,6860.76,7.35,1,4.8
+1323,2025-07-20,Wellness,Sale Hunter,9730.55,11.12,1,2.9
+1324,2025-07-20,Wellness,New Buyer,8118.97,9.92,0,5.0
+1325,2025-07-20,Fragrance,New Buyer,6783.33,8.46,1,4.7
+1326,2025-07-20,Skincare,Repeat Buyer,4067.15,4.29,0,3.8
+1327,2025-07-20,Bath and Body,New Buyer,7752.6,2.38,0,4.5
+1328,2025-07-20,Wellness,Luxe Buyer,11498.85,6.99,1,4.6
+1329,2025-07-20,Makeup,Luxe Buyer,3768.39,8.93,0,3.9
+1330,2025-07-21,Hair Care,Luxe Buyer,6196.7,6.23,1,3.8
+1331,2025-07-21,Hair Care,Sale Hunter,7151.8,6.35,1,4.7
+1332,2025-07-21,Fragrance,Sale Hunter,2798.14,6.27,0,3.7
+1333,2025-07-21,Fragrance,Luxe Buyer,4365.35,7.58,0,3.7
+1334,2025-07-21,Wellness,New Buyer,11151.46,8.25,0,2.9
+1335,2025-07-21,Fragrance,Sale Hunter,6907.81,7.94,0,4.9
+1336,2025-07-21,Bath and Body,Sale Hunter,5846.35,4.01,1,3.2
+1337,2025-07-21,Hair Care,Repeat Buyer,4301.72,9.52,1,4.6
+1338,2025-07-21,Bath and Body,Repeat Buyer,10139.42,10.18,0,3.9
+1339,2025-07-21,Wellness,Luxe Buyer,8651.21,10.23,0,3.8
+1340,2025-07-22,Fragrance,Sale Hunter,5584.2,7.7,1,5.0
+1341,2025-07-22,Makeup,New Buyer,6175.54,7.72,0,4.0
+1342,2025-07-22,Hair Care,Sale Hunter,6044.43,9.23,0,3.3
+1343,2025-07-23,Skincare,Sale Hunter,3922.04,1.88,0,3.6
+1344,2025-07-23,Makeup,New Buyer,6022.27,5.41,0,3.1
+1345,2025-07-23,Wellness,Repeat Buyer,5392.11,4.68,0,4.0
+1346,2025-07-23,Makeup,Sale Hunter,6690.11,6.46,1,4.7
+1347,2025-07-23,Wellness,New Buyer,11498.85,9.84,1,4.2
+1348,2025-07-24,Makeup,Luxe Buyer,3456.38,7.76,0,2.6
+1349,2025-07-24,Hair Care,Repeat Buyer,6931.12,2.31,1,4.1
+1350,2025-07-24,Makeup,Repeat Buyer,6307.21,7.12,0,3.1
+1351,2025-07-24,Makeup,Repeat Buyer,3810.72,5.51,0,3.6
+1352,2025-07-24,Skincare,Sale Hunter,5757.43,8.16,0,4.0
+1353,2025-07-24,Skincare,New Buyer,4519.13,7.42,0,5.0
+1354,2025-07-24,Fragrance,New Buyer,4358.15,9.52,1,4.2
+1355,2025-07-24,Skincare,Repeat Buyer,4305.87,6.02,0,3.6
+1356,2025-07-24,Skincare,New Buyer,3257.51,4.81,0,4.0
+1357,2025-07-25,Bath and Body,Luxe Buyer,10914.83,2.69,0,2.5
+1358,2025-07-25,Makeup,New Buyer,4839.94,7.37,0,3.6
+1359,2025-07-25,Skincare,Sale Hunter,445.31,3.98,1,4.3
+1360,2025-07-26,Fragrance,New Buyer,6891.56,7.91,0,4.2
+1361,2025-07-26,Fragrance,New Buyer,6799.81,5.16,1,4.2
+1362,2025-07-26,Makeup,Sale Hunter,3576.39,8.65,1,4.3
+1363,2025-07-26,Skincare,New Buyer,3022.6,5.19,0,3.3
+1364,2025-07-26,Bath and Body,Repeat Buyer,6158.39,7.42,0,3.6
+1365,2025-07-26,Wellness,Sale Hunter,11498.85,10.31,0,3.8
+1366,2025-07-26,Skincare,Luxe Buyer,3963.99,2.69,0,2.9
+1367,2025-07-26,Fragrance,Luxe Buyer,4922.05,4.1,1,4.8
+1368,2025-07-26,Fragrance,Repeat Buyer,9283.27,8.04,0,4.2
+1369,2025-07-26,Bath and Body,New Buyer,7723.87,10.98,1,5.0
+1370,2025-07-26,Skincare,Sale Hunter,6035.74,5.14,1,3.8
+1371,2025-07-27,Skincare,Sale Hunter,5203.38,0.91,0,4.5
+1372,2025-07-27,Wellness,New Buyer,10380.93,4.53,0,4.2
+1373,2025-07-27,Bath and Body,Luxe Buyer,7255.69,7.31,0,4.3
+1374,2025-07-27,Bath and Body,Repeat Buyer,5652.22,12.89,1,4.8
+1375,2025-07-27,Hair Care,New Buyer,6821.71,6.03,0,4.2
+1376,2025-07-27,Skincare,Sale Hunter,2932.15,10.34,1,4.1
+1377,2025-07-27,Bath and Body,Repeat Buyer,7811.64,9.87,1,3.1
+1378,2025-07-28,Makeup,Repeat Buyer,3890.74,6.95,1,4.5
+1379,2025-07-28,Wellness,Sale Hunter,9542.27,8.13,0,4.4
+1380,2025-07-29,Hair Care,Sale Hunter,6047.4,8.18,1,4.9
+1381,2025-07-29,Makeup,Sale Hunter,4205.14,6.11,1,2.9
+1382,2025-07-29,Makeup,Sale Hunter,4179.03,7.52,0,3.7
+1383,2025-07-29,Makeup,Luxe Buyer,5440.57,8.26,1,5.0
+1384,2025-07-29,Bath and Body,Repeat Buyer,3861.58,6.8,0,3.9
+1385,2025-07-29,Bath and Body,Repeat Buyer,4310.79,4.41,0,3.6
+1386,2025-07-29,Fragrance,Sale Hunter,3334.97,3.36,1,3.5
+1387,2025-07-30,Skincare,Repeat Buyer,5412.43,5.58,0,4.6
+1388,2025-07-30,Wellness,Sale Hunter,9055.52,7.84,0,4.0
+1389,2025-07-30,Hair Care,New Buyer,8578.71,8.35,0,2.5
+1390,2025-07-31,Wellness,Repeat Buyer,3839.67,5.78,0,4.4
+1391,2025-07-31,Wellness,New Buyer,5034.34,11.73,0,4.7
+1392,2025-07-31,Bath and Body,Repeat Buyer,7739.96,7.26,1,4.7
+1393,2025-07-31,Bath and Body,Luxe Buyer,2497.26,5.44,1,4.2
+1394,2025-07-31,Makeup,New Buyer,4135.18,5.73,0,4.6
+1395,2025-07-31,Fragrance,Repeat Buyer,7844.26,6.52,1,3.4
+1396,2025-07-31,Fragrance,Sale Hunter,7078.15,6.43,0,2.6
+1397,2025-07-31,Wellness,Repeat Buyer,9545.09,6.86,1,4.6
+1398,2025-08-01,Wellness,Luxe Buyer,9406.51,8.71,0,2.3
+1399,2025-08-01,Hair Care,Luxe Buyer,8210.69,4.54,0,4.7
+1400,2025-08-01,Fragrance,Sale Hunter,6932.17,6.91,0,3.7
+1401,2025-08-01,Fragrance,Sale Hunter,9097.54,7.0,0,3.6
+1402,2025-08-01,Bath and Body,Repeat Buyer,8256.62,6.83,1,3.8
+1403,2025-08-01,Hair Care,Repeat Buyer,6313.34,7.67,0,3.2
+1404,2025-08-01,Wellness,Luxe Buyer,11498.85,9.12,0,4.2
+1405,2025-08-01,Hair Care,Repeat Buyer,3746.68,5.29,1,3.9
+1406,2025-08-01,Fragrance,Luxe Buyer,10591.32,9.18,1,4.5
+1407,2025-08-01,Bath and Body,Luxe Buyer,7301.42,3.74,0,3.3
+1408,2025-08-02,Bath and Body,Sale Hunter,11262.54,9.29,1,5.0
+1409,2025-08-02,Makeup,New Buyer,8863.25,9.86,1,3.9
+1410,2025-08-02,Fragrance,Repeat Buyer,6135.43,8.6,1,3.3
+1411,2025-08-02,Skincare,Repeat Buyer,2852.7,0.6,1,3.9
+1412,2025-08-02,Skincare,Luxe Buyer,5665.85,7.21,1,4.4
+1413,2025-08-02,Fragrance,Luxe Buyer,11035.15,12.85,1,4.4
+1414,2025-08-02,Makeup,New Buyer,5732.8,3.03,1,4.7
+1415,2025-08-02,Wellness,New Buyer,4730.48,4.45,0,3.6
+1416,2025-08-03,Bath and Body,Sale Hunter,9028.47,11.07,1,3.3
+1417,2025-08-03,Fragrance,Repeat Buyer,8592.29,8.49,1,3.6
+1418,2025-08-03,Makeup,Sale Hunter,7774.28,9.45,1,3.7
+1419,2025-08-03,Skincare,Luxe Buyer,164.45,1.05,0,3.3
+1420,2025-08-03,Skincare,Repeat Buyer,2646.68,3.4,0,3.3
+1421,2025-08-03,Fragrance,New Buyer,7122.13,4.66,1,4.0
+1422,2025-08-03,Skincare,Sale Hunter,2653.4,4.05,1,3.7
+1423,2025-08-03,Fragrance,Luxe Buyer,9676.96,10.43,1,4.6
+1424,2025-08-04,Hair Care,New Buyer,3216.63,5.18,1,3.9
+1425,2025-08-04,Bath and Body,Repeat Buyer,2974.87,7.88,0,4.5
+1426,2025-08-04,Bath and Body,Luxe Buyer,10215.87,9.99,1,3.9
+1427,2025-08-05,Skincare,Sale Hunter,4004.31,3.03,0,3.9
+1428,2025-08-05,Bath and Body,Sale Hunter,9691.37,9.7,1,4.6
+1429,2025-08-05,Makeup,Luxe Buyer,6341.75,5.97,0,3.9
+1430,2025-08-05,Fragrance,Luxe Buyer,6543.14,7.6,1,3.9
+1431,2025-08-05,Skincare,Repeat Buyer,4829.78,7.9,1,3.1
+1432,2025-08-05,Hair Care,New Buyer,7884.28,4.69,0,4.1
+1433,2025-08-05,Skincare,Sale Hunter,3589.93,7.39,0,3.6
+1434,2025-08-05,Makeup,Sale Hunter,3912.33,1.79,1,4.2
+1435,2025-08-05,Bath and Body,Sale Hunter,7776.13,6.89,0,3.0
+1436,2025-08-06,Fragrance,Luxe Buyer,851.06,4.13,0,3.7
+1437,2025-08-06,Wellness,Repeat Buyer,6931.64,3.4,0,4.4
+1438,2025-08-06,Makeup,Repeat Buyer,5215.45,0.6,0,4.2
+1439,2025-08-06,Makeup,Repeat Buyer,5419.89,8.09,1,4.5
+1440,2025-08-06,Skincare,Repeat Buyer,4380.66,4.54,0,4.0
+1441,2025-08-06,Skincare,Repeat Buyer,4889.49,4.47,0,3.4
+1442,2025-08-06,Skincare,Luxe Buyer,2696.75,3.22,1,4.6
+1443,2025-08-06,Bath and Body,Repeat Buyer,6834.48,3.07,1,4.9
+1444,2025-08-06,Skincare,New Buyer,4024.88,5.86,0,3.5
+1445,2025-08-06,Skincare,Luxe Buyer,4147.81,4.48,1,3.4
+1446,2025-08-07,Fragrance,Sale Hunter,5815.62,3.19,0,2.2
+1447,2025-08-07,Bath and Body,New Buyer,6938.55,4.31,0,3.5
+1448,2025-08-07,Wellness,Sale Hunter,7102.8,5.03,0,4.3
+1449,2025-08-07,Skincare,New Buyer,4651.46,1.15,1,4.6
+1450,2025-08-07,Makeup,Luxe Buyer,3381.01,3.57,1,4.2
+1451,2025-08-07,Hair Care,Repeat Buyer,6012.97,7.74,0,4.3
+1452,2025-08-07,Makeup,Repeat Buyer,5740.37,5.34,1,4.6
+1453,2025-08-07,Makeup,Luxe Buyer,4021.08,1.64,0,4.1
+1454,2025-08-08,Wellness,Sale Hunter,2877.26,4.62,0,4.3
+1455,2025-08-08,Makeup,Luxe Buyer,4982.13,4.75,1,4.9
+1456,2025-08-08,Bath and Body,Luxe Buyer,4801.24,5.24,1,3.5
+1457,2025-08-08,Skincare,New Buyer,5300.04,6.98,0,3.4
+1458,2025-08-08,Fragrance,Sale Hunter,4703.14,8.52,0,4.0
+1459,2025-08-09,Hair Care,Repeat Buyer,6353.92,2.02,0,4.6
+1460,2025-08-09,Skincare,Luxe Buyer,5256.06,6.79,1,4.2
+1461,2025-08-09,Bath and Body,New Buyer,10818.69,10.92,0,4.3
+1462,2025-08-09,Hair Care,New Buyer,2719.73,9.45,0,4.6
+1463,2025-08-09,Wellness,New Buyer,10649.29,5.21,1,3.5
+1464,2025-08-09,Skincare,Repeat Buyer,3892.91,5.91,0,4.1
+1465,2025-08-10,Skincare,Luxe Buyer,2834.6,3.28,0,3.1
+1466,2025-08-10,Hair Care,Luxe Buyer,6182.07,7.86,0,4.0
+1467,2025-08-10,Hair Care,New Buyer,7844.03,10.26,0,3.5
+1468,2025-08-10,Fragrance,Repeat Buyer,8854.14,6.65,0,3.5
+1469,2025-08-10,Hair Care,New Buyer,3881.88,6.57,0,4.7
+1470,2025-08-10,Fragrance,Repeat Buyer,6907.45,9.03,1,5.0
+1471,2025-08-10,Skincare,Sale Hunter,4500.52,3.67,0,4.2
+1472,2025-08-11,Wellness,New Buyer,11498.85,7.62,0,4.1
+1473,2025-08-11,Skincare,Repeat Buyer,4199.15,9.97,1,4.6
+1474,2025-08-11,Bath and Body,Sale Hunter,7563.78,8.28,1,4.7
+1475,2025-08-11,Hair Care,New Buyer,6307.37,10.09,1,4.8
+1476,2025-08-11,Hair Care,Repeat Buyer,6963.18,6.19,0,4.5
+1477,2025-08-11,Skincare,New Buyer,3077.11,7.86,0,3.1
+1478,2025-08-11,Fragrance,Repeat Buyer,7075.03,7.97,1,3.4
+1479,2025-08-12,Hair Care,Luxe Buyer,5108.01,13.2,0,4.5
+1480,2025-08-12,Makeup,New Buyer,5356.94,7.33,0,3.5
+1481,2025-08-12,Makeup,New Buyer,3359.22,5.34,1,4.3
+1482,2025-08-12,Skincare,Luxe Buyer,3870.23,5.43,1,4.6
+1483,2025-08-12,Skincare,Luxe Buyer,5897.4,6.78,0,3.9
+1484,2025-08-12,Makeup,Sale Hunter,3317.22,3.08,0,3.2
+1485,2025-08-12,Hair Care,Repeat Buyer,6432.99,3.72,0,4.5
+1486,2025-08-12,Wellness,Repeat Buyer,8529.79,9.35,1,3.5
+1487,2025-08-12,Makeup,Repeat Buyer,5456.36,7.7,0,4.1
+1488,2025-08-12,Fragrance,Luxe Buyer,3820.17,7.18,1,4.2
+1489,2025-08-13,Skincare,Repeat Buyer,6725.31,7.48,1,4.5
+1490,2025-08-13,Fragrance,Sale Hunter,4676.33,3.87,1,4.5
+1491,2025-08-13,Skincare,Repeat Buyer,2707.54,7.25,1,4.7
+1492,2025-08-13,Fragrance,New Buyer,6060.15,4.6,0,3.7
+1493,2025-08-14,Skincare,Sale Hunter,4528.3,9.11,0,3.4
+1494,2025-08-14,Skincare,New Buyer,6925.57,5.57,1,3.3
+1495,2025-08-14,Hair Care,New Buyer,4726.56,6.18,0,2.9
+1496,2025-08-14,Makeup,Sale Hunter,3254.3,8.28,1,3.8
+1497,2025-08-14,Bath and Body,Repeat Buyer,4975.25,2.51,0,3.9
+1498,2025-08-14,Wellness,New Buyer,3721.66,4.49,1,4.8
+1499,2025-08-14,Wellness,Sale Hunter,3848.03,7.34,1,4.0
+1500,2025-08-14,Skincare,Luxe Buyer,4150.92,3.45,1,3.7
+1501,2025-08-14,Makeup,Repeat Buyer,5038.33,4.54,0,3.5
+1502,2025-08-14,Skincare,Repeat Buyer,5190.21,5.44,0,3.4
+1503,2025-08-15,Skincare,Luxe Buyer,3276.42,5.9,0,4.7
+1504,2025-08-15,Wellness,Luxe Buyer,11498.85,11.5,0,3.9
+1505,2025-08-16,Wellness,Sale Hunter,11498.85,8.56,0,4.1
+1506,2025-08-16,Fragrance,New Buyer,5239.82,4.72,0,4.3
+1507,2025-08-16,Wellness,Sale Hunter,10143.67,8.65,0,4.0
+1508,2025-08-16,Hair Care,Repeat Buyer,4858.63,4.29,0,2.8
+1509,2025-08-16,Hair Care,Sale Hunter,5005.21,5.99,1,4.1
+1510,2025-08-16,Makeup,New Buyer,5208.58,4.61,0,4.5
+1511,2025-08-16,Skincare,Repeat Buyer,2404.99,4.72,0,4.4
+1512,2025-08-16,Makeup,Luxe Buyer,1499.79,7.22,0,3.3
+1513,2025-08-17,Hair Care,New Buyer,4966.36,1.93,0,5.0
+1514,2025-08-17,Bath and Body,Sale Hunter,3271.96,0.6,0,4.0
+1515,2025-08-17,Fragrance,Sale Hunter,5394.62,5.77,1,4.4
+1516,2025-08-17,Skincare,Sale Hunter,6766.02,5.99,0,3.6
+1517,2025-08-17,Makeup,Sale Hunter,4383.53,8.83,1,4.4
+1518,2025-08-17,Skincare,Repeat Buyer,768.51,4.6,0,4.4
+1519,2025-08-17,Skincare,Sale Hunter,5164.24,5.92,0,4.1
+1520,2025-08-17,Skincare,Repeat Buyer,5033.82,3.08,1,4.6
+1521,2025-08-17,Skincare,New Buyer,3736.99,7.44,0,3.4
+1522,2025-08-18,Makeup,Luxe Buyer,4843.19,5.46,0,3.2
+1523,2025-08-18,Makeup,Sale Hunter,3759.76,2.26,0,2.9
+1524,2025-08-18,Bath and Body,Repeat Buyer,7663.95,10.26,0,4.5
+1525,2025-08-19,Wellness,Repeat Buyer,6452.46,5.0,0,4.0
+1526,2025-08-19,Makeup,New Buyer,4286.07,11.84,0,4.9
+1527,2025-08-19,Fragrance,Repeat Buyer,4405.97,7.4,0,3.0
+1528,2025-08-19,Skincare,Sale Hunter,1784.12,3.9,1,3.3
+1529,2025-08-19,Skincare,New Buyer,5096.81,5.33,0,3.9
+1530,2025-08-19,Wellness,New Buyer,4702.79,10.12,1,4.6
+1531,2025-08-19,Skincare,Luxe Buyer,5806.32,2.82,1,4.5
+1532,2025-08-19,Skincare,Repeat Buyer,2648.69,9.68,0,3.7
+1533,2025-08-20,Wellness,New Buyer,8028.74,4.3,0,3.1
+1534,2025-08-20,Hair Care,Luxe Buyer,9868.81,4.96,1,4.8
+1535,2025-08-20,Makeup,Sale Hunter,5800.7,5.53,0,2.9
+1536,2025-08-20,Hair Care,Luxe Buyer,8132.45,12.37,1,4.0
+1537,2025-08-21,Makeup,New Buyer,5504.45,5.61,1,4.3
+1538,2025-08-21,Makeup,Luxe Buyer,3902.61,6.12,0,4.5
+1539,2025-08-21,Fragrance,Luxe Buyer,5560.82,4.69,1,4.2
+1540,2025-08-21,Makeup,Sale Hunter,1078.75,6.97,0,3.2
+1541,2025-08-21,Skincare,Repeat Buyer,3606.37,8.31,0,3.5
+1542,2025-08-21,Hair Care,Repeat Buyer,6034.81,5.56,1,3.7
+1543,2025-08-21,Fragrance,Sale Hunter,3981.6,7.41,0,3.9
+1544,2025-08-21,Fragrance,New Buyer,6230.48,6.46,1,4.4
+1545,2025-08-21,Skincare,Sale Hunter,1106.39,2.92,0,4.6
+1546,2025-08-21,Bath and Body,New Buyer,6259.22,0.6,0,3.1
+1547,2025-08-21,Hair Care,Repeat Buyer,5786.78,12.0,0,4.5
+1548,2025-08-22,Skincare,New Buyer,3466.87,8.15,0,5.0
+1549,2025-08-22,Wellness,Luxe Buyer,7881.85,9.36,1,4.9
+1550,2025-08-23,Bath and Body,Repeat Buyer,9604.13,6.51,1,3.9
+1551,2025-08-23,Hair Care,Repeat Buyer,5774.98,4.25,0,2.1
+1552,2025-08-23,Hair Care,Sale Hunter,3477.28,7.76,0,4.3
+1553,2025-08-23,Wellness,Sale Hunter,7038.07,11.96,0,4.6
+1554,2025-08-23,Skincare,Repeat Buyer,3148.86,4.76,0,4.2
+1555,2025-08-23,Bath and Body,Luxe Buyer,4846.49,10.75,1,3.7
+1556,2025-08-23,Skincare,Sale Hunter,6003.37,6.96,0,4.3
+1557,2025-08-23,Makeup,Luxe Buyer,164.45,7.56,0,4.1
+1558,2025-08-24,Fragrance,New Buyer,8972.19,7.5,0,3.2
+1559,2025-08-24,Makeup,Repeat Buyer,6263.72,4.8,0,2.5
+1560,2025-08-24,Bath and Body,Sale Hunter,6450.67,10.86,0,3.7
+1561,2025-08-24,Fragrance,Sale Hunter,6210.37,9.99,0,4.5
+1562,2025-08-24,Skincare,Sale Hunter,2231.61,3.39,0,3.9
+1563,2025-08-24,Wellness,New Buyer,7159.7,10.12,0,3.7
+1564,2025-08-25,Makeup,Sale Hunter,3596.42,6.41,0,3.3
+1565,2025-08-25,Makeup,Luxe Buyer,2010.98,3.69,0,2.3
+1566,2025-08-25,Makeup,Sale Hunter,3983.15,5.43,0,3.3
+1567,2025-08-25,Makeup,Repeat Buyer,4203.54,6.53,0,4.1
+1568,2025-08-25,Makeup,Repeat Buyer,3650.18,1.94,0,3.0
+1569,2025-08-26,Fragrance,Luxe Buyer,5309.24,5.21,1,4.3
+1570,2025-08-26,Fragrance,Sale Hunter,7880.26,7.27,0,3.2
+1571,2025-08-26,Wellness,Repeat Buyer,10628.97,9.35,0,2.8
+1572,2025-08-26,Skincare,Repeat Buyer,5910.39,6.61,0,4.6
+1573,2025-08-26,Hair Care,New Buyer,6570.97,4.52,0,3.3
+1574,2025-08-26,Fragrance,Sale Hunter,11498.85,9.2,1,4.3
+1575,2025-08-27,Fragrance,Luxe Buyer,4144.8,8.8,0,4.1
+1576,2025-08-27,Skincare,Luxe Buyer,4004.98,3.36,1,2.7
+1577,2025-08-27,Skincare,Repeat Buyer,4577.59,5.55,0,4.0
+1578,2025-08-27,Fragrance,New Buyer,8692.83,7.53,0,3.7
+1579,2025-08-27,Skincare,Luxe Buyer,4481.81,10.75,1,4.3
+1580,2025-08-27,Hair Care,New Buyer,8984.37,1.47,1,5.0
+1581,2025-08-27,Skincare,Repeat Buyer,1518.61,4.05,0,3.7
+1582,2025-08-27,Bath and Body,New Buyer,5419.9,6.77,0,4.7
+1583,2025-08-28,Wellness,Repeat Buyer,5015.36,7.13,1,3.9
+1584,2025-08-28,Wellness,Luxe Buyer,11498.85,11.69,0,3.6
+1585,2025-08-28,Fragrance,Sale Hunter,4147.02,10.2,1,4.4
+1586,2025-08-28,Hair Care,New Buyer,7236.77,9.44,0,4.4
+1587,2025-08-28,Hair Care,New Buyer,3759.41,6.24,0,2.6
+1588,2025-08-29,Skincare,Sale Hunter,1293.03,4.74,0,3.4
+1589,2025-08-29,Skincare,Luxe Buyer,3609.21,5.4,0,5.0
+1590,2025-08-29,Fragrance,New Buyer,6390.15,2.3,1,4.8
+1591,2025-08-30,Bath and Body,Sale Hunter,7445.97,7.8,0,3.2
+1592,2025-08-30,Skincare,Sale Hunter,4737.96,3.95,1,4.7
+1593,2025-08-30,Fragrance,Sale Hunter,8192.29,7.85,0,4.7
+1594,2025-08-30,Skincare,Sale Hunter,3527.13,7.94,1,4.7
+1595,2025-08-30,Skincare,Sale Hunter,3599.16,7.9,0,4.1
+1596,2025-08-30,Fragrance,Sale Hunter,2754.23,6.25,0,4.9
+1597,2025-08-31,Bath and Body,Sale Hunter,3672.87,3.11,0,4.3
+1598,2025-08-31,Fragrance,New Buyer,4793.9,10.24,0,3.9
+1599,2025-08-31,Fragrance,New Buyer,9832.63,7.6,1,4.0
+1600,2025-08-31,Skincare,Sale Hunter,2595.06,5.0,1,4.0
+1601,2025-08-31,Hair Care,Sale Hunter,7976.47,9.44,0,3.2
+1602,2025-08-31,Makeup,New Buyer,4210.1,8.32,0,4.6
+1603,2025-09-01,Makeup,Luxe Buyer,3271.94,5.05,1,3.7
+1604,2025-09-01,Hair Care,Repeat Buyer,5585.03,8.27,1,4.0
+1605,2025-09-01,Wellness,Luxe Buyer,4086.12,4.03,1,3.2
+1606,2025-09-01,Skincare,New Buyer,1996.11,0.71,0,3.2
+1607,2025-09-01,Hair Care,Sale Hunter,5687.47,6.79,1,5.0
+1608,2025-09-02,Hair Care,New Buyer,3298.04,7.49,1,5.0
+1609,2025-09-02,Skincare,Repeat Buyer,3718.99,1.3,0,3.8
+1610,2025-09-02,Skincare,Sale Hunter,3924.82,4.01,0,3.8
+1611,2025-09-02,Makeup,Luxe Buyer,4433.72,5.94,1,3.2
+1612,2025-09-03,Makeup,Luxe Buyer,4795.69,4.06,0,4.2
+1613,2025-09-03,Hair Care,Repeat Buyer,4118.92,5.95,0,4.2
+1614,2025-09-03,Wellness,New Buyer,9761.1,8.84,1,5.0
+1615,2025-09-03,Hair Care,Luxe Buyer,5355.89,7.9,1,4.2
+1616,2025-09-03,Wellness,Sale Hunter,7891.73,6.01,1,3.1
+1617,2025-09-03,Makeup,New Buyer,6583.71,4.84,1,3.7
+1618,2025-09-03,Hair Care,Sale Hunter,4292.62,4.03,1,4.6
+1619,2025-09-03,Makeup,Repeat Buyer,3314.91,9.46,0,4.1
+1620,2025-09-03,Makeup,Sale Hunter,5084.48,7.14,0,3.6
+1621,2025-09-03,Hair Care,New Buyer,4122.25,2.15,0,4.1
+1622,2025-09-04,Skincare,Repeat Buyer,4888.41,2.99,0,3.5
+1623,2025-09-04,Bath and Body,New Buyer,4050.57,10.32,1,3.9
+1624,2025-09-04,Skincare,New Buyer,5646.99,4.28,0,4.3
+1625,2025-09-04,Hair Care,Sale Hunter,8508.34,8.36,1,3.9
+1626,2025-09-05,Makeup,Repeat Buyer,3576.5,4.87,0,4.0
+1627,2025-09-05,Skincare,Repeat Buyer,4661.56,6.71,1,4.2
+1628,2025-09-05,Skincare,Luxe Buyer,5960.67,8.23,1,4.4
+1629,2025-09-05,Hair Care,New Buyer,8040.59,10.32,1,2.0
+1630,2025-09-05,Makeup,Luxe Buyer,6322.81,10.83,0,3.9
+1631,2025-09-05,Fragrance,Luxe Buyer,9358.5,0.6,0,4.6
+1632,2025-09-06,Makeup,New Buyer,3908.69,5.82,0,3.8
+1633,2025-09-06,Wellness,New Buyer,4938.34,7.29,1,4.3
+1634,2025-09-06,Hair Care,Sale Hunter,5709.41,3.14,0,2.5
+1635,2025-09-06,Makeup,Luxe Buyer,2215.8,3.65,0,3.7
+1636,2025-09-06,Wellness,Luxe Buyer,7706.82,6.67,1,4.1
+1637,2025-09-06,Hair Care,New Buyer,3022.1,3.46,0,2.6
+1638,2025-09-06,Hair Care,Repeat Buyer,6783.45,5.28,1,3.7
+1639,2025-09-06,Bath and Body,Repeat Buyer,6969.88,9.75,1,3.4
+1640,2025-09-06,Skincare,Sale Hunter,8220.06,5.12,0,2.4
+1641,2025-09-06,Hair Care,Repeat Buyer,4136.59,8.43,1,4.4
+1642,2025-09-07,Wellness,New Buyer,11498.85,11.18,1,5.0
+1643,2025-09-07,Hair Care,Repeat Buyer,4231.43,9.87,1,2.6
+1644,2025-09-07,Wellness,Repeat Buyer,4399.25,6.44,1,4.6
+1645,2025-09-07,Makeup,Repeat Buyer,5957.61,7.8,0,4.4
+1646,2025-09-07,Bath and Body,New Buyer,6213.67,5.08,1,4.2
+1647,2025-09-07,Makeup,Repeat Buyer,4389.31,4.01,0,3.6
+1648,2025-09-07,Bath and Body,New Buyer,6468.6,9.81,0,3.6
+1649,2025-09-08,Hair Care,Luxe Buyer,6757.59,1.38,1,5.0
+1650,2025-09-08,Fragrance,New Buyer,8617.9,8.78,0,4.0
+1651,2025-09-08,Hair Care,Luxe Buyer,3157.13,1.94,0,3.5
+1652,2025-09-08,Makeup,Sale Hunter,5620.94,4.0,0,3.7
+1653,2025-09-08,Skincare,Repeat Buyer,4757.79,3.99,0,4.3
+1654,2025-09-09,Hair Care,Luxe Buyer,4289.25,6.8,1,4.0
+1655,2025-09-09,Skincare,Sale Hunter,3966.67,7.05,0,3.9
+1656,2025-09-09,Skincare,Sale Hunter,2747.68,2.76,0,3.1
+1657,2025-09-09,Skincare,Repeat Buyer,4690.59,7.69,1,4.9
+1658,2025-09-09,Skincare,Luxe Buyer,2093.43,0.6,0,3.7
+1659,2025-09-09,Makeup,Repeat Buyer,6207.18,8.36,0,3.3
+1660,2025-09-09,Fragrance,Luxe Buyer,6457.68,8.58,0,3.7
+1661,2025-09-09,Wellness,Luxe Buyer,11498.85,10.6,1,5.0
+1662,2025-09-09,Fragrance,New Buyer,5496.44,9.29,1,4.2
+1663,2025-09-09,Bath and Body,Sale Hunter,11498.85,11.28,0,4.3
+1664,2025-09-09,Fragrance,New Buyer,7156.64,8.03,1,4.0
+1665,2025-09-09,Wellness,Luxe Buyer,3150.65,1.72,0,3.7
+1666,2025-09-10,Skincare,Luxe Buyer,1015.51,8.37,0,4.4
+1667,2025-09-10,Fragrance,Repeat Buyer,3475.24,4.21,1,2.7
+1668,2025-09-10,Bath and Body,New Buyer,10480.16,10.6,0,3.9
+1669,2025-09-10,Makeup,Sale Hunter,3519.85,12.26,1,4.3
+1670,2025-09-10,Skincare,New Buyer,4681.24,5.71,1,3.1
+1671,2025-09-10,Bath and Body,Sale Hunter,164.45,3.64,0,2.8
+1672,2025-09-10,Skincare,Luxe Buyer,4513.98,6.44,0,3.4
+1673,2025-09-11,Bath and Body,Luxe Buyer,5991.59,6.52,0,4.0
+1674,2025-09-11,Bath and Body,Luxe Buyer,7411.27,7.63,1,3.8
+1675,2025-09-11,Wellness,Repeat Buyer,5717.21,9.06,1,4.3
+1676,2025-09-11,Wellness,Repeat Buyer,8731.62,11.13,1,4.8
+1677,2025-09-11,Fragrance,Sale Hunter,6320.81,8.65,1,4.5
+1678,2025-09-12,Wellness,Luxe Buyer,5474.04,7.71,0,3.7
+1679,2025-09-12,Bath and Body,Repeat Buyer,6107.32,9.64,0,5.0
+1680,2025-09-13,Wellness,New Buyer,10764.35,8.93,1,4.5
+1681,2025-09-13,Makeup,New Buyer,5780.94,7.3,1,4.4
+1682,2025-09-13,Fragrance,Sale Hunter,9392.7,6.8,0,3.7
+1683,2025-09-13,Hair Care,Sale Hunter,7764.42,8.64,0,4.1
+1684,2025-09-14,Makeup,Sale Hunter,4712.26,3.87,0,3.1
+1685,2025-09-14,Makeup,Repeat Buyer,7518.58,10.92,1,3.3
+1686,2025-09-14,Makeup,Sale Hunter,2990.36,0.9,0,3.9
+1687,2025-09-15,Bath and Body,Repeat Buyer,4702.57,3.73,0,4.4
+1688,2025-09-15,Wellness,Luxe Buyer,11498.85,3.72,0,4.7
+1689,2025-09-15,Hair Care,New Buyer,5768.18,6.2,1,4.4
+1690,2025-09-15,Wellness,Repeat Buyer,6200.98,9.03,0,4.1
+1691,2025-09-15,Wellness,New Buyer,11498.85,8.09,0,5.0
+1692,2025-09-15,Bath and Body,New Buyer,11114.02,8.86,1,3.5
+1693,2025-09-16,Hair Care,Sale Hunter,3097.88,3.01,0,3.3
+1694,2025-09-16,Makeup,Sale Hunter,5928.36,6.56,0,3.3
+1695,2025-09-16,Hair Care,Repeat Buyer,5350.61,11.36,0,4.2
+1696,2025-09-16,Skincare,New Buyer,2878.41,7.12,0,4.1
+1697,2025-09-16,Fragrance,Sale Hunter,7585.24,8.6,1,2.9
+1698,2025-09-17,Bath and Body,Luxe Buyer,4939.38,9.63,1,3.6
+1699,2025-09-17,Hair Care,Luxe Buyer,4812.84,5.35,0,4.5
+1700,2025-09-17,Skincare,Luxe Buyer,3322.57,5.78,0,4.6
+1701,2025-09-17,Fragrance,Luxe Buyer,7424.76,12.53,1,4.5
+1702,2025-09-17,Makeup,Repeat Buyer,3249.37,5.54,1,4.7
+1703,2025-09-17,Hair Care,Repeat Buyer,4000.89,3.84,0,3.3
+1704,2025-09-18,Hair Care,Repeat Buyer,3630.89,8.92,1,4.4
+1705,2025-09-18,Hair Care,New Buyer,5746.58,5.24,1,2.9
+1706,2025-09-18,Bath and Body,Repeat Buyer,2342.37,4.54,0,2.9
+1707,2025-09-19,Makeup,Luxe Buyer,7807.81,7.97,0,4.2
+1708,2025-09-19,Skincare,Luxe Buyer,4227.82,2.54,1,4.0
+1709,2025-09-19,Bath and Body,Sale Hunter,7185.55,8.93,1,3.9
+1710,2025-09-19,Wellness,Sale Hunter,4787.56,11.0,1,4.5
+1711,2025-09-19,Wellness,Sale Hunter,8433.41,9.75,1,5.0
+1712,2025-09-19,Fragrance,Sale Hunter,6057.51,4.95,1,4.1
+1713,2025-09-19,Makeup,Luxe Buyer,4947.15,7.91,0,3.4
+1714,2025-09-20,Makeup,New Buyer,4979.76,5.41,1,4.3
+1715,2025-09-20,Wellness,Luxe Buyer,7455.72,8.74,0,3.9
+1716,2025-09-20,Wellness,Luxe Buyer,9680.98,8.06,1,4.7
+1717,2025-09-20,Fragrance,Repeat Buyer,8778.31,11.97,1,5.0
+1718,2025-09-20,Fragrance,Luxe Buyer,3791.07,6.87,0,4.2
+1719,2025-09-20,Skincare,Sale Hunter,3646.1,10.29,0,3.3
+1720,2025-09-21,Bath and Body,New Buyer,3326.28,8.8,0,3.7
+1721,2025-09-21,Hair Care,Sale Hunter,3400.37,0.6,0,5.0
+1722,2025-09-21,Hair Care,Repeat Buyer,3953.09,0.6,1,4.3
+1723,2025-09-21,Fragrance,New Buyer,4428.61,5.68,0,3.5
+1724,2025-09-21,Skincare,Sale Hunter,1136.14,4.99,0,4.3
+1725,2025-09-21,Makeup,Luxe Buyer,5716.13,5.2,1,5.0
+1726,2025-09-22,Hair Care,Sale Hunter,4573.15,4.2,0,4.4
+1727,2025-09-22,Hair Care,Sale Hunter,7255.93,3.93,0,4.0
+1728,2025-09-22,Skincare,Repeat Buyer,3378.41,7.68,0,3.7
+1729,2025-09-22,Fragrance,New Buyer,5370.11,1.83,0,5.0
+1730,2025-09-23,Bath and Body,Luxe Buyer,6432.39,3.75,0,4.4
+1731,2025-09-23,Fragrance,Sale Hunter,6696.22,7.21,0,3.8
+1732,2025-09-23,Skincare,Sale Hunter,4160.08,3.86,1,3.8
+1733,2025-09-23,Skincare,New Buyer,5637.93,3.58,0,3.0
+1734,2025-09-23,Skincare,Repeat Buyer,6428.72,9.52,0,4.2
+1735,2025-09-23,Bath and Body,Sale Hunter,7811.21,7.35,0,3.4
+1736,2025-09-23,Skincare,New Buyer,2348.94,5.69,0,3.6
+1737,2025-09-23,Skincare,New Buyer,1265.02,2.41,1,3.5
+1738,2025-09-23,Bath and Body,New Buyer,4551.63,6.02,1,3.4
+1739,2025-09-23,Fragrance,Repeat Buyer,3375.38,7.98,1,5.0
+1740,2025-09-23,Makeup,Repeat Buyer,3883.65,6.39,1,3.9
+1741,2025-09-24,Makeup,Luxe Buyer,3474.87,7.42,1,5.0
+1742,2025-09-24,Fragrance,Repeat Buyer,6307.68,4.18,0,4.9
+1743,2025-09-24,Makeup,Sale Hunter,5312.12,5.72,0,2.7
+1744,2025-09-24,Hair Care,New Buyer,7276.77,6.48,1,3.7
+1745,2025-09-24,Skincare,Sale Hunter,4753.32,4.11,0,4.1
+1746,2025-09-24,Skincare,New Buyer,6203.56,1.22,1,3.5
+1747,2025-09-24,Fragrance,Repeat Buyer,7706.97,8.27,1,4.6
+1748,2025-09-24,Skincare,New Buyer,5820.18,4.64,1,4.6
+1749,2025-09-25,Bath and Body,Luxe Buyer,5097.87,5.13,0,3.4
+1750,2025-09-25,Skincare,Sale Hunter,3709.16,7.74,0,4.7
+1751,2025-09-25,Wellness,Repeat Buyer,10743.14,9.11,1,5.0
+1752,2025-09-25,Skincare,Luxe Buyer,5077.85,6.53,0,3.1
+1753,2025-09-25,Wellness,Sale Hunter,11498.85,3.09,1,3.9
+1754,2025-09-25,Skincare,New Buyer,5837.01,6.31,0,5.0
+1755,2025-09-25,Makeup,Sale Hunter,7500.2,4.95,1,4.6
+1756,2025-09-25,Skincare,Luxe Buyer,6705.73,11.38,1,5.0
+1757,2025-09-26,Fragrance,Sale Hunter,7884.87,7.61,0,4.0
+1758,2025-09-26,Wellness,New Buyer,2566.95,5.14,0,4.4
+1759,2025-09-26,Hair Care,Sale Hunter,5558.95,3.91,1,3.4
+1760,2025-09-26,Hair Care,New Buyer,2840.99,6.54,1,4.6
+1761,2025-09-26,Makeup,Luxe Buyer,5789.42,6.68,1,5.0
+1762,2025-09-26,Wellness,Sale Hunter,5245.51,7.65,1,4.9
+1763,2025-09-27,Makeup,Repeat Buyer,5482.26,2.72,0,3.7
+1764,2025-09-27,Makeup,Sale Hunter,2060.83,6.25,1,4.4
+1765,2025-09-27,Skincare,Luxe Buyer,2733.47,4.49,0,3.8
+1766,2025-09-27,Fragrance,New Buyer,4945.0,7.5,0,5.0
+1767,2025-09-27,Bath and Body,Repeat Buyer,11498.85,12.82,0,3.3
+1768,2025-09-27,Skincare,Sale Hunter,6066.12,5.63,0,4.3
+1769,2025-09-28,Bath and Body,Luxe Buyer,5228.98,9.55,1,2.8
+1770,2025-09-28,Wellness,New Buyer,8710.21,6.78,1,4.0
+1771,2025-09-28,Wellness,New Buyer,8004.53,7.58,0,4.0
+1772,2025-09-28,Fragrance,Repeat Buyer,8251.26,12.33,0,4.0
+1773,2025-09-28,Makeup,Repeat Buyer,6058.02,7.45,1,3.8
+1774,2025-09-28,Skincare,Luxe Buyer,2829.93,5.13,1,4.2
+1775,2025-09-28,Bath and Body,New Buyer,11213.08,7.4,1,4.4
+1776,2025-09-29,Makeup,Luxe Buyer,9203.88,7.65,0,3.5
+1777,2025-09-29,Skincare,New Buyer,6547.84,6.94,1,5.0
+1778,2025-09-29,Bath and Body,Luxe Buyer,10081.15,4.73,1,4.7
+1779,2025-09-29,Makeup,Luxe Buyer,7014.61,9.19,0,3.1
+1780,2025-09-29,Skincare,Luxe Buyer,3959.11,2.5,1,4.0
+1781,2025-09-30,Fragrance,Repeat Buyer,3610.47,4.5,0,3.6
+1782,2025-09-30,Bath and Body,Sale Hunter,6670.05,4.06,1,3.6
+1783,2025-09-30,Bath and Body,Luxe Buyer,7432.65,2.75,0,3.9
+1784,2025-09-30,Hair Care,New Buyer,6442.79,9.52,1,4.4
+1785,2025-09-30,Wellness,Luxe Buyer,8544.04,11.59,1,3.8
+1786,2025-09-30,Bath and Body,Repeat Buyer,4552.0,9.27,1,4.1
+1787,2025-09-30,Fragrance,Sale Hunter,6188.17,8.43,1,4.7
+1788,2025-09-30,Bath and Body,Luxe Buyer,1406.52,6.15,0,3.7
+1789,2025-09-30,Skincare,Sale Hunter,3754.22,6.86,1,4.9
+1790,2025-10-01,Makeup,New Buyer,1929.3,7.38,0,3.5
+1791,2025-10-01,Skincare,Repeat Buyer,3831.14,8.95,1,5.0
+1792,2025-10-01,Skincare,New Buyer,4180.02,7.05,1,4.2
+1793,2025-10-01,Bath and Body,Luxe Buyer,2216.11,7.44,0,3.2
+1794,2025-10-01,Bath and Body,Sale Hunter,5223.06,5.29,1,4.4
+1795,2025-10-02,Hair Care,Repeat Buyer,7074.71,3.25,0,4.4
+1796,2025-10-02,Hair Care,New Buyer,7529.94,3.85,0,4.1
+1797,2025-10-03,Fragrance,New Buyer,8585.37,0.83,0,4.4
+1798,2025-10-03,Hair Care,New Buyer,5763.35,4.89,0,3.3
+1799,2025-10-03,Makeup,Luxe Buyer,5473.79,3.88,0,3.8
+1800,2025-10-03,Hair Care,Sale Hunter,2802.62,2.97,1,4.3
+1801,2025-10-04,Bath and Body,Repeat Buyer,5269.72,5.84,1,3.7
+1802,2025-10-04,Wellness,Luxe Buyer,4859.61,6.63,0,4.2
+1803,2025-10-04,Fragrance,Sale Hunter,7378.98,7.93,0,3.8
+1804,2025-10-04,Skincare,Repeat Buyer,987.32,4.29,1,3.7
+1805,2025-10-04,Bath and Body,Sale Hunter,9411.26,7.57,1,5.0
+1806,2025-10-05,Fragrance,Luxe Buyer,5770.96,6.71,0,3.6
+1807,2025-10-05,Skincare,Luxe Buyer,4612.57,4.23,0,3.4
+1808,2025-10-05,Skincare,Repeat Buyer,3605.58,6.8,0,4.1
+1809,2025-10-05,Bath and Body,New Buyer,5933.99,9.26,1,4.0
+1810,2025-10-05,Hair Care,Repeat Buyer,8903.36,6.46,0,3.6
+1811,2025-10-05,Skincare,Sale Hunter,4773.19,0.6,0,4.2
+1812,2025-10-06,Skincare,New Buyer,5543.96,11.31,1,5.0
+1813,2025-10-06,Makeup,Luxe Buyer,3353.3,2.15,0,3.2
+1814,2025-10-07,Skincare,Repeat Buyer,5234.45,5.58,0,3.8
+1815,2025-10-07,Skincare,New Buyer,3245.6,8.07,1,4.1
+1816,2025-10-07,Skincare,Sale Hunter,5640.51,7.77,1,4.6
+1817,2025-10-07,Hair Care,Luxe Buyer,8636.59,9.4,1,4.2
+1818,2025-10-08,Hair Care,New Buyer,3815.61,5.67,0,4.7
+1819,2025-10-08,Makeup,Luxe Buyer,2898.7,3.25,1,5.0
+1820,2025-10-08,Hair Care,New Buyer,5331.52,5.51,1,4.8
+1821,2025-10-08,Wellness,Repeat Buyer,7451.07,5.9,0,4.0
+1822,2025-10-08,Hair Care,Repeat Buyer,7306.0,9.86,0,3.3
+1823,2025-10-08,Skincare,Repeat Buyer,3165.36,6.17,1,5.0
+1824,2025-10-08,Wellness,Repeat Buyer,11061.63,8.96,1,4.0
+1825,2025-10-09,Makeup,Repeat Buyer,5536.22,7.96,1,4.3
+1826,2025-10-09,Hair Care,Luxe Buyer,6850.28,5.22,0,3.1
+1827,2025-10-09,Bath and Body,Repeat Buyer,3793.05,8.46,0,5.0
+1828,2025-10-09,Fragrance,Sale Hunter,7810.8,8.17,1,4.2
+1829,2025-10-09,Fragrance,New Buyer,7306.72,8.19,0,3.0
+1830,2025-10-09,Wellness,New Buyer,6976.48,7.41,0,3.6
+1831,2025-10-10,Skincare,Repeat Buyer,3150.16,6.17,0,3.8
+1832,2025-10-10,Fragrance,New Buyer,2883.41,8.48,0,4.1
+1833,2025-10-10,Bath and Body,Luxe Buyer,10019.33,7.85,0,3.2
+1834,2025-10-10,Bath and Body,Luxe Buyer,7766.2,6.24,0,4.0
+1835,2025-10-10,Skincare,New Buyer,5049.91,9.48,0,4.8
+1836,2025-10-11,Skincare,Repeat Buyer,4172.01,5.16,0,3.5
+1837,2025-10-11,Skincare,New Buyer,5583.8,7.7,1,2.6
+1838,2025-10-11,Skincare,Sale Hunter,3824.27,10.04,0,2.7
+1839,2025-10-11,Fragrance,Repeat Buyer,4504.71,5.89,0,4.4
+1840,2025-10-11,Makeup,Sale Hunter,1838.19,7.35,1,4.2
+1841,2025-10-11,Skincare,Repeat Buyer,5271.65,5.05,1,4.5
+1842,2025-10-11,Fragrance,Sale Hunter,5231.09,6.88,0,4.5
+1843,2025-10-11,Fragrance,Sale Hunter,6597.55,5.92,0,4.5
+1844,2025-10-11,Skincare,Sale Hunter,4950.28,8.15,1,4.1
+1845,2025-10-12,Makeup,New Buyer,7136.55,10.62,1,3.9
+1846,2025-10-12,Hair Care,Sale Hunter,6855.15,7.63,0,3.1
+1847,2025-10-12,Skincare,Repeat Buyer,4784.02,7.04,1,4.1
+1848,2025-10-12,Makeup,Sale Hunter,4905.58,10.51,1,5.0
+1849,2025-10-12,Bath and Body,Repeat Buyer,6971.56,7.5,0,4.2
+1850,2025-10-12,Bath and Body,Repeat Buyer,7734.98,5.42,1,4.4
+1851,2025-10-12,Makeup,Repeat Buyer,3686.46,2.51,0,4.4
+1852,2025-10-13,Hair Care,Sale Hunter,5484.32,11.04,1,3.3
+1853,2025-10-13,Wellness,Repeat Buyer,11045.66,8.01,1,4.2
+1854,2025-10-13,Skincare,New Buyer,7108.67,3.59,0,4.7
+1855,2025-10-13,Fragrance,Luxe Buyer,5724.92,6.88,1,4.5
+1856,2025-10-13,Wellness,New Buyer,6410.23,3.3,1,4.7
+1857,2025-10-14,Bath and Body,Sale Hunter,5517.65,8.71,0,4.0
+1858,2025-10-14,Makeup,Luxe Buyer,2260.83,6.64,0,3.6
+1859,2025-10-14,Wellness,Repeat Buyer,9820.55,10.17,0,3.6
+1860,2025-10-14,Skincare,Luxe Buyer,4454.14,9.75,0,3.2
+1861,2025-10-14,Skincare,New Buyer,4241.52,0.6,0,3.1
+1862,2025-10-15,Hair Care,Repeat Buyer,4561.48,8.71,1,4.3
+1863,2025-10-15,Skincare,Luxe Buyer,2931.05,3.72,1,4.7
+1864,2025-10-15,Makeup,New Buyer,6362.21,4.29,1,4.3
+1865,2025-10-15,Skincare,Luxe Buyer,3400.14,3.09,0,4.0
+1866,2025-10-15,Hair Care,Repeat Buyer,4343.48,5.3,1,5.0
+1867,2025-10-16,Skincare,Sale Hunter,4158.36,9.59,0,5.0
+1868,2025-10-16,Skincare,Luxe Buyer,2639.86,7.16,1,3.6
+1869,2025-10-16,Wellness,Luxe Buyer,6056.61,9.25,0,3.3
+1870,2025-10-16,Bath and Body,Sale Hunter,5758.86,6.67,0,3.7
+1871,2025-10-16,Wellness,New Buyer,6054.53,8.06,0,4.3
+1872,2025-10-16,Hair Care,Sale Hunter,5614.94,4.29,1,4.1
+1873,2025-10-16,Hair Care,New Buyer,4961.09,6.93,1,4.2
+1874,2025-10-16,Bath and Body,Luxe Buyer,5762.63,5.39,0,2.4
+1875,2025-10-16,Wellness,New Buyer,6553.89,9.01,1,5.0
+1876,2025-10-16,Hair Care,New Buyer,6235.22,5.41,1,5.0
+1877,2025-10-16,Skincare,Luxe Buyer,5299.88,2.77,0,2.4
+1878,2025-10-16,Bath and Body,New Buyer,2473.25,3.77,1,3.3
+1879,2025-10-16,Fragrance,New Buyer,4754.11,7.82,1,3.8
+1880,2025-10-16,Hair Care,Luxe Buyer,7186.12,4.14,0,3.0
+1881,2025-10-17,Fragrance,Repeat Buyer,8512.1,7.48,0,3.2
+1882,2025-10-17,Fragrance,Sale Hunter,7648.38,3.16,0,4.1
+1883,2025-10-17,Wellness,Repeat Buyer,11022.64,4.14,1,3.3
+1884,2025-10-17,Makeup,New Buyer,4395.95,10.07,1,4.8
+1885,2025-10-17,Bath and Body,Repeat Buyer,6558.85,8.06,0,2.3
+1886,2025-10-17,Skincare,Repeat Buyer,4215.27,9.71,0,3.7
+1887,2025-10-18,Wellness,Repeat Buyer,3139.53,1.37,0,4.1
+1888,2025-10-18,Hair Care,New Buyer,1339.21,1.72,1,3.3
+1889,2025-10-18,Hair Care,Sale Hunter,6358.49,5.58,1,4.5
+1890,2025-10-18,Bath and Body,Luxe Buyer,4743.52,6.0,0,3.9
+1891,2025-10-18,Fragrance,Repeat Buyer,5364.32,5.42,0,4.2
+1892,2025-10-19,Skincare,New Buyer,6109.59,6.93,1,4.0
+1893,2025-10-19,Bath and Body,Sale Hunter,3539.93,9.84,0,3.4
+1894,2025-10-19,Hair Care,Sale Hunter,3417.46,4.42,1,3.6
+1895,2025-10-19,Skincare,Sale Hunter,2241.71,3.23,0,3.8
+1896,2025-10-19,Makeup,Luxe Buyer,3390.24,5.87,1,3.7
+1897,2025-10-19,Skincare,Sale Hunter,3224.62,9.42,1,5.0
+1898,2025-10-19,Bath and Body,Repeat Buyer,9198.26,8.35,1,4.1
+1899,2025-10-19,Makeup,Sale Hunter,4897.25,6.31,1,3.4
+1900,2025-10-20,Skincare,New Buyer,4262.42,7.19,1,3.3
+1901,2025-10-20,Wellness,Repeat Buyer,9961.65,9.14,0,4.1
+1902,2025-10-20,Hair Care,Sale Hunter,5090.08,7.47,0,4.5
+1903,2025-10-20,Wellness,Sale Hunter,460.74,6.86,1,3.2
+1904,2025-10-20,Skincare,New Buyer,4911.51,3.29,0,3.5
+1905,2025-10-20,Wellness,New Buyer,6769.21,4.6,0,3.6
+1906,2025-10-20,Bath and Body,Sale Hunter,4897.63,7.85,0,4.4
+1907,2025-10-20,Fragrance,New Buyer,5913.4,6.37,1,5.0
+1908,2025-10-20,Bath and Body,Repeat Buyer,7730.15,3.87,1,3.9
+1909,2025-10-21,Wellness,Repeat Buyer,9550.3,7.75,0,2.6
+1910,2025-10-21,Bath and Body,Sale Hunter,6687.55,8.67,0,4.1
+1911,2025-10-21,Skincare,New Buyer,4128.2,8.73,0,3.3
+1912,2025-10-21,Bath and Body,Repeat Buyer,7227.86,9.21,1,3.3
+1913,2025-10-21,Hair Care,New Buyer,3102.82,6.63,0,4.0
+1914,2025-10-21,Makeup,New Buyer,5833.45,2.28,0,3.4
+1915,2025-10-21,Bath and Body,New Buyer,11498.85,9.42,0,4.5
+1916,2025-10-21,Fragrance,Sale Hunter,5455.13,5.85,1,3.9
+1917,2025-10-21,Makeup,New Buyer,3470.69,6.44,0,4.2
+1918,2025-10-22,Fragrance,Luxe Buyer,4894.01,7.41,1,4.7
+1919,2025-10-22,Bath and Body,Luxe Buyer,7963.67,5.79,1,4.5
+1920,2025-10-22,Bath and Body,New Buyer,8626.23,7.46,0,5.0
+1921,2025-10-22,Skincare,Luxe Buyer,3532.98,3.51,0,4.3
+1922,2025-10-22,Skincare,Repeat Buyer,3876.56,1.34,0,4.7
+1923,2025-10-22,Fragrance,Repeat Buyer,8807.72,4.76,0,3.8
+1924,2025-10-22,Bath and Body,New Buyer,10766.0,7.49,0,3.2
+1925,2025-10-22,Skincare,Sale Hunter,6928.71,5.56,0,3.5
+1926,2025-10-22,Bath and Body,Luxe Buyer,5626.24,3.57,0,4.5
+1927,2025-10-23,Skincare,Repeat Buyer,4548.95,4.69,1,3.9
+1928,2025-10-23,Fragrance,Sale Hunter,6508.68,7.93,1,2.6
+1929,2025-10-23,Hair Care,Repeat Buyer,6280.97,5.86,0,3.9
+1930,2025-10-23,Skincare,Luxe Buyer,5136.09,7.8,1,4.3
+1931,2025-10-24,Skincare,Repeat Buyer,4463.05,3.3,0,3.9
+1932,2025-10-24,Hair Care,Repeat Buyer,2295.54,6.48,0,4.6
+1933,2025-10-24,Makeup,Repeat Buyer,5810.32,7.09,1,4.3
+1934,2025-10-24,Skincare,New Buyer,5060.22,11.21,1,4.1
+1935,2025-10-24,Makeup,Repeat Buyer,5212.54,2.6,0,3.5
+1936,2025-10-24,Bath and Body,Repeat Buyer,5151.07,3.47,0,3.5
+1937,2025-10-24,Skincare,Repeat Buyer,3792.97,4.84,0,4.3
+1938,2025-10-24,Bath and Body,Sale Hunter,4241.87,3.42,0,3.7
+1939,2025-10-25,Skincare,Sale Hunter,2344.63,3.85,0,4.0
+1940,2025-10-25,Bath and Body,Repeat Buyer,7082.81,7.25,0,4.0
+1941,2025-10-25,Skincare,Sale Hunter,3529.69,6.56,0,3.9
+1942,2025-10-25,Skincare,Repeat Buyer,5650.02,6.57,0,3.3
+1943,2025-10-26,Hair Care,New Buyer,5805.21,5.58,0,4.1
+1944,2025-10-26,Makeup,New Buyer,2850.39,8.26,0,4.7
+1945,2025-10-26,Skincare,New Buyer,2517.94,3.5,1,4.9
+1946,2025-10-26,Wellness,New Buyer,2666.86,8.31,1,4.2
+1947,2025-10-26,Skincare,Luxe Buyer,3711.74,8.0,0,3.8
+1948,2025-10-26,Hair Care,Sale Hunter,8214.03,4.5,0,3.5
+1949,2025-10-26,Hair Care,Repeat Buyer,7119.34,6.24,0,4.6
+1950,2025-10-26,Wellness,Luxe Buyer,6117.72,6.89,1,4.2
+1951,2025-10-26,Bath and Body,Repeat Buyer,7881.15,7.19,0,3.2
+1952,2025-10-27,Bath and Body,Luxe Buyer,6060.46,5.38,0,4.3
+1953,2025-10-27,Skincare,Repeat Buyer,3268.45,9.3,0,4.1
+1954,2025-10-27,Bath and Body,Luxe Buyer,5446.35,6.05,1,3.6
+1955,2025-10-27,Hair Care,New Buyer,6210.35,6.27,1,3.9
+1956,2025-10-27,Fragrance,Sale Hunter,11498.85,9.88,0,4.5
+1957,2025-10-27,Fragrance,New Buyer,7920.11,7.58,0,3.7
+1958,2025-10-27,Bath and Body,Luxe Buyer,9714.37,6.33,0,3.6
+1959,2025-10-28,Fragrance,Luxe Buyer,7004.4,3.94,0,3.6
+1960,2025-10-28,Bath and Body,Luxe Buyer,6842.96,7.59,1,5.0
+1961,2025-10-28,Skincare,Luxe Buyer,4860.7,4.9,0,3.5
+1962,2025-10-28,Wellness,New Buyer,9171.85,10.81,0,4.3
+1963,2025-10-28,Skincare,Luxe Buyer,5686.47,7.51,0,3.3
+1964,2025-10-28,Hair Care,New Buyer,6382.64,7.71,0,3.9
+1965,2025-10-28,Wellness,Repeat Buyer,9618.58,4.33,1,4.6
+1966,2025-10-29,Skincare,Luxe Buyer,6680.2,6.8,0,3.3
+1967,2025-10-29,Skincare,Repeat Buyer,3389.7,7.56,1,4.9
+1968,2025-10-29,Skincare,New Buyer,2600.13,8.05,0,4.2
+1969,2025-10-29,Fragrance,Luxe Buyer,9500.39,5.31,0,5.0
+1970,2025-10-29,Fragrance,New Buyer,3315.04,0.6,0,3.3
+1971,2025-10-29,Wellness,New Buyer,9189.35,7.41,0,4.0
+1972,2025-10-29,Fragrance,Repeat Buyer,5144.39,2.51,1,4.7
+1973,2025-10-29,Skincare,Luxe Buyer,801.63,7.67,0,3.6
+1974,2025-10-29,Fragrance,Repeat Buyer,10768.95,4.62,0,4.5
+1975,2025-10-29,Fragrance,Sale Hunter,10619.94,11.04,0,4.8
+1976,2025-10-29,Wellness,Sale Hunter,9147.42,8.66,1,4.1
+1977,2025-10-29,Skincare,New Buyer,1858.37,6.3,0,3.9
+1978,2025-10-30,Fragrance,Sale Hunter,5265.57,8.33,0,3.7
+1979,2025-10-30,Fragrance,Sale Hunter,4842.7,7.51,0,4.2
+1980,2025-10-30,Skincare,Sale Hunter,4980.13,11.33,1,4.6
+1981,2025-10-30,Fragrance,Luxe Buyer,7846.37,6.17,1,3.7
+1982,2025-10-30,Bath and Body,Sale Hunter,10380.33,11.14,1,4.3
+1983,2025-10-30,Wellness,Luxe Buyer,11175.33,9.61,0,4.5
+1984,2025-10-30,Hair Care,Luxe Buyer,3926.99,2.67,0,4.1
+1985,2025-10-30,Bath and Body,Luxe Buyer,11498.85,8.29,0,3.4
+1986,2025-10-30,Wellness,Sale Hunter,8551.38,9.64,1,4.8
+1987,2025-10-30,Makeup,Repeat Buyer,3995.39,10.07,0,3.7
+1988,2025-10-30,Hair Care,Sale Hunter,5132.83,1.8,0,3.7
+1989,2025-10-31,Fragrance,Luxe Buyer,7843.18,8.02,0,3.5
+1990,2025-10-31,Makeup,New Buyer,2462.4,3.98,0,4.3
+1991,2025-10-31,Bath and Body,New Buyer,7777.75,7.16,0,4.1
+1992,2025-10-31,Makeup,New Buyer,6344.74,8.38,0,5.0
+1993,2025-10-31,Hair Care,Sale Hunter,5900.53,8.53,1,3.7
+1994,2025-10-31,Makeup,Repeat Buyer,2914.8,4.38,0,4.1
+1995,2025-10-31,Bath and Body,Luxe Buyer,9035.05,12.36,0,4.4
+1996,2025-10-31,Fragrance,Repeat Buyer,3924.76,5.03,0,3.3
+1997,2025-11-01,Fragrance,Repeat Buyer,5953.51,8.35,1,4.4
+1998,2025-11-01,Skincare,Luxe Buyer,5247.34,9.35,1,4.1
+1999,2025-11-01,Hair Care,Sale Hunter,7277.7,3.14,0,4.6
+2000,2025-11-01,Skincare,Sale Hunter,6020.07,8.91,0,4.5
+2001,2025-11-01,Skincare,Luxe Buyer,1531.23,0.97,1,4.7
+2002,2025-11-01,Skincare,Luxe Buyer,3520.61,4.59,0,3.1
+2003,2025-11-01,Hair Care,Luxe Buyer,2070.5,7.36,1,3.8
+2004,2025-11-01,Skincare,Luxe Buyer,4644.55,1.39,0,3.3
+2005,2025-11-02,Hair Care,Luxe Buyer,4719.93,5.92,0,2.7
+2006,2025-11-02,Skincare,New Buyer,5927.83,7.94,0,3.9
+2007,2025-11-02,Skincare,Repeat Buyer,164.45,2.97,1,4.2
+2008,2025-11-02,Hair Care,Sale Hunter,2586.38,7.72,1,3.0
+2009,2025-11-02,Hair Care,Sale Hunter,10190.35,4.97,0,3.9
+2010,2025-11-02,Skincare,Luxe Buyer,5328.32,7.21,0,4.7
+2011,2025-11-02,Makeup,Repeat Buyer,6289.31,5.08,0,4.0
+2012,2025-11-03,Makeup,New Buyer,4055.91,3.73,0,4.3
+2013,2025-11-03,Skincare,Luxe Buyer,5269.39,1.84,0,5.0
+2014,2025-11-03,Makeup,Sale Hunter,6281.51,8.06,1,2.9
+2015,2025-11-04,Skincare,New Buyer,2486.73,5.17,0,2.6
+2016,2025-11-04,Skincare,New Buyer,4216.75,7.62,1,4.5
+2017,2025-11-04,Hair Care,Sale Hunter,4539.7,5.41,0,4.3
+2018,2025-11-04,Hair Care,New Buyer,2876.75,6.79,1,4.2
+2019,2025-11-04,Bath and Body,Sale Hunter,11498.85,10.48,0,3.6
+2020,2025-11-05,Bath and Body,Luxe Buyer,6707.87,6.53,1,4.7
+2021,2025-11-05,Hair Care,Luxe Buyer,5358.15,10.79,0,4.0
+2022,2025-11-05,Wellness,Repeat Buyer,8411.05,6.94,1,4.0
+2023,2025-11-06,Makeup,Sale Hunter,4761.8,8.39,1,4.1
+2024,2025-11-06,Bath and Body,New Buyer,6422.17,6.43,0,3.3
+2025,2025-11-06,Skincare,New Buyer,3215.1,1.45,0,3.1
+2026,2025-11-06,Bath and Body,Sale Hunter,5538.68,5.9,0,4.7
+2027,2025-11-06,Bath and Body,New Buyer,11498.85,8.5,1,5.0
+2028,2025-11-06,Skincare,New Buyer,4821.66,7.1,1,3.6
+2029,2025-11-06,Bath and Body,Luxe Buyer,8599.85,7.68,0,4.0
+2030,2025-11-07,Wellness,Repeat Buyer,7082.56,8.51,1,4.8
+2031,2025-11-07,Wellness,New Buyer,9900.82,8.72,1,4.0
+2032,2025-11-07,Wellness,New Buyer,11466.02,8.43,1,4.6
+2033,2025-11-07,Skincare,New Buyer,3693.16,4.83,0,4.2
+2034,2025-11-07,Fragrance,Luxe Buyer,5954.09,3.16,0,3.0
+2035,2025-11-07,Skincare,New Buyer,7905.88,10.74,0,4.9
+2036,2025-11-07,Fragrance,Sale Hunter,2074.57,4.84,0,4.8
+2037,2025-11-07,Makeup,New Buyer,4624.62,4.22,0,4.3
+2038,2025-11-07,Hair Care,Luxe Buyer,8759.78,10.32,1,4.8
+2039,2025-11-07,Bath and Body,Repeat Buyer,8327.52,12.59,0,3.2
+2040,2025-11-08,Fragrance,New Buyer,5480.33,9.1,0,4.7
+2041,2025-11-08,Fragrance,Repeat Buyer,7167.51,5.31,0,4.5
+2042,2025-11-08,Hair Care,Luxe Buyer,6303.44,6.95,0,4.3
+2043,2025-11-08,Makeup,New Buyer,5219.23,4.99,0,4.2
+2044,2025-11-08,Fragrance,Luxe Buyer,6673.02,4.02,1,4.1
+2045,2025-11-08,Makeup,Repeat Buyer,3881.65,6.91,1,3.3
+2046,2025-11-08,Fragrance,Sale Hunter,7513.58,7.04,0,3.0
+2047,2025-11-08,Makeup,Luxe Buyer,4142.26,1.52,0,4.4
+2048,2025-11-09,Bath and Body,Sale Hunter,9705.35,11.69,0,3.6
+2049,2025-11-09,Wellness,New Buyer,11498.85,5.27,1,4.6
+2050,2025-11-09,Makeup,Repeat Buyer,4550.23,7.4,0,4.0
+2051,2025-11-09,Skincare,Sale Hunter,4894.48,6.5,0,3.8
+2052,2025-11-09,Skincare,Repeat Buyer,3957.93,5.69,0,4.4
+2053,2025-11-09,Skincare,Luxe Buyer,1983.2,3.23,0,5.0
+2054,2025-11-09,Makeup,Repeat Buyer,4801.61,3.82,1,4.5
+2055,2025-11-10,Hair Care,Sale Hunter,4300.79,6.0,1,3.7
+2056,2025-11-10,Wellness,Sale Hunter,11498.85,5.2,0,4.8
+2057,2025-11-10,Skincare,Luxe Buyer,3196.79,4.1,0,3.6
+2058,2025-11-10,Fragrance,New Buyer,6766.17,10.33,1,4.1
+2059,2025-11-10,Makeup,Luxe Buyer,4504.78,8.95,1,4.0
+2060,2025-11-10,Bath and Body,Sale Hunter,9046.19,9.95,1,4.4
+2061,2025-11-10,Makeup,Repeat Buyer,3617.82,9.28,1,4.3
+2062,2025-11-10,Makeup,New Buyer,3900.23,7.73,0,3.7
+2063,2025-11-11,Hair Care,Luxe Buyer,164.45,0.6,1,4.2
+2064,2025-11-11,Hair Care,Repeat Buyer,3576.08,6.67,0,3.9
+2065,2025-11-11,Skincare,Repeat Buyer,2417.53,4.57,1,4.3
+2066,2025-11-11,Hair Care,New Buyer,5804.35,2.4,0,2.8
+2067,2025-11-12,Fragrance,Repeat Buyer,9866.58,11.05,1,3.2
+2068,2025-11-12,Skincare,New Buyer,4697.71,6.21,0,4.0
+2069,2025-11-12,Skincare,New Buyer,3866.8,5.65,0,3.5
+2070,2025-11-12,Wellness,Luxe Buyer,10819.55,5.97,0,5.0
+2071,2025-11-12,Hair Care,Repeat Buyer,4739.34,8.07,1,4.2
+2072,2025-11-12,Hair Care,Sale Hunter,3215.9,4.52,0,3.4
+2073,2025-11-12,Fragrance,Sale Hunter,9494.58,8.66,1,2.4
+2074,2025-11-13,Bath and Body,New Buyer,8171.92,9.6,1,4.8
+2075,2025-11-13,Wellness,Luxe Buyer,8487.55,6.98,0,3.2
+2076,2025-11-13,Bath and Body,Repeat Buyer,9254.33,8.44,1,4.0
+2077,2025-11-13,Fragrance,New Buyer,10038.66,9.31,1,4.8
+2078,2025-11-14,Bath and Body,Repeat Buyer,9863.79,12.07,0,3.9
+2079,2025-11-14,Makeup,Sale Hunter,3845.79,7.09,0,5.0
+2080,2025-11-14,Skincare,Sale Hunter,3606.39,8.34,0,3.8
+2081,2025-11-14,Skincare,Repeat Buyer,3855.13,8.92,0,3.6
+2082,2025-11-14,Skincare,Luxe Buyer,3256.23,5.6,0,4.0
+2083,2025-11-14,Makeup,New Buyer,4925.05,7.33,1,3.2
+2084,2025-11-14,Wellness,Repeat Buyer,11498.85,13.02,1,4.2
+2085,2025-11-14,Skincare,Repeat Buyer,1695.37,1.75,1,3.3
+2086,2025-11-15,Skincare,New Buyer,3437.84,6.47,1,3.6
+2087,2025-11-15,Bath and Body,Luxe Buyer,7934.13,9.45,1,4.5
+2088,2025-11-15,Bath and Body,Sale Hunter,3661.51,5.94,0,2.6
+2089,2025-11-15,Skincare,Luxe Buyer,3032.35,5.37,0,3.1
+2090,2025-11-15,Skincare,Luxe Buyer,3379.6,6.3,1,2.8
+2091,2025-11-15,Bath and Body,Luxe Buyer,8733.1,9.99,0,5.0
+2092,2025-11-16,Wellness,Repeat Buyer,5709.89,5.42,0,4.4
+2093,2025-11-16,Skincare,Luxe Buyer,3451.0,2.69,1,2.4
+2094,2025-11-16,Wellness,Repeat Buyer,10686.29,7.23,0,3.9
+2095,2025-11-16,Bath and Body,New Buyer,7633.03,8.47,0,3.1
+2096,2025-11-16,Fragrance,Sale Hunter,7261.02,7.39,0,3.4
+2097,2025-11-16,Bath and Body,Luxe Buyer,5455.0,4.54,0,3.8
+2098,2025-11-16,Skincare,New Buyer,4933.1,6.04,0,4.6
+2099,2025-11-17,Skincare,Sale Hunter,4774.97,0.6,0,4.0
+2100,2025-11-17,Makeup,Sale Hunter,164.45,2.66,1,4.0
+2101,2025-11-17,Makeup,Sale Hunter,5647.29,7.76,0,4.1
+2102,2025-11-17,Fragrance,Sale Hunter,9453.67,6.65,0,3.7
+2103,2025-11-17,Skincare,Repeat Buyer,4125.31,2.0,1,4.4
+2104,2025-11-18,Skincare,Sale Hunter,6121.23,4.64,0,3.6
+2105,2025-11-18,Fragrance,Sale Hunter,8077.82,8.24,0,4.6
+2106,2025-11-18,Bath and Body,Sale Hunter,4074.81,6.86,0,4.0
+2107,2025-11-18,Hair Care,Luxe Buyer,8265.06,10.49,1,3.9
+2108,2025-11-18,Makeup,Luxe Buyer,4791.35,9.04,0,5.0
+2109,2025-11-19,Skincare,New Buyer,4275.65,6.33,0,3.0
+2110,2025-11-19,Wellness,Sale Hunter,4235.77,11.46,0,3.6
+2111,2025-11-19,Makeup,New Buyer,3309.69,9.86,0,5.0
+2112,2025-11-19,Makeup,Repeat Buyer,3026.02,4.92,1,4.1
+2113,2025-11-19,Fragrance,Repeat Buyer,7609.52,8.16,0,5.0
+2114,2025-11-19,Wellness,Sale Hunter,6370.37,5.48,0,3.0
+2115,2025-11-19,Wellness,New Buyer,10679.76,9.33,1,5.0
+2116,2025-11-19,Skincare,New Buyer,4313.88,6.02,1,5.0
+2117,2025-11-19,Fragrance,New Buyer,4401.15,4.21,0,3.4
+2118,2025-11-19,Bath and Body,Repeat Buyer,5040.36,5.26,0,4.4
+2119,2025-11-19,Bath and Body,New Buyer,5443.26,7.3,0,3.9
+2120,2025-11-20,Wellness,Repeat Buyer,5136.28,6.94,0,3.6
+2121,2025-11-20,Bath and Body,Repeat Buyer,5801.9,6.84,0,5.0
+2122,2025-11-20,Fragrance,Repeat Buyer,10659.88,10.78,1,3.1
+2123,2025-11-20,Skincare,Luxe Buyer,6002.71,3.17,1,3.6
+2124,2025-11-20,Wellness,Sale Hunter,7628.47,5.02,0,4.8
+2125,2025-11-20,Skincare,Repeat Buyer,2883.69,3.22,1,4.1
+2126,2025-11-20,Skincare,Luxe Buyer,5309.42,4.87,0,4.6
+2127,2025-11-20,Hair Care,Sale Hunter,3356.03,6.4,0,2.4
+2128,2025-11-20,Bath and Body,New Buyer,3487.01,3.29,0,4.4
+2129,2025-11-20,Bath and Body,Sale Hunter,5472.99,5.34,1,3.3
+2130,2025-11-21,Hair Care,New Buyer,4406.34,5.93,0,3.6
+2131,2025-11-21,Fragrance,New Buyer,5449.44,3.13,0,3.7
+2132,2025-11-21,Bath and Body,Repeat Buyer,10944.73,7.16,0,4.4
+2133,2025-11-21,Fragrance,Repeat Buyer,8411.39,7.82,0,3.6
+2134,2025-11-21,Fragrance,Repeat Buyer,6654.94,7.75,0,4.5
+2135,2025-11-22,Bath and Body,New Buyer,5437.27,7.68,1,3.7
+2136,2025-11-22,Wellness,Repeat Buyer,9690.98,8.44,1,4.6
+2137,2025-11-22,Makeup,New Buyer,4344.66,4.31,0,3.8
+2138,2025-11-22,Bath and Body,Luxe Buyer,10377.22,7.12,0,3.0
+2139,2025-11-22,Fragrance,Repeat Buyer,6593.48,5.06,1,3.0
+2140,2025-11-23,Bath and Body,Luxe Buyer,5715.04,2.55,1,3.4
+2141,2025-11-23,Wellness,New Buyer,6387.04,7.4,1,4.2
+2142,2025-11-23,Fragrance,New Buyer,1753.22,1.68,0,3.3
+2143,2025-11-23,Wellness,Sale Hunter,6751.07,8.63,1,5.0
+2144,2025-11-23,Wellness,Sale Hunter,8182.08,7.46,0,4.5
+2145,2025-11-23,Hair Care,Luxe Buyer,2898.76,8.37,1,5.0
+2146,2025-11-23,Fragrance,Luxe Buyer,6043.05,7.58,0,3.2
+2147,2025-11-23,Wellness,Repeat Buyer,3537.92,5.92,0,3.3
+2148,2025-11-23,Bath and Body,Sale Hunter,6098.97,9.08,1,4.3
+2149,2025-11-23,Wellness,Repeat Buyer,11498.85,6.36,1,4.7
+2150,2025-11-24,Makeup,New Buyer,4155.2,9.34,1,4.4
+2151,2025-11-24,Wellness,Repeat Buyer,10740.36,9.85,0,4.1
+2152,2025-11-24,Bath and Body,Repeat Buyer,3575.36,6.41,0,3.9
+2153,2025-11-24,Skincare,New Buyer,3584.77,5.35,0,3.2
+2154,2025-11-24,Skincare,Sale Hunter,3306.73,2.15,0,4.0
+2155,2025-11-24,Wellness,Repeat Buyer,10971.14,6.45,1,3.6
+2156,2025-11-24,Wellness,Sale Hunter,6528.75,8.53,1,4.0
+2157,2025-11-24,Hair Care,New Buyer,5660.37,5.16,0,3.8
+2158,2025-11-24,Fragrance,Repeat Buyer,6679.19,7.75,0,4.7
+2159,2025-11-24,Skincare,New Buyer,1916.71,4.56,0,4.6
+2160,2025-11-24,Wellness,Repeat Buyer,9881.36,6.03,0,3.2
+2161,2025-11-25,Fragrance,New Buyer,3893.72,11.38,0,4.3
+2162,2025-11-25,Fragrance,Luxe Buyer,2977.31,8.32,1,4.9
+2163,2025-11-25,Bath and Body,Sale Hunter,11102.57,10.91,0,4.0
+2164,2025-11-25,Wellness,Repeat Buyer,7247.18,3.96,0,4.9
+2165,2025-11-25,Skincare,Luxe Buyer,4450.65,5.14,0,3.3
+2166,2025-11-25,Bath and Body,Repeat Buyer,5987.71,3.81,1,4.3
+2167,2025-11-26,Wellness,Sale Hunter,5632.6,5.39,1,4.0
+2168,2025-11-26,Skincare,New Buyer,3874.05,2.85,0,3.4
+2169,2025-11-26,Skincare,Repeat Buyer,4044.97,3.49,0,4.0
+2170,2025-11-27,Wellness,Luxe Buyer,8174.68,7.43,1,3.5
+2171,2025-11-27,Bath and Body,Repeat Buyer,4134.58,8.91,0,3.9
+2172,2025-11-27,Wellness,Repeat Buyer,9760.41,5.11,0,5.0
+2173,2025-11-27,Fragrance,Luxe Buyer,7035.59,5.34,1,3.7
+2174,2025-11-27,Makeup,Luxe Buyer,6729.11,10.19,0,4.1
+2175,2025-11-27,Makeup,Repeat Buyer,3728.27,4.41,1,4.1
+2176,2025-11-28,Bath and Body,Luxe Buyer,11498.85,9.68,1,3.8
+2177,2025-11-28,Hair Care,Sale Hunter,2582.55,7.08,0,4.3
+2178,2025-11-28,Makeup,Luxe Buyer,4281.24,8.57,0,3.9
+2179,2025-11-28,Skincare,New Buyer,964.3,2.22,0,5.0
+2180,2025-11-28,Wellness,Repeat Buyer,6108.96,5.46,0,3.1
+2181,2025-11-28,Makeup,Sale Hunter,2109.54,6.52,1,3.2
+2182,2025-11-29,Skincare,Sale Hunter,2847.39,4.55,0,4.3
+2183,2025-11-29,Fragrance,New Buyer,4852.82,6.33,1,3.5
+2184,2025-11-29,Wellness,Repeat Buyer,4352.26,5.96,1,5.0
+2185,2025-11-29,Hair Care,Luxe Buyer,7357.01,6.61,1,5.0
+2186,2025-11-29,Hair Care,Sale Hunter,7447.0,9.79,1,4.3
+2187,2025-11-30,Fragrance,Luxe Buyer,10009.17,4.1,1,3.9
+2188,2025-11-30,Wellness,Repeat Buyer,11440.85,8.57,0,3.8
+2189,2025-11-30,Wellness,Luxe Buyer,9333.98,11.81,1,5.0
+2190,2025-11-30,Hair Care,New Buyer,3083.83,7.34,1,5.0
+2191,2025-11-30,Skincare,New Buyer,5286.97,9.41,1,3.9
+2192,2025-11-30,Skincare,Luxe Buyer,3933.32,3.14,0,4.7
+2193,2025-12-01,Skincare,Sale Hunter,4743.04,5.11,0,3.1
+2194,2025-12-01,Makeup,Luxe Buyer,6590.13,5.98,0,3.9
+2195,2025-12-01,Hair Care,Luxe Buyer,9033.36,8.41,0,4.5
+2196,2025-12-01,Bath and Body,Luxe Buyer,4546.73,9.61,0,5.0
+2197,2025-12-01,Hair Care,New Buyer,5637.54,4.97,1,4.6
+2198,2025-12-02,Hair Care,Repeat Buyer,4317.15,3.15,0,3.1
+2199,2025-12-02,Makeup,New Buyer,2891.98,3.56,0,3.8
+2200,2025-12-02,Hair Care,New Buyer,9993.68,7.08,0,3.7
+2201,2025-12-02,Skincare,Sale Hunter,4343.75,6.97,1,3.9
+2202,2025-12-02,Hair Care,Repeat Buyer,1169.56,4.14,1,4.0
+2203,2025-12-02,Fragrance,Sale Hunter,9239.47,8.52,0,4.5
+2204,2025-12-03,Skincare,Sale Hunter,2946.9,5.51,0,5.0
+2205,2025-12-03,Fragrance,Sale Hunter,7855.3,6.07,0,4.2
+2206,2025-12-04,Fragrance,Luxe Buyer,5096.15,6.11,0,5.0
+2207,2025-12-04,Hair Care,Repeat Buyer,3873.31,3.84,1,3.5
+2208,2025-12-04,Wellness,Repeat Buyer,3232.92,1.1,0,2.7
+2209,2025-12-04,Bath and Body,Luxe Buyer,8633.77,8.23,0,2.6
+2210,2025-12-04,Makeup,New Buyer,4126.61,7.61,1,4.6
+2211,2025-12-04,Bath and Body,Repeat Buyer,7055.71,4.19,0,4.8
+2212,2025-12-04,Skincare,New Buyer,5023.7,6.35,1,3.7
+2213,2025-12-04,Skincare,Luxe Buyer,4824.33,4.64,0,2.7
+2214,2025-12-05,Makeup,Luxe Buyer,3280.85,4.59,0,4.8
+2215,2025-12-05,Skincare,New Buyer,2849.17,3.33,0,3.6
+2216,2025-12-05,Bath and Body,Repeat Buyer,4731.62,8.3,0,4.4
+2217,2025-12-05,Makeup,Repeat Buyer,3201.83,5.94,1,4.1
+2218,2025-12-05,Hair Care,Repeat Buyer,11498.85,7.85,1,4.4
+2219,2025-12-05,Makeup,Repeat Buyer,3641.17,9.04,1,5.0
+2220,2025-12-05,Makeup,New Buyer,6797.85,9.86,0,3.0
+2221,2025-12-05,Makeup,Sale Hunter,4656.87,5.18,1,4.3
+2222,2025-12-05,Wellness,Repeat Buyer,6507.0,4.04,1,3.6
+2223,2025-12-05,Wellness,New Buyer,8463.42,7.83,0,3.9
+2224,2025-12-05,Hair Care,Sale Hunter,6401.63,8.78,1,4.3
+2225,2025-12-05,Makeup,Luxe Buyer,5515.77,9.09,0,3.4
+2226,2025-12-05,Bath and Body,Sale Hunter,7044.76,3.66,0,3.6
+2227,2025-12-05,Bath and Body,Luxe Buyer,11498.85,9.24,1,4.7
+2228,2025-12-05,Wellness,Luxe Buyer,10068.65,12.33,0,3.7
+2229,2025-12-05,Skincare,Repeat Buyer,2814.99,0.6,0,5.0
+2230,2025-12-06,Fragrance,Luxe Buyer,11498.85,6.48,0,4.2
+2231,2025-12-06,Wellness,Repeat Buyer,9436.94,10.25,1,3.3
+2232,2025-12-06,Skincare,Luxe Buyer,2986.45,8.11,1,4.1
+2233,2025-12-06,Makeup,Repeat Buyer,6044.36,7.96,0,3.7
+2234,2025-12-06,Fragrance,New Buyer,5945.54,5.19,0,3.6
+2235,2025-12-06,Skincare,New Buyer,3165.69,8.3,1,3.3
+2236,2025-12-06,Makeup,Repeat Buyer,3080.12,4.88,1,4.9
+2237,2025-12-07,Makeup,Luxe Buyer,5785.22,5.95,0,4.0
+2238,2025-12-07,Fragrance,New Buyer,3714.97,4.03,0,4.5
+2239,2025-12-07,Fragrance,Sale Hunter,8618.94,9.33,0,4.5
+2240,2025-12-07,Fragrance,Luxe Buyer,3793.31,6.01,1,5.0
+2241,2025-12-07,Bath and Body,New Buyer,6424.2,9.07,0,4.0
+2242,2025-12-07,Wellness,Sale Hunter,9101.4,1.03,1,3.8
+2243,2025-12-07,Wellness,Repeat Buyer,10892.51,8.41,0,4.3
+2244,2025-12-07,Wellness,Sale Hunter,11498.85,5.62,0,5.0
+2245,2025-12-07,Wellness,Repeat Buyer,9378.42,4.43,0,4.4
+2246,2025-12-07,Hair Care,Repeat Buyer,5318.08,8.6,0,3.9
+2247,2025-12-08,Hair Care,New Buyer,3423.32,9.32,1,3.6
+2248,2025-12-08,Fragrance,Repeat Buyer,8191.3,3.71,0,4.5
+2249,2025-12-08,Hair Care,New Buyer,7891.3,3.7,1,4.7
+2250,2025-12-08,Bath and Body,Repeat Buyer,8710.0,7.65,0,3.3
+2251,2025-12-08,Hair Care,Repeat Buyer,4905.79,6.41,0,3.6
+2252,2025-12-08,Hair Care,Repeat Buyer,1240.23,5.76,1,4.8
+2253,2025-12-09,Hair Care,Sale Hunter,5495.92,4.79,1,4.4
+2254,2025-12-09,Bath and Body,Repeat Buyer,4621.17,7.28,1,3.6
+2255,2025-12-09,Hair Care,Repeat Buyer,1355.9,3.77,0,3.9
+2256,2025-12-09,Bath and Body,New Buyer,5642.15,3.65,0,3.9
+2257,2025-12-09,Fragrance,Sale Hunter,8751.93,7.21,1,4.7
+2258,2025-12-09,Bath and Body,New Buyer,3683.58,5.81,0,5.0
+2259,2025-12-09,Wellness,Sale Hunter,6577.15,10.89,0,4.6
+2260,2025-12-09,Skincare,Repeat Buyer,2497.59,4.99,0,2.8
+2261,2025-12-10,Hair Care,Repeat Buyer,7446.8,7.88,0,4.1
+2262,2025-12-10,Makeup,Sale Hunter,4876.45,7.96,1,4.5
+2263,2025-12-10,Bath and Body,New Buyer,6177.22,3.97,0,4.7
+2264,2025-12-10,Fragrance,Luxe Buyer,5196.44,6.13,0,4.0
+2265,2025-12-10,Hair Care,Sale Hunter,4011.44,9.89,1,4.6
+2266,2025-12-10,Hair Care,Luxe Buyer,3430.33,3.64,0,3.8
+2267,2025-12-10,Fragrance,Sale Hunter,2891.08,0.6,0,3.4
+2268,2025-12-10,Wellness,Luxe Buyer,6660.91,6.93,1,3.7
+2269,2025-12-10,Makeup,New Buyer,1359.92,5.0,1,4.2
+2270,2025-12-11,Bath and Body,Luxe Buyer,4257.59,6.59,1,4.1
+2271,2025-12-11,Skincare,New Buyer,8133.74,7.2,0,3.5
+2272,2025-12-11,Fragrance,Repeat Buyer,6695.27,5.62,1,4.6
+2273,2025-12-11,Skincare,Luxe Buyer,4419.36,8.99,1,3.6
+2274,2025-12-11,Hair Care,Luxe Buyer,5012.7,4.87,1,2.8
+2275,2025-12-11,Bath and Body,New Buyer,3213.83,5.66,0,5.0
+2276,2025-12-11,Wellness,Luxe Buyer,6872.16,6.72,1,3.9
+2277,2025-12-11,Fragrance,Sale Hunter,7381.75,7.74,1,5.0
+2278,2025-12-11,Hair Care,Luxe Buyer,7874.98,7.21,0,3.8
+2279,2025-12-12,Makeup,Sale Hunter,6770.76,1.47,0,4.8
+2280,2025-12-12,Bath and Body,Sale Hunter,8151.15,8.07,0,3.9
+2281,2025-12-12,Bath and Body,Repeat Buyer,5647.2,7.77,0,5.0
+2282,2025-12-12,Bath and Body,New Buyer,10878.2,12.96,1,5.0
+2283,2025-12-12,Bath and Body,Repeat Buyer,6878.98,4.96,0,3.9
+2284,2025-12-13,Makeup,Sale Hunter,6251.92,3.46,0,4.1
+2285,2025-12-13,Makeup,New Buyer,3766.11,3.56,1,3.8
+2286,2025-12-13,Skincare,Repeat Buyer,4536.31,6.23,0,4.2
+2287,2025-12-13,Makeup,Luxe Buyer,3240.94,7.67,1,5.0
+2288,2025-12-13,Skincare,New Buyer,950.98,4.64,1,3.4
+2289,2025-12-13,Wellness,New Buyer,6564.15,5.46,1,4.1
+2290,2025-12-13,Hair Care,New Buyer,2196.24,4.56,0,3.6
+2291,2025-12-13,Fragrance,New Buyer,5130.04,8.18,1,4.2
+2292,2025-12-14,Makeup,Luxe Buyer,3842.59,4.95,0,4.1
+2293,2025-12-14,Skincare,New Buyer,4210.86,4.83,1,3.4
+2294,2025-12-14,Hair Care,Repeat Buyer,2821.68,7.27,0,3.4
+2295,2025-12-14,Makeup,Repeat Buyer,5306.13,3.8,1,3.8
+2296,2025-12-14,Hair Care,Sale Hunter,5385.64,7.96,1,3.7
+2297,2025-12-14,Makeup,Sale Hunter,7502.07,2.52,0,3.8
+2298,2025-12-15,Fragrance,New Buyer,3891.06,3.38,0,2.8
+2299,2025-12-15,Makeup,New Buyer,3803.73,7.92,0,3.5
+2300,2025-12-15,Bath and Body,New Buyer,6766.2,2.18,1,4.1
+2301,2025-12-16,Makeup,Sale Hunter,5346.48,7.53,1,4.4
+2302,2025-12-16,Wellness,Sale Hunter,9924.57,3.72,0,4.5
+2303,2025-12-16,Hair Care,Sale Hunter,8428.91,8.71,1,4.0
+2304,2025-12-16,Fragrance,Repeat Buyer,4021.81,3.64,0,4.1
+2305,2025-12-16,Wellness,Luxe Buyer,5241.16,5.19,0,5.0
+2306,2025-12-17,Skincare,Sale Hunter,2447.8,7.51,1,4.6
+2307,2025-12-17,Fragrance,Sale Hunter,6565.64,5.51,0,3.6
+2308,2025-12-17,Hair Care,Sale Hunter,2432.07,4.07,1,3.9
+2309,2025-12-17,Skincare,Repeat Buyer,3350.34,5.88,1,4.4
+2310,2025-12-17,Bath and Body,Sale Hunter,6729.59,6.9,1,4.6
+2311,2025-12-17,Hair Care,Sale Hunter,4099.9,6.84,0,4.8
+2312,2025-12-17,Skincare,Sale Hunter,5190.02,4.88,0,4.9
+2313,2025-12-17,Skincare,New Buyer,3845.49,6.65,0,3.7
+2314,2025-12-17,Hair Care,Sale Hunter,5835.67,9.07,1,4.0
+2315,2025-12-18,Hair Care,Sale Hunter,6676.03,6.12,0,4.4
+2316,2025-12-18,Wellness,New Buyer,7420.37,8.77,1,4.0
+2317,2025-12-18,Bath and Body,Repeat Buyer,6180.95,11.96,1,5.0
+2318,2025-12-18,Bath and Body,Sale Hunter,10074.56,6.49,1,4.5
+2319,2025-12-18,Makeup,New Buyer,6552.42,9.19,1,4.5
+2320,2025-12-19,Skincare,Repeat Buyer,4086.44,11.41,1,4.8
+2321,2025-12-19,Bath and Body,Sale Hunter,6839.99,9.25,1,5.0
+2322,2025-12-19,Hair Care,Repeat Buyer,3857.01,9.55,0,3.4
+2323,2025-12-19,Skincare,New Buyer,2323.96,0.6,1,5.0
+2324,2025-12-19,Wellness,Sale Hunter,8050.63,7.62,1,4.1
+2325,2025-12-19,Makeup,Sale Hunter,1883.64,4.33,1,2.8
+2326,2025-12-19,Makeup,Repeat Buyer,7073.22,7.4,0,4.1
+2327,2025-12-19,Fragrance,Repeat Buyer,6297.63,4.89,0,3.5
+2328,2025-12-20,Skincare,Repeat Buyer,5697.89,9.73,1,2.8
+2329,2025-12-20,Bath and Body,Sale Hunter,8567.3,5.78,1,4.9
+2330,2025-12-20,Wellness,Repeat Buyer,6776.59,2.29,1,3.4
+2331,2025-12-20,Wellness,New Buyer,4721.52,5.33,0,3.7
+2332,2025-12-20,Makeup,Repeat Buyer,3079.06,7.07,0,5.0
+2333,2025-12-21,Skincare,Repeat Buyer,6343.54,5.94,0,4.0
+2334,2025-12-21,Fragrance,Luxe Buyer,3634.24,5.13,1,2.6
+2335,2025-12-21,Makeup,New Buyer,6512.59,7.72,0,4.1
+2336,2025-12-21,Bath and Body,Repeat Buyer,10298.26,9.06,1,3.7
+2337,2025-12-22,Makeup,Sale Hunter,2610.42,2.61,1,5.0
+2338,2025-12-22,Skincare,New Buyer,2960.17,6.26,0,3.8
+2339,2025-12-22,Skincare,Repeat Buyer,4588.43,6.88,1,4.3
+2340,2025-12-22,Wellness,Sale Hunter,8956.09,7.8,1,2.4
+2341,2025-12-22,Makeup,Repeat Buyer,4802.99,2.41,0,3.8
+2342,2025-12-22,Fragrance,Luxe Buyer,8755.25,8.85,0,5.0
+2343,2025-12-22,Bath and Body,New Buyer,5243.56,4.26,0,4.4
+2344,2025-12-23,Bath and Body,New Buyer,8950.35,7.08,0,4.5
+2345,2025-12-23,Hair Care,Luxe Buyer,6865.56,3.4,0,4.6
+2346,2025-12-23,Skincare,Repeat Buyer,3575.33,0.6,0,4.1
+2347,2025-12-23,Wellness,New Buyer,6364.72,7.11,0,4.0
+2348,2025-12-23,Wellness,Repeat Buyer,3924.11,5.14,0,3.7
+2349,2025-12-23,Wellness,Luxe Buyer,4690.54,8.63,0,3.3
+2350,2025-12-24,Hair Care,Repeat Buyer,3963.87,5.39,0,3.8
+2351,2025-12-24,Makeup,Sale Hunter,6368.31,7.86,1,5.0
+2352,2025-12-24,Hair Care,Sale Hunter,7025.39,10.93,1,4.6
+2353,2025-12-24,Skincare,Sale Hunter,6329.83,10.63,1,5.0
+2354,2025-12-24,Fragrance,Sale Hunter,2896.36,8.6,1,3.5
+2355,2025-12-25,Fragrance,New Buyer,4643.24,6.44,1,3.3
+2356,2025-12-25,Hair Care,Sale Hunter,3366.51,3.53,0,3.6
+2357,2025-12-25,Skincare,Luxe Buyer,3186.94,8.42,1,4.7
+2358,2025-12-25,Wellness,Luxe Buyer,2891.35,6.08,1,4.1
+2359,2025-12-25,Fragrance,Sale Hunter,10430.92,3.78,0,4.2
+2360,2025-12-25,Fragrance,Luxe Buyer,6305.49,7.8,0,3.6
+2361,2025-12-25,Bath and Body,Repeat Buyer,7764.14,7.21,0,4.2
+2362,2025-12-25,Fragrance,New Buyer,4876.5,5.59,1,3.5
+2363,2025-12-26,Hair Care,New Buyer,2432.56,4.13,0,3.0
+2364,2025-12-26,Makeup,Luxe Buyer,4257.72,10.21,0,3.3
+2365,2025-12-26,Fragrance,Repeat Buyer,5527.69,2.34,0,4.1
+2366,2025-12-26,Makeup,Repeat Buyer,5307.24,7.5,0,4.6
+2367,2025-12-27,Hair Care,Repeat Buyer,3481.55,0.6,0,2.7
+2368,2025-12-27,Wellness,New Buyer,1695.36,4.54,0,3.7
+2369,2025-12-27,Makeup,Luxe Buyer,5337.35,7.54,0,4.6
+2370,2025-12-27,Hair Care,Luxe Buyer,5888.82,5.23,0,3.1
+2371,2025-12-27,Hair Care,Sale Hunter,8615.83,10.42,0,3.0
+2372,2025-12-27,Makeup,New Buyer,2361.37,2.13,0,3.4
+2373,2025-12-27,Skincare,Luxe Buyer,1636.28,4.15,1,3.3
+2374,2025-12-27,Skincare,New Buyer,7861.11,5.83,1,5.0
+2375,2025-12-27,Fragrance,Repeat Buyer,5401.77,8.05,1,3.4
+2376,2025-12-28,Skincare,Repeat Buyer,6129.86,4.2,0,3.0
+2377,2025-12-28,Skincare,New Buyer,5236.99,3.59,1,3.3
+2378,2025-12-28,Hair Care,New Buyer,6846.7,4.24,1,4.2
+2379,2025-12-29,Skincare,Sale Hunter,4530.41,2.06,1,4.4
+2380,2025-12-29,Skincare,Repeat Buyer,5152.01,4.1,0,3.4
+2381,2025-12-29,Bath and Body,Repeat Buyer,1777.24,4.4,0,3.9
+2382,2025-12-29,Hair Care,Luxe Buyer,4971.19,7.06,1,4.1
+2383,2025-12-29,Skincare,Sale Hunter,3773.34,5.99,0,3.6
+2384,2025-12-29,Wellness,Luxe Buyer,11392.11,6.5,1,4.1
+2385,2025-12-29,Bath and Body,Luxe Buyer,3725.92,7.56,0,4.0
+2386,2025-12-29,Wellness,Repeat Buyer,11498.85,8.82,0,4.8
+2387,2025-12-30,Wellness,New Buyer,10177.3,6.44,1,4.1
+2388,2025-12-30,Makeup,New Buyer,5791.34,8.45,1,4.9
+2389,2025-12-30,Skincare,Sale Hunter,3431.08,7.61,0,3.5
+2390,2025-12-30,Wellness,New Buyer,9070.89,8.72,1,3.7
+2391,2025-12-30,Bath and Body,Repeat Buyer,3898.73,9.63,1,5.0
+2392,2025-12-30,Skincare,Repeat Buyer,4448.83,8.5,0,2.9
+2393,2025-12-30,Fragrance,Sale Hunter,4008.87,8.47,0,4.5
+2394,2025-12-30,Hair Care,Repeat Buyer,8397.66,8.02,0,4.7
+2395,2025-12-30,Skincare,Repeat Buyer,1715.74,4.8,0,4.1
+2396,2025-12-30,Bath and Body,Luxe Buyer,8741.08,13.2,0,3.5
+2397,2025-12-31,Hair Care,Repeat Buyer,5802.39,5.13,1,3.2
+2398,2025-12-31,Hair Care,Luxe Buyer,3583.98,5.94,0,4.7
+2399,2025-12-31,Hair Care,Luxe Buyer,5364.66,8.9,0,3.6
+2400,2025-12-31,Bath and Body,Sale Hunter,6383.58,2.81,0,3.9
