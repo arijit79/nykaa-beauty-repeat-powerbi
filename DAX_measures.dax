@@ -1,0 +1,16 @@
+// Nykaa Beauty Repeat Purchase and Basket Analysis
+// Font used on dashboard preview: Century Gothic style geometric sans
+// Honest note: no .pbix file is included. Recreate in Power BI Desktop from the cleaned CSV using these measures.
+Total Value = SUM ( Data[basket_value_inr] )
+Average Value = AVERAGE ( Data[basket_value_inr] )
+Median Value = MEDIAN ( Data[basket_value_inr] )
+Record Count = COUNTROWS ( Data )
+Flag Rate % = DIVIDE ( SUM ( Data[repeat_purchase_90d] ), COUNTROWS ( Data ) ) * 100
+Average Secondary = AVERAGE ( Data[products_per_basket] )
+Top Category Share % =
+VAR TopTotal = MAXX ( VALUES ( Data[beauty_category] ), CALCULATE ( SUM ( Data[basket_value_inr] ) ) )
+RETURN DIVIDE ( TopTotal, CALCULATE ( SUM ( Data[basket_value_inr] ), ALL ( Data ) ) ) * 100
+Monthly Growth % =
+VAR CurrentMonth = [Total Value]
+VAR PreviousMonth = CALCULATE ( [Total Value], DATEADD ( Data[date], -1, MONTH ) )
+RETURN DIVIDE ( CurrentMonth - PreviousMonth, PreviousMonth ) * 100
